@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9V2Q2PX4XBX86CAFT08ZACB",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Force variability - one tract per muscle, its own slow modulation 5%, seed 2",
+  "scenarioSha256" : "e35dd54bb1ea7c5b9dfb9d257bd6e9689924428092244aec6ad313ebc988e834",
+  "seed" : 2,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T20:08:15.053665800Z",
+  "startedAt" : "2026-12-14T20:08:15.053665800Z",
+  "finishedAt" : "2026-12-14T20:21:58.722458300Z",
+  "error" : null,
+  "pinned" : false
+}

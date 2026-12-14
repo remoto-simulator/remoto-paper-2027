@@ -1,12 +1,17 @@
 # Simulations of motor-unit coherence (ReMoto issue #95)
 
+*Section, table and figure numbers in this README are those of the single manuscript of
+2026-12-14, before it was split into a software paper and a JCNS paper; the root README maps
+them to the two papers.*
+
 The runs of Section 3.10.2 of the paper, "Common input to the motor units", of Fig. 7 and of the
 coherence table. All of them start from the public ReMoto scenario
 `scenarios/projectfr-force-variability.json` (the one of Section 3.10.1, "Force variability across
-contraction levels", with the command for 40% of the MVC): 16 s, time step 0.05 ms, seed 1,
-analysed from 6 to 16 s. Run on 2026-12-14 on the laptop used for the paper (i5-10210U, 20 GB),
-with `-Xmx8g`, 12.8 to 16.3 min each. Runs with further seeds will be added in a later version of
-this repository. The study is ReMoto issue #95
+contraction levels", with the command for 40% of the MVC): 16 s, time step 0.05 ms, analysed from
+6 to 16 s. There are 24 runs: the nine conditions with seed 1, and five of them also with seeds 2,
+3 and 4. Run on 2026-12-14 on the laptop used for the paper (i5-10210U, 20 GB), with `-Xmx8g`, 10.2
+to 19.1 min each, except `one-tract-d00-s2` (41 min), which ran while other simulations used the
+laptop; the outputs do not depend on that, only the run time does. The study is ReMoto issue #95
 (https://github.com/remoto-simulator/remoto/issues/95).
 
 ## The runs
@@ -18,6 +23,7 @@ this repository. The study is ReMoto issue #95
 | `per-muscle-split-d00` | One tract per muscle, each one equal to `CM_ext` and connected only to its own muscle | none | 0 |
 | `per-muscle-own-d02`, `-d05` | The three tracts, each one with its own slow signal, independent of one another | each muscle's own | 2 and 5% |
 | `per-muscle-same-d05` | The three tracts with the same slow signal | common, through three tracts | 5% |
+| `one-tract-d00-sK`, `-d02-sK`, `-d05-sK`, `per-muscle-own-d02-sK`, `-d05-sK` (K = 2, 3, 4) | The five main conditions again, with another seed | as above | 0, 2 and 5% |
 
 **Slow signal.** Gaussian noise filtered below 5 Hz (4th-order Butterworth, forward and backward),
 with standard deviation 1, one point every 10 ms; the rate of the tract is 140*(1 + d*s(t)), and d,
@@ -25,6 +31,12 @@ the depth, is the standard deviation of the rate as a fraction of the mean. Seed
 for the single tract and for the SOL tract; 96 for the MG tract and 97 for the LG tract (only in
 `own`). From 6 to 16 s, the correlations between the three independent signals are 0.08 (SOL-MG),
 -0.04 (SOL-LG) and 0.01 (MG-LG).
+
+**Seeds.** A run without a suffix is seed 1. With seed k, the run takes seed k and the slow signals
+take the seeds of seed 1 plus 10(k-1) (the common signal and that of the SOL 95 + 10(k-1), the MG
+96 + 10(k-1), the LG 97 + 10(k-1)), so each seed changes the random numbers of the run and the
+signals. From 6 to 16 s, the correlations between the three independent signals are -0.17 to 0.20
+across the four seeds.
 
 **One tract per muscle.** `CM_ext` stays with the SOL only; the two inactive extensor tracts of the
 scenario, `RBE_ext` and `RBI_ext`, become copies of it (400 gamma axons of order 4 at 140/s, the
@@ -38,7 +50,8 @@ in the manifest), the engine, the seed, the duration, the number of outputs and 
 engine of all of them is `remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1`
 (the `remoto-cli.jar` of version 4.5.0,
 https://github.com/remoto-simulator/remoto/releases/tag/v4.5.0). The `made_with` column of
-`runs.csv` names the scripts that generated the scenarios (`sentido.py`, `por_musculo.py`); they are
+`runs.csv` names the scripts that generated the scenarios (`sentido.py`, `por_musculo.py`, and `sementes.py`
+for seeds 2 to 4); they are
 kept with the authors' working records and are not archived here, but the scenarios they generated
 are in `scenarios/`, one per run and named after it.
 
@@ -84,7 +97,7 @@ node paper/scripts/hash-run.js <rerun folder>\per-muscle-own-d02 paper/simulatio
 
 Checked on 2026-12-14 with this run: rerun from the scenario stored in `scenarios/`, on the same
 laptop and with the same jar, it gave all 125 outputs identical (`identical: 125 outputs`). The
-other eight runs were not rerun. A fresh clone of the authors' working repository with
+other 23 runs were not rerun. A fresh clone of the authors' working repository with
 `core.autocrlf=true` passed `index.py`: the `.gitattributes` in `paper/simulations/`, included
 here, keeps the files byte for byte.
 
@@ -95,17 +108,24 @@ python -P paper/coherence/coherence_data.py <Hug data>\IntraCoH paper/coherence/
 ```
 
 ```powershell
+python -P paper/coherence/seeds_data.py paper/simulations/coherence/runs paper/coherence/coherence.json paper/coherence/coherence_seeds.json
+```
+
+```powershell
 python -I paper/coherence/tables.py
 ```
 
 ```powershell
-node paper/coherence/fig_coherence.js paper/coherence/coherence.json out
+node paper/coherence/fig_coherence.js paper/coherence/coherence.json out paper/coherence/coherence_seeds.json
 ```
 
 `coherence.json` holds all the numbers; `tables.py` writes from it the coherence table of the paper
 (`paper/coherence/table_coherence.tex`, which, like the rest of the manuscript, is not part of this
 repository) and `results_coherence.csv`, with one row per condition and more columns than the
-table. `fig_coherence.js` writes Fig. 7 to the folder given as its last argument (`out` here, any
+table. `seeds_data.py` measures the 20 runs of the five main conditions (seeds 1 to 4) at the
+group sizes of the people and summarizes each measure across the seeds in `coherence_seeds.json`;
+with that file next to `coherence.json`, the table and panels e and f of the figure give the mean
+across the seeds. `fig_coherence.js` writes Fig. 7 to the folder given as its last argument (`out` here, any
 folder will do); in the paper the figure is drawn into `paper/figures`, which is not part of this
 repository. The human data (Hug et al. 2021) are not redistributed here; `paper/coherence/README.md`
 says how to download them.

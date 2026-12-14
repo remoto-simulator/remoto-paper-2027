@@ -1,0 +1,1931 @@
+{
+ "conditions": {
+  "hug_sampling_hz_assumed": 2048.0,
+  "window_ms": [
+   6000.0,
+   16000.0
+  ],
+  "mvc_nm": 180.4,
+  "draws": 100,
+  "seed": 1,
+  "window": "1 s, Hann, no overlap",
+  "bands_hz": {
+   "1-5": [
+    1,
+    5
+   ],
+   "15-30": [
+    15,
+    30
+   ],
+   "100-250": [
+    100,
+    250
+   ]
+  },
+  "seeds": "seed k: run seed k; slow signals with the seeds of seed 1 plus 10(k-1)",
+  "human_n": {
+   "SOL": 3,
+   "GM": 7,
+   "GL": 4
+  },
+  "pair_n": {
+   "GM-SOL": {
+    "matched": 2,
+    "min": 5
+   },
+   "GM-GL": {
+    "matched": 4,
+    "min": 8
+   },
+   "GL-SOL": {
+    "matched": 2,
+    "min": 3
+   }
+  }
+ },
+ "runs": {
+  "one-tract-d00": {
+   "1": {
+    "run": "one-tract-d00",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "c29916c77f1800bc8a51bbd83383868df11ae114882c13a62814947bfa7d02da",
+    "torque_mean_pct_mvc": 46.826,
+    "torque_sd_pct_mvc": 0.3313,
+    "within_SOL": 0.1318,
+    "within_all_SOL": 0.8783,
+    "units_per_group_all_SOL": 328,
+    "isi_cv_SOL": 0.0416,
+    "rate_SOL": 20.06,
+    "within_GM": 0.1476,
+    "within_all_GM": 0.6793,
+    "units_per_group_all_GM": 124,
+    "isi_cv_GM": 0.0426,
+    "rate_GM": 20.02,
+    "within_GL": 0.1337,
+    "within_all_GL": 0.5052,
+    "units_per_group_all_GL": 53,
+    "isi_cv_GL": 0.043,
+    "rate_GL": 19.94,
+    "between_GM-SOL": 0.1171,
+    "within_matched_GM-SOL": 0.11895,
+    "within_matched_min_GM-SOL": 0.1176,
+    "between_GM-GL": 0.123,
+    "within_matched_GM-GL": 0.1341,
+    "within_matched_min_GM-GL": 0.1337,
+    "between_GL-SOL": 0.1095,
+    "within_matched_GL-SOL": 0.12410000000000002,
+    "within_matched_min_GL-SOL": 0.1203,
+    "between_all_SOL-GM": 0.8494,
+    "units_per_group_between_all_SOL-GM": 249,
+    "between_all_SOL-GL": 0.7344,
+    "units_per_group_between_all_SOL-GL": 107,
+    "between_all_GM-GL": 0.7178,
+    "units_per_group_between_all_GM-GL": 107
+   },
+   "2": {
+    "run": "one-tract-d00-s2",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "2b72c12c9392c72f476425a78ccaa8326093d5fdbf8a31c12e9265feec0bf2f1",
+    "torque_mean_pct_mvc": 47.953,
+    "torque_sd_pct_mvc": 0.4714,
+    "within_SOL": 0.1268,
+    "within_all_SOL": 0.8645,
+    "units_per_group_all_SOL": 332,
+    "isi_cv_SOL": 0.0436,
+    "rate_SOL": 19.45,
+    "within_GM": 0.1553,
+    "within_all_GM": 0.7075,
+    "units_per_group_all_GM": 123,
+    "isi_cv_GM": 0.0432,
+    "rate_GM": 19.38,
+    "within_GL": 0.1436,
+    "within_all_GL": 0.5731,
+    "units_per_group_all_GL": 52,
+    "isi_cv_GL": 0.0417,
+    "rate_GL": 20.01,
+    "between_GM-SOL": 0.1117,
+    "within_matched_GM-SOL": 0.10880000000000001,
+    "within_matched_min_GM-SOL": 0.1074,
+    "between_GM-GL": 0.1278,
+    "within_matched_GM-GL": 0.1347,
+    "within_matched_min_GM-GL": 0.1258,
+    "between_GL-SOL": 0.1107,
+    "within_matched_GL-SOL": 0.1163,
+    "within_matched_min_GL-SOL": 0.1102,
+    "between_all_SOL-GM": 0.8619,
+    "units_per_group_between_all_SOL-GM": 246,
+    "between_all_SOL-GL": 0.6771,
+    "units_per_group_between_all_SOL-GL": 104,
+    "between_all_GM-GL": 0.7313,
+    "units_per_group_between_all_GM-GL": 104
+   },
+   "3": {
+    "run": "one-tract-d00-s3",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "4afeb3028a2cd4b8c6b0f7aced99a0a7f8606d92a7a7a2d9d5b247e0a67ceb48",
+    "torque_mean_pct_mvc": 45.911,
+    "torque_sd_pct_mvc": 0.2732,
+    "within_SOL": 0.1202,
+    "within_all_SOL": 0.8629,
+    "units_per_group_all_SOL": 327,
+    "isi_cv_SOL": 0.042,
+    "rate_SOL": 19.78,
+    "within_GM": 0.1666,
+    "within_all_GM": 0.6551,
+    "units_per_group_all_GM": 119,
+    "isi_cv_GM": 0.0417,
+    "rate_GM": 20.24,
+    "within_GL": 0.124,
+    "within_all_GL": 0.4781,
+    "units_per_group_all_GL": 52,
+    "isi_cv_GL": 0.0409,
+    "rate_GL": 20.1,
+    "between_GM-SOL": 0.1171,
+    "within_matched_GM-SOL": 0.1111,
+    "within_matched_min_GM-SOL": 0.1078,
+    "between_GM-GL": 0.1188,
+    "within_matched_GM-GL": 0.12645,
+    "within_matched_min_GM-GL": 0.124,
+    "between_GL-SOL": 0.105,
+    "within_matched_GL-SOL": 0.1128,
+    "within_matched_min_GL-SOL": 0.1112,
+    "between_all_SOL-GM": 0.7964,
+    "units_per_group_between_all_SOL-GM": 238,
+    "between_all_SOL-GL": 0.6057,
+    "units_per_group_between_all_SOL-GL": 104,
+    "between_all_GM-GL": 0.634,
+    "units_per_group_between_all_GM-GL": 104
+   },
+   "4": {
+    "run": "one-tract-d00-s4",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "4163e86bcd486c91135ce5462bc653c50d3e703381253a81ce51900ee611c255",
+    "torque_mean_pct_mvc": 46.148,
+    "torque_sd_pct_mvc": 0.3358,
+    "within_SOL": 0.1088,
+    "within_all_SOL": 0.8071,
+    "units_per_group_all_SOL": 327,
+    "isi_cv_SOL": 0.0423,
+    "rate_SOL": 19.68,
+    "within_GM": 0.1416,
+    "within_all_GM": 0.6069,
+    "units_per_group_all_GM": 123,
+    "isi_cv_GM": 0.0437,
+    "rate_GM": 19.95,
+    "within_GL": 0.1125,
+    "within_all_GL": 0.4206,
+    "units_per_group_all_GL": 53,
+    "isi_cv_GL": 0.0421,
+    "rate_GL": 19.66,
+    "between_GM-SOL": 0.0984,
+    "within_matched_GM-SOL": 0.10475,
+    "within_matched_min_GM-SOL": 0.0983,
+    "between_GM-GL": 0.1079,
+    "within_matched_GM-GL": 0.12115000000000001,
+    "within_matched_min_GM-GL": 0.1125,
+    "between_GL-SOL": 0.1101,
+    "within_matched_GL-SOL": 0.10355,
+    "within_matched_min_GL-SOL": 0.0983,
+    "between_all_SOL-GM": 0.7764,
+    "units_per_group_between_all_SOL-GM": 246,
+    "between_all_SOL-GL": 0.5897,
+    "units_per_group_between_all_SOL-GL": 106,
+    "between_all_GM-GL": 0.5786,
+    "units_per_group_between_all_GM-GL": 106
+   }
+  },
+  "one-tract-d02": {
+   "1": {
+    "run": "one-tract-d02",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "498962ebc91efdd80cbbdfe6f1b30135557a097e0e2cab84e43d8a95dd4adba9",
+    "torque_mean_pct_mvc": 47.152,
+    "torque_sd_pct_mvc": 1.0357,
+    "within_SOL": 0.3393,
+    "within_all_SOL": 0.9755,
+    "units_per_group_all_SOL": 335,
+    "isi_cv_SOL": 0.0478,
+    "rate_SOL": 19.96,
+    "within_GM": 0.5073,
+    "within_all_GM": 0.9411,
+    "units_per_group_all_GM": 127,
+    "isi_cv_GM": 0.0465,
+    "rate_GM": 19.77,
+    "within_GL": 0.3865,
+    "within_all_GL": 0.8658,
+    "units_per_group_all_GL": 54,
+    "isi_cv_GL": 0.0472,
+    "rate_GL": 19.88,
+    "between_GM-SOL": 0.2706,
+    "within_matched_GM-SOL": 0.2782,
+    "within_matched_min_GM-SOL": 0.2712,
+    "between_GM-GL": 0.3852,
+    "within_matched_GM-GL": 0.39615,
+    "within_matched_min_GM-GL": 0.3865,
+    "between_GL-SOL": 0.2674,
+    "within_matched_GL-SOL": 0.2721,
+    "within_matched_min_GL-SOL": 0.2712,
+    "between_all_SOL-GM": 0.9694,
+    "units_per_group_between_all_SOL-GM": 255,
+    "between_all_SOL-GL": 0.9308,
+    "units_per_group_between_all_SOL-GL": 109,
+    "between_all_GM-GL": 0.9301,
+    "units_per_group_between_all_GM-GL": 109
+   },
+   "2": {
+    "run": "one-tract-d02-s2",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "15205c2c529e00dbf88cdd4f2525d3b39a3c7190ac718e5f68a0abf61c580632",
+    "torque_mean_pct_mvc": 48.155,
+    "torque_sd_pct_mvc": 1.0418,
+    "within_SOL": 0.3082,
+    "within_all_SOL": 0.9693,
+    "units_per_group_all_SOL": 337,
+    "isi_cv_SOL": 0.0489,
+    "rate_SOL": 19.41,
+    "within_GM": 0.471,
+    "within_all_GM": 0.9289,
+    "units_per_group_all_GM": 124,
+    "isi_cv_GM": 0.0496,
+    "rate_GM": 19.29,
+    "within_GL": 0.3468,
+    "within_all_GL": 0.8369,
+    "units_per_group_all_GL": 53,
+    "isi_cv_GL": 0.0474,
+    "rate_GL": 20.01,
+    "between_GM-SOL": 0.2443,
+    "within_matched_GM-SOL": 0.2469,
+    "within_matched_min_GM-SOL": 0.2451,
+    "between_GM-GL": 0.3565,
+    "within_matched_GM-GL": 0.3547,
+    "within_matched_min_GM-GL": 0.3468,
+    "between_GL-SOL": 0.2486,
+    "within_matched_GL-SOL": 0.23475000000000001,
+    "within_matched_min_GL-SOL": 0.2244,
+    "between_all_SOL-GM": 0.954,
+    "units_per_group_between_all_SOL-GM": 249,
+    "between_all_SOL-GL": 0.9152,
+    "units_per_group_between_all_SOL-GL": 107,
+    "between_all_GM-GL": 0.9116,
+    "units_per_group_between_all_GM-GL": 107
+   },
+   "3": {
+    "run": "one-tract-d02-s3",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "cd157d657534134c129311a486d15fef3fa62d2b941acb82fc0925cf76516e55",
+    "torque_mean_pct_mvc": 46.394,
+    "torque_sd_pct_mvc": 0.9235,
+    "within_SOL": 0.394,
+    "within_all_SOL": 0.9804,
+    "units_per_group_all_SOL": 333,
+    "isi_cv_SOL": 0.048,
+    "rate_SOL": 19.74,
+    "within_GM": 0.6015,
+    "within_all_GM": 0.954,
+    "units_per_group_all_GM": 121,
+    "isi_cv_GM": 0.0468,
+    "rate_GM": 20.28,
+    "within_GL": 0.4227,
+    "within_all_GL": 0.879,
+    "units_per_group_all_GL": 53,
+    "isi_cv_GL": 0.0481,
+    "rate_GL": 19.96,
+    "between_GM-SOL": 0.3407,
+    "within_matched_GM-SOL": 0.33999999999999997,
+    "within_matched_min_GM-SOL": 0.3334,
+    "between_GM-GL": 0.4528,
+    "within_matched_GM-GL": 0.45865,
+    "within_matched_min_GM-GL": 0.4227,
+    "between_GL-SOL": 0.3185,
+    "within_matched_GL-SOL": 0.32594999999999996,
+    "within_matched_min_GL-SOL": 0.3185,
+    "between_all_SOL-GM": 0.9814,
+    "units_per_group_between_all_SOL-GM": 242,
+    "between_all_SOL-GL": 0.93,
+    "units_per_group_between_all_SOL-GL": 106,
+    "between_all_GM-GL": 0.9294,
+    "units_per_group_between_all_GM-GL": 106
+   },
+   "4": {
+    "run": "one-tract-d02-s4",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "96313b0af6c55d2db735e4e512e0a130759c9d3463b962e3ff14539d3d265a00",
+    "torque_mean_pct_mvc": 46.387,
+    "torque_sd_pct_mvc": 0.9635,
+    "within_SOL": 0.3271,
+    "within_all_SOL": 0.9748,
+    "units_per_group_all_SOL": 329,
+    "isi_cv_SOL": 0.0468,
+    "rate_SOL": 19.67,
+    "within_GM": 0.486,
+    "within_all_GM": 0.9376,
+    "units_per_group_all_GM": 126,
+    "isi_cv_GM": 0.0461,
+    "rate_GM": 19.88,
+    "within_GL": 0.3575,
+    "within_all_GL": 0.863,
+    "units_per_group_all_GL": 52,
+    "isi_cv_GL": 0.0477,
+    "rate_GL": 19.67,
+    "between_GM-SOL": 0.2709,
+    "within_matched_GM-SOL": 0.28380000000000005,
+    "within_matched_min_GM-SOL": 0.2805,
+    "between_GM-GL": 0.3891,
+    "within_matched_GM-GL": 0.37134999999999996,
+    "within_matched_min_GM-GL": 0.3575,
+    "between_GL-SOL": 0.2618,
+    "within_matched_GL-SOL": 0.26980000000000004,
+    "within_matched_min_GL-SOL": 0.2525,
+    "between_all_SOL-GM": 0.9627,
+    "units_per_group_between_all_SOL-GM": 253,
+    "between_all_SOL-GL": 0.9213,
+    "units_per_group_between_all_SOL-GL": 104,
+    "between_all_GM-GL": 0.9302,
+    "units_per_group_between_all_GM-GL": 104
+   }
+  },
+  "one-tract-d05": {
+   "1": {
+    "run": "one-tract-d05",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "adc51861f3577a81e688f4c6c07c072995a35010a258c3a34f74c874073242b3",
+    "torque_mean_pct_mvc": 48.248,
+    "torque_sd_pct_mvc": 2.6502,
+    "within_SOL": 0.6558,
+    "within_all_SOL": 0.9943,
+    "units_per_group_all_SOL": 361,
+    "isi_cv_SOL": 0.0709,
+    "rate_SOL": 19.5,
+    "within_GM": 0.7886,
+    "within_all_GM": 0.9843,
+    "units_per_group_all_GM": 135,
+    "isi_cv_GM": 0.0713,
+    "rate_GM": 19.64,
+    "within_GL": 0.6721,
+    "within_all_GL": 0.9606,
+    "units_per_group_all_GL": 58,
+    "isi_cv_GL": 0.0716,
+    "rate_GL": 19.86,
+    "between_GM-SOL": 0.5796,
+    "within_matched_GM-SOL": 0.5796,
+    "within_matched_min_GM-SOL": 0.5735,
+    "between_GM-GL": 0.6797,
+    "within_matched_GM-GL": 0.68205,
+    "within_matched_min_GM-GL": 0.6721,
+    "between_GL-SOL": 0.5738,
+    "within_matched_GL-SOL": 0.5731999999999999,
+    "within_matched_min_GL-SOL": 0.5607,
+    "between_all_SOL-GM": 0.9901,
+    "units_per_group_between_all_SOL-GM": 270,
+    "between_all_SOL-GL": 0.9832,
+    "units_per_group_between_all_SOL-GL": 117,
+    "between_all_GM-GL": 0.9844,
+    "units_per_group_between_all_GM-GL": 117
+   },
+   "2": {
+    "run": "one-tract-d05-s2",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "3abeb025a7e342c8a4c2f9f3b453dfa29f98e5119dff471675fd2563b8c3d1fc",
+    "torque_mean_pct_mvc": 49.002,
+    "torque_sd_pct_mvc": 2.414,
+    "within_SOL": 0.6681,
+    "within_all_SOL": 0.9942,
+    "units_per_group_all_SOL": 358,
+    "isi_cv_SOL": 0.0737,
+    "rate_SOL": 19.17,
+    "within_GM": 0.7799,
+    "within_all_GM": 0.9831,
+    "units_per_group_all_GM": 132,
+    "isi_cv_GM": 0.0746,
+    "rate_GM": 19.06,
+    "within_GL": 0.7073,
+    "within_all_GL": 0.9643,
+    "units_per_group_all_GL": 57,
+    "isi_cv_GL": 0.0716,
+    "rate_GL": 19.25,
+    "between_GM-SOL": 0.5732,
+    "within_matched_GM-SOL": 0.5931500000000001,
+    "within_matched_min_GM-SOL": 0.5875,
+    "between_GM-GL": 0.6876,
+    "within_matched_GM-GL": 0.6965,
+    "within_matched_min_GM-GL": 0.6857,
+    "between_GL-SOL": 0.5749,
+    "within_matched_GL-SOL": 0.5969,
+    "within_matched_min_GL-SOL": 0.595,
+    "between_all_SOL-GM": 0.9929,
+    "units_per_group_between_all_SOL-GM": 265,
+    "between_all_SOL-GL": 0.9796,
+    "units_per_group_between_all_SOL-GL": 114,
+    "between_all_GM-GL": 0.9783,
+    "units_per_group_between_all_GM-GL": 114
+   },
+   "3": {
+    "run": "one-tract-d05-s3",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "08b957b1e771c6cfb7d2054a4f1624217276251c9222871b7bb7817238bedd88",
+    "torque_mean_pct_mvc": 47.77,
+    "torque_sd_pct_mvc": 2.3686,
+    "within_SOL": 0.6988,
+    "within_all_SOL": 0.9956,
+    "units_per_group_all_SOL": 352,
+    "isi_cv_SOL": 0.0755,
+    "rate_SOL": 19.31,
+    "within_GM": 0.836,
+    "within_all_GM": 0.9885,
+    "units_per_group_all_GM": 130,
+    "isi_cv_GM": 0.0707,
+    "rate_GM": 19.77,
+    "within_GL": 0.7443,
+    "within_all_GL": 0.9725,
+    "units_per_group_all_GL": 55,
+    "isi_cv_GL": 0.0744,
+    "rate_GL": 19.68,
+    "between_GM-SOL": 0.638,
+    "within_matched_GM-SOL": 0.63045,
+    "within_matched_min_GM-SOL": 0.6302,
+    "between_GM-GL": 0.7468,
+    "within_matched_GM-GL": 0.74795,
+    "within_matched_min_GM-GL": 0.7443,
+    "between_GL-SOL": 0.6423,
+    "within_matched_GL-SOL": 0.6465000000000001,
+    "within_matched_min_GL-SOL": 0.6307,
+    "between_all_SOL-GM": 0.9942,
+    "units_per_group_between_all_SOL-GM": 261,
+    "between_all_SOL-GL": 0.9893,
+    "units_per_group_between_all_SOL-GL": 111,
+    "between_all_GM-GL": 0.9894,
+    "units_per_group_between_all_GM-GL": 111
+   },
+   "4": {
+    "run": "one-tract-d05-s4",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "12a3321b0e024dc35051cda858137fc069ed0e66947f3e57fee1a9bf9e64bf3c",
+    "torque_mean_pct_mvc": 47.413,
+    "torque_sd_pct_mvc": 2.3191,
+    "within_SOL": 0.6672,
+    "within_all_SOL": 0.9946,
+    "units_per_group_all_SOL": 348,
+    "isi_cv_SOL": 0.0713,
+    "rate_SOL": 19.36,
+    "within_GM": 0.782,
+    "within_all_GM": 0.9849,
+    "units_per_group_all_GM": 132,
+    "isi_cv_GM": 0.0696,
+    "rate_GM": 19.5,
+    "within_GL": 0.6841,
+    "within_all_GL": 0.9657,
+    "units_per_group_all_GL": 57,
+    "isi_cv_GL": 0.0684,
+    "rate_GL": 19.3,
+    "between_GM-SOL": 0.5907,
+    "within_matched_GM-SOL": 0.5925,
+    "within_matched_min_GM-SOL": 0.5842,
+    "between_GM-GL": 0.7066,
+    "within_matched_GM-GL": 0.6907000000000001,
+    "within_matched_min_GM-GL": 0.6841,
+    "between_GL-SOL": 0.5703,
+    "within_matched_GL-SOL": 0.5766,
+    "within_matched_min_GL-SOL": 0.5524,
+    "between_all_SOL-GM": 0.994,
+    "units_per_group_between_all_SOL-GM": 264,
+    "between_all_SOL-GL": 0.9847,
+    "units_per_group_between_all_SOL-GL": 115,
+    "between_all_GM-GL": 0.9854,
+    "units_per_group_between_all_GM-GL": 115
+   }
+  },
+  "per-muscle-own-d02": {
+   "1": {
+    "run": "per-muscle-own-d02",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "4ddbba6e62adbd1806f01d91478c5c2f332822fadc180946a4ddf3fee541170a",
+    "torque_mean_pct_mvc": 47.813,
+    "torque_sd_pct_mvc": 0.829,
+    "within_SOL": 0.3516,
+    "within_all_SOL": 0.9746,
+    "units_per_group_all_SOL": 332,
+    "isi_cv_SOL": 0.0478,
+    "rate_SOL": 19.6,
+    "within_GM": 0.5142,
+    "within_all_GM": 0.9378,
+    "units_per_group_all_GM": 127,
+    "isi_cv_GM": 0.0494,
+    "rate_GM": 19.91,
+    "within_GL": 0.3667,
+    "within_all_GL": 0.862,
+    "units_per_group_all_GL": 54,
+    "isi_cv_GL": 0.0487,
+    "rate_GL": 19.64,
+    "between_GM-SOL": 0.127,
+    "within_matched_GM-SOL": 0.2954,
+    "within_matched_min_GM-SOL": 0.2892,
+    "between_GM-GL": 0.0858,
+    "within_matched_GM-GL": 0.39065000000000005,
+    "within_matched_min_GM-GL": 0.3667,
+    "between_GL-SOL": 0.1183,
+    "within_matched_GL-SOL": 0.28085000000000004,
+    "within_matched_min_GL-SOL": 0.2725,
+    "between_all_SOL-GM": 0.2207,
+    "units_per_group_between_all_SOL-GM": 255,
+    "between_all_SOL-GL": 0.1767,
+    "units_per_group_between_all_SOL-GL": 109,
+    "between_all_GM-GL": 0.0744,
+    "units_per_group_between_all_GM-GL": 109
+   },
+   "2": {
+    "run": "per-muscle-own-d02-s2",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "d8e9bb47da372425257b452136a6c8e00dd725be608132982a2cf51647f323db",
+    "torque_mean_pct_mvc": 47.902,
+    "torque_sd_pct_mvc": 0.8283,
+    "within_SOL": 0.3194,
+    "within_all_SOL": 0.9756,
+    "units_per_group_all_SOL": 337,
+    "isi_cv_SOL": 0.0472,
+    "rate_SOL": 19.7,
+    "within_GM": 0.5796,
+    "within_all_GM": 0.9506,
+    "units_per_group_all_GM": 128,
+    "isi_cv_GM": 0.0499,
+    "rate_GM": 19.47,
+    "within_GL": 0.4481,
+    "within_all_GL": 0.8902,
+    "units_per_group_all_GL": 53,
+    "isi_cv_GL": 0.0499,
+    "rate_GL": 19.12,
+    "between_GM-SOL": 0.0893,
+    "within_matched_GM-SOL": 0.31279999999999997,
+    "within_matched_min_GM-SOL": 0.2652,
+    "between_GM-GL": 0.092,
+    "within_matched_GM-GL": 0.46125,
+    "within_matched_min_GM-GL": 0.4481,
+    "between_GL-SOL": 0.1023,
+    "within_matched_GL-SOL": 0.2914,
+    "within_matched_min_GL-SOL": 0.2652,
+    "between_all_SOL-GM": 0.0504,
+    "units_per_group_between_all_SOL-GM": 256,
+    "between_all_SOL-GL": 0.1362,
+    "units_per_group_between_all_SOL-GL": 107,
+    "between_all_GM-GL": 0.0738,
+    "units_per_group_between_all_GM-GL": 107
+   },
+   "3": {
+    "run": "per-muscle-own-d02-s3",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "2dc6c0c95721aed4ed4741486030ffea4e125fc5b012bc92afff24a94f06d3ba",
+    "torque_mean_pct_mvc": 46.955,
+    "torque_sd_pct_mvc": 0.7872,
+    "within_SOL": 0.4103,
+    "within_all_SOL": 0.9832,
+    "units_per_group_all_SOL": 333,
+    "isi_cv_SOL": 0.0489,
+    "rate_SOL": 19.86,
+    "within_GM": 0.5765,
+    "within_all_GM": 0.9544,
+    "units_per_group_all_GM": 124,
+    "isi_cv_GM": 0.0486,
+    "rate_GM": 19.95,
+    "within_GL": 0.4081,
+    "within_all_GL": 0.8936,
+    "units_per_group_all_GL": 56,
+    "isi_cv_GL": 0.0491,
+    "rate_GL": 20.01,
+    "between_GM-SOL": 0.087,
+    "within_matched_GM-SOL": 0.34040000000000004,
+    "within_matched_min_GM-SOL": 0.3382,
+    "between_GM-GL": 0.0874,
+    "within_matched_GM-GL": 0.4488,
+    "within_matched_min_GM-GL": 0.4081,
+    "between_GL-SOL": 0.0857,
+    "within_matched_GL-SOL": 0.3204,
+    "within_matched_min_GL-SOL": 0.3026,
+    "between_all_SOL-GM": 0.0557,
+    "units_per_group_between_all_SOL-GM": 248,
+    "between_all_SOL-GL": 0.0408,
+    "units_per_group_between_all_SOL-GL": 112,
+    "between_all_GM-GL": 0.0697,
+    "units_per_group_between_all_GM-GL": 112
+   },
+   "4": {
+    "run": "per-muscle-own-d02-s4",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "d66c0f8d14bea88bbb870c5a8279f2cf4dbb49eff3f18c970c9688953c5e5367",
+    "torque_mean_pct_mvc": 47.034,
+    "torque_sd_pct_mvc": 0.6124,
+    "within_SOL": 0.3439,
+    "within_all_SOL": 0.9755,
+    "units_per_group_all_SOL": 331,
+    "isi_cv_SOL": 0.0459,
+    "rate_SOL": 19.83,
+    "within_GM": 0.4979,
+    "within_all_GM": 0.9374,
+    "units_per_group_all_GM": 121,
+    "isi_cv_GM": 0.0476,
+    "rate_GM": 20.03,
+    "within_GL": 0.3996,
+    "within_all_GL": 0.8713,
+    "units_per_group_all_GL": 54,
+    "isi_cv_GL": 0.0493,
+    "rate_GL": 19.85,
+    "between_GM-SOL": 0.0981,
+    "within_matched_GM-SOL": 0.27785000000000004,
+    "within_matched_min_GM-SOL": 0.2721,
+    "between_GM-GL": 0.1205,
+    "within_matched_GM-GL": 0.40080000000000005,
+    "within_matched_min_GM-GL": 0.3996,
+    "between_GL-SOL": 0.1006,
+    "within_matched_GL-SOL": 0.28125,
+    "within_matched_min_GL-SOL": 0.2721,
+    "between_all_SOL-GM": 0.1111,
+    "units_per_group_between_all_SOL-GM": 243,
+    "between_all_SOL-GL": 0.0667,
+    "units_per_group_between_all_SOL-GL": 109,
+    "between_all_GM-GL": 0.1914,
+    "units_per_group_between_all_GM-GL": 109
+   }
+  },
+  "per-muscle-own-d05": {
+   "1": {
+    "run": "per-muscle-own-d05",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "4a11bfae3c2be1e4e01fc45ac76da91d83cba8c2b0a433cad3afcebb834651e7",
+    "torque_mean_pct_mvc": 48.733,
+    "torque_sd_pct_mvc": 1.9198,
+    "within_SOL": 0.6475,
+    "within_all_SOL": 0.9944,
+    "units_per_group_all_SOL": 360,
+    "isi_cv_SOL": 0.0717,
+    "rate_SOL": 19.37,
+    "within_GM": 0.7564,
+    "within_all_GM": 0.983,
+    "units_per_group_all_GM": 134,
+    "isi_cv_GM": 0.0776,
+    "rate_GM": 19.49,
+    "within_GL": 0.7175,
+    "within_all_GL": 0.9642,
+    "units_per_group_all_GL": 56,
+    "isi_cv_GL": 0.0775,
+    "rate_GL": 19.41,
+    "between_GM-SOL": 0.1266,
+    "within_matched_GM-SOL": 0.5707,
+    "within_matched_min_GM-SOL": 0.5623,
+    "between_GM-GL": 0.0562,
+    "within_matched_GM-GL": 0.6936,
+    "within_matched_min_GM-GL": 0.6697,
+    "between_GL-SOL": 0.1239,
+    "within_matched_GL-SOL": 0.6001,
+    "within_matched_min_GL-SOL": 0.5791,
+    "between_all_SOL-GM": 0.1457,
+    "units_per_group_between_all_SOL-GM": 268,
+    "between_all_SOL-GL": 0.126,
+    "units_per_group_between_all_SOL-GL": 112,
+    "between_all_GM-GL": 0.0483,
+    "units_per_group_between_all_GM-GL": 112
+   },
+   "2": {
+    "run": "per-muscle-own-d05-s2",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "e35dd54bb1ea7c5b9dfb9d257bd6e9689924428092244aec6ad313ebc988e834",
+    "torque_mean_pct_mvc": 48.842,
+    "torque_sd_pct_mvc": 1.9658,
+    "within_SOL": 0.6631,
+    "within_all_SOL": 0.9949,
+    "units_per_group_all_SOL": 361,
+    "isi_cv_SOL": 0.075,
+    "rate_SOL": 19.27,
+    "within_GM": 0.8056,
+    "within_all_GM": 0.9844,
+    "units_per_group_all_GM": 137,
+    "isi_cv_GM": 0.0777,
+    "rate_GM": 18.92,
+    "within_GL": 0.7224,
+    "within_all_GL": 0.9664,
+    "units_per_group_all_GL": 57,
+    "isi_cv_GL": 0.0681,
+    "rate_GL": 18.98,
+    "between_GM-SOL": 0.069,
+    "within_matched_GM-SOL": 0.6168,
+    "within_matched_min_GM-SOL": 0.6041,
+    "between_GM-GL": 0.0875,
+    "within_matched_GM-GL": 0.72765,
+    "within_matched_min_GM-GL": 0.7224,
+    "between_GL-SOL": 0.0981,
+    "within_matched_GL-SOL": 0.6134,
+    "within_matched_min_GL-SOL": 0.6041,
+    "between_all_SOL-GM": 0.0451,
+    "units_per_group_between_all_SOL-GM": 274,
+    "between_all_SOL-GL": 0.119,
+    "units_per_group_between_all_SOL-GL": 114,
+    "between_all_GM-GL": 0.0667,
+    "units_per_group_between_all_GM-GL": 114
+   },
+   "3": {
+    "run": "per-muscle-own-d05-s3",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "312005ffba271607aeebada079f9b6128081fd9cda7859f952313b2367a5edf5",
+    "torque_mean_pct_mvc": 48.08,
+    "torque_sd_pct_mvc": 1.718,
+    "within_SOL": 0.7095,
+    "within_all_SOL": 0.9956,
+    "units_per_group_all_SOL": 351,
+    "isi_cv_SOL": 0.0741,
+    "rate_SOL": 19.6,
+    "within_GM": 0.8335,
+    "within_all_GM": 0.988,
+    "units_per_group_all_GM": 129,
+    "isi_cv_GM": 0.075,
+    "rate_GM": 19.18,
+    "within_GL": 0.7317,
+    "within_all_GL": 0.9704,
+    "units_per_group_all_GL": 57,
+    "isi_cv_GL": 0.0736,
+    "rate_GL": 19.78,
+    "between_GM-SOL": 0.0853,
+    "within_matched_GM-SOL": 0.6346499999999999,
+    "within_matched_min_GM-SOL": 0.6263,
+    "between_GM-GL": 0.0914,
+    "within_matched_GM-GL": 0.7422,
+    "within_matched_min_GM-GL": 0.7317,
+    "between_GL-SOL": 0.0768,
+    "within_matched_GL-SOL": 0.64295,
+    "within_matched_min_GL-SOL": 0.6429,
+    "between_all_SOL-GM": 0.0613,
+    "units_per_group_between_all_SOL-GM": 259,
+    "between_all_SOL-GL": 0.0532,
+    "units_per_group_between_all_SOL-GL": 115,
+    "between_all_GM-GL": 0.0872,
+    "units_per_group_between_all_GM-GL": 115
+   },
+   "4": {
+    "run": "per-muscle-own-d05-s4",
+    "engine": "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+    "scenario_sha256": "c37abbbac5535c943d006d3aa04746cc612645a48343c0cbc30c792dee21ec2a",
+    "torque_mean_pct_mvc": 48.116,
+    "torque_sd_pct_mvc": 1.5744,
+    "within_SOL": 0.671,
+    "within_all_SOL": 0.9941,
+    "units_per_group_all_SOL": 353,
+    "isi_cv_SOL": 0.0676,
+    "rate_SOL": 19.45,
+    "within_GM": 0.782,
+    "within_all_GM": 0.9858,
+    "units_per_group_all_GM": 131,
+    "isi_cv_GM": 0.0744,
+    "rate_GM": 19.38,
+    "within_GL": 0.6711,
+    "within_all_GL": 0.964,
+    "units_per_group_all_GL": 58,
+    "isi_cv_GL": 0.0769,
+    "rate_GL": 19.53,
+    "between_GM-SOL": 0.1048,
+    "within_matched_GM-SOL": 0.5847,
+    "within_matched_min_GM-SOL": 0.5832,
+    "between_GM-GL": 0.1094,
+    "within_matched_GM-GL": 0.6858500000000001,
+    "within_matched_min_GM-GL": 0.6711,
+    "between_GL-SOL": 0.0716,
+    "within_matched_GL-SOL": 0.5768,
+    "within_matched_min_GL-SOL": 0.5674,
+    "between_all_SOL-GM": 0.109,
+    "units_per_group_between_all_SOL-GM": 262,
+    "between_all_SOL-GL": 0.0443,
+    "units_per_group_between_all_SOL-GL": 116,
+    "between_all_GM-GL": 0.1186,
+    "units_per_group_between_all_GM-GL": 116
+   }
+  }
+ },
+ "summary": {
+  "one-tract-d00": {
+   "torque_mean_pct_mvc": {
+    "mean": 46.7095,
+    "sd": 0.9152,
+    "min": 45.911,
+    "max": 47.953,
+    "n": 4
+   },
+   "torque_sd_pct_mvc": {
+    "mean": 0.3529,
+    "sd": 0.084,
+    "min": 0.2732,
+    "max": 0.4714,
+    "n": 4
+   },
+   "within_SOL": {
+    "mean": 0.1219,
+    "sd": 0.0099,
+    "min": 0.1088,
+    "max": 0.1318,
+    "n": 4
+   },
+   "within_all_SOL": {
+    "mean": 0.8532,
+    "sd": 0.0315,
+    "min": 0.8071,
+    "max": 0.8783,
+    "n": 4
+   },
+   "units_per_group_all_SOL": {
+    "mean": 328.5,
+    "sd": 2.3805,
+    "min": 327,
+    "max": 332,
+    "n": 4
+   },
+   "isi_cv_SOL": {
+    "mean": 0.0424,
+    "sd": 0.0009,
+    "min": 0.0416,
+    "max": 0.0436,
+    "n": 4
+   },
+   "rate_SOL": {
+    "mean": 19.7425,
+    "sd": 0.2528,
+    "min": 19.45,
+    "max": 20.06,
+    "n": 4
+   },
+   "within_GM": {
+    "mean": 0.1528,
+    "sd": 0.0108,
+    "min": 0.1416,
+    "max": 0.1666,
+    "n": 4
+   },
+   "within_all_GM": {
+    "mean": 0.6622,
+    "sd": 0.0426,
+    "min": 0.6069,
+    "max": 0.7075,
+    "n": 4
+   },
+   "units_per_group_all_GM": {
+    "mean": 122.25,
+    "sd": 2.2174,
+    "min": 119,
+    "max": 124,
+    "n": 4
+   },
+   "isi_cv_GM": {
+    "mean": 0.0428,
+    "sd": 0.0009,
+    "min": 0.0417,
+    "max": 0.0437,
+    "n": 4
+   },
+   "rate_GM": {
+    "mean": 19.8975,
+    "sd": 0.3665,
+    "min": 19.38,
+    "max": 20.24,
+    "n": 4
+   },
+   "within_GL": {
+    "mean": 0.1285,
+    "sd": 0.0133,
+    "min": 0.1125,
+    "max": 0.1436,
+    "n": 4
+   },
+   "within_all_GL": {
+    "mean": 0.4943,
+    "sd": 0.0633,
+    "min": 0.4206,
+    "max": 0.5731,
+    "n": 4
+   },
+   "units_per_group_all_GL": {
+    "mean": 52.5,
+    "sd": 0.5774,
+    "min": 52,
+    "max": 53,
+    "n": 4
+   },
+   "isi_cv_GL": {
+    "mean": 0.0419,
+    "sd": 0.0009,
+    "min": 0.0409,
+    "max": 0.043,
+    "n": 4
+   },
+   "rate_GL": {
+    "mean": 19.9275,
+    "sd": 0.19,
+    "min": 19.66,
+    "max": 20.1,
+    "n": 4
+   },
+   "between_GM-SOL": {
+    "mean": 0.1111,
+    "sd": 0.0088,
+    "min": 0.0984,
+    "max": 0.1171,
+    "n": 4
+   },
+   "within_matched_GM-SOL": {
+    "mean": 0.1109,
+    "sd": 0.006,
+    "min": 0.1047,
+    "max": 0.119,
+    "n": 4
+   },
+   "within_matched_min_GM-SOL": {
+    "mean": 0.1078,
+    "sd": 0.0079,
+    "min": 0.0983,
+    "max": 0.1176,
+    "n": 4
+   },
+   "between_GM-GL": {
+    "mean": 0.1194,
+    "sd": 0.0085,
+    "min": 0.1079,
+    "max": 0.1278,
+    "n": 4
+   },
+   "within_matched_GM-GL": {
+    "mean": 0.1291,
+    "sd": 0.0065,
+    "min": 0.1212,
+    "max": 0.1347,
+    "n": 4
+   },
+   "within_matched_min_GM-GL": {
+    "mean": 0.124,
+    "sd": 0.0087,
+    "min": 0.1125,
+    "max": 0.1337,
+    "n": 4
+   },
+   "between_GL-SOL": {
+    "mean": 0.1088,
+    "sd": 0.0026,
+    "min": 0.105,
+    "max": 0.1107,
+    "n": 4
+   },
+   "within_matched_GL-SOL": {
+    "mean": 0.1142,
+    "sd": 0.0085,
+    "min": 0.1036,
+    "max": 0.1241,
+    "n": 4
+   },
+   "within_matched_min_GL-SOL": {
+    "mean": 0.11,
+    "sd": 0.009,
+    "min": 0.0983,
+    "max": 0.1203,
+    "n": 4
+   },
+   "between_all_SOL-GM": {
+    "mean": 0.821,
+    "sd": 0.0411,
+    "min": 0.7764,
+    "max": 0.8619,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GM": {
+    "mean": 244.75,
+    "sd": 4.717,
+    "min": 238,
+    "max": 249,
+    "n": 4
+   },
+   "between_all_SOL-GL": {
+    "mean": 0.6517,
+    "sd": 0.0669,
+    "min": 0.5897,
+    "max": 0.7344,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GL": {
+    "mean": 105.25,
+    "sd": 1.5,
+    "min": 104,
+    "max": 107,
+    "n": 4
+   },
+   "between_all_GM-GL": {
+    "mean": 0.6654,
+    "sd": 0.0721,
+    "min": 0.5786,
+    "max": 0.7313,
+    "n": 4
+   },
+   "units_per_group_between_all_GM-GL": {
+    "mean": 105.25,
+    "sd": 1.5,
+    "min": 104,
+    "max": 107,
+    "n": 4
+   }
+  },
+  "one-tract-d02": {
+   "torque_mean_pct_mvc": {
+    "mean": 47.022,
+    "sd": 0.8363,
+    "min": 46.387,
+    "max": 48.155,
+    "n": 4
+   },
+   "torque_sd_pct_mvc": {
+    "mean": 0.9911,
+    "sd": 0.0574,
+    "min": 0.9235,
+    "max": 1.0418,
+    "n": 4
+   },
+   "within_SOL": {
+    "mean": 0.3422,
+    "sd": 0.0369,
+    "min": 0.3082,
+    "max": 0.394,
+    "n": 4
+   },
+   "within_all_SOL": {
+    "mean": 0.975,
+    "sd": 0.0045,
+    "min": 0.9693,
+    "max": 0.9804,
+    "n": 4
+   },
+   "units_per_group_all_SOL": {
+    "mean": 333.5,
+    "sd": 3.4157,
+    "min": 329,
+    "max": 337,
+    "n": 4
+   },
+   "isi_cv_SOL": {
+    "mean": 0.0479,
+    "sd": 0.0009,
+    "min": 0.0468,
+    "max": 0.0489,
+    "n": 4
+   },
+   "rate_SOL": {
+    "mean": 19.695,
+    "sd": 0.2266,
+    "min": 19.41,
+    "max": 19.96,
+    "n": 4
+   },
+   "within_GM": {
+    "mean": 0.5164,
+    "sd": 0.0586,
+    "min": 0.471,
+    "max": 0.6015,
+    "n": 4
+   },
+   "within_all_GM": {
+    "mean": 0.9404,
+    "sd": 0.0104,
+    "min": 0.9289,
+    "max": 0.954,
+    "n": 4
+   },
+   "units_per_group_all_GM": {
+    "mean": 124.5,
+    "sd": 2.6458,
+    "min": 121,
+    "max": 127,
+    "n": 4
+   },
+   "isi_cv_GM": {
+    "mean": 0.0473,
+    "sd": 0.0016,
+    "min": 0.0461,
+    "max": 0.0496,
+    "n": 4
+   },
+   "rate_GM": {
+    "mean": 19.805,
+    "sd": 0.4073,
+    "min": 19.29,
+    "max": 20.28,
+    "n": 4
+   },
+   "within_GL": {
+    "mean": 0.3784,
+    "sd": 0.034,
+    "min": 0.3468,
+    "max": 0.4227,
+    "n": 4
+   },
+   "within_all_GL": {
+    "mean": 0.8612,
+    "sd": 0.0176,
+    "min": 0.8369,
+    "max": 0.879,
+    "n": 4
+   },
+   "units_per_group_all_GL": {
+    "mean": 53,
+    "sd": 0.8165,
+    "min": 52,
+    "max": 54,
+    "n": 4
+   },
+   "isi_cv_GL": {
+    "mean": 0.0476,
+    "sd": 0.0004,
+    "min": 0.0472,
+    "max": 0.0481,
+    "n": 4
+   },
+   "rate_GL": {
+    "mean": 19.88,
+    "sd": 0.1499,
+    "min": 19.67,
+    "max": 20.01,
+    "n": 4
+   },
+   "between_GM-SOL": {
+    "mean": 0.2816,
+    "sd": 0.0413,
+    "min": 0.2443,
+    "max": 0.3407,
+    "n": 4
+   },
+   "within_matched_GM-SOL": {
+    "mean": 0.2872,
+    "sd": 0.0387,
+    "min": 0.2469,
+    "max": 0.34,
+    "n": 4
+   },
+   "within_matched_min_GM-SOL": {
+    "mean": 0.2826,
+    "sd": 0.0371,
+    "min": 0.2451,
+    "max": 0.3334,
+    "n": 4
+   },
+   "between_GM-GL": {
+    "mean": 0.3959,
+    "sd": 0.0406,
+    "min": 0.3565,
+    "max": 0.4528,
+    "n": 4
+   },
+   "within_matched_GM-GL": {
+    "mean": 0.3952,
+    "sd": 0.0456,
+    "min": 0.3547,
+    "max": 0.4587,
+    "n": 4
+   },
+   "within_matched_min_GM-GL": {
+    "mean": 0.3784,
+    "sd": 0.034,
+    "min": 0.3468,
+    "max": 0.4227,
+    "n": 4
+   },
+   "between_GL-SOL": {
+    "mean": 0.2741,
+    "sd": 0.0306,
+    "min": 0.2486,
+    "max": 0.3185,
+    "n": 4
+   },
+   "within_matched_GL-SOL": {
+    "mean": 0.2757,
+    "sd": 0.0376,
+    "min": 0.2348,
+    "max": 0.3259,
+    "n": 4
+   },
+   "within_matched_min_GL-SOL": {
+    "mean": 0.2666,
+    "sd": 0.0396,
+    "min": 0.2244,
+    "max": 0.3185,
+    "n": 4
+   },
+   "between_all_SOL-GM": {
+    "mean": 0.9669,
+    "sd": 0.0116,
+    "min": 0.954,
+    "max": 0.9814,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GM": {
+    "mean": 249.75,
+    "sd": 5.7373,
+    "min": 242,
+    "max": 255,
+    "n": 4
+   },
+   "between_all_SOL-GL": {
+    "mean": 0.9243,
+    "sd": 0.0075,
+    "min": 0.9152,
+    "max": 0.9308,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GL": {
+    "mean": 106.5,
+    "sd": 2.0817,
+    "min": 104,
+    "max": 109,
+    "n": 4
+   },
+   "between_all_GM-GL": {
+    "mean": 0.9253,
+    "sd": 0.0092,
+    "min": 0.9116,
+    "max": 0.9302,
+    "n": 4
+   },
+   "units_per_group_between_all_GM-GL": {
+    "mean": 106.5,
+    "sd": 2.0817,
+    "min": 104,
+    "max": 109,
+    "n": 4
+   }
+  },
+  "one-tract-d05": {
+   "torque_mean_pct_mvc": {
+    "mean": 48.1082,
+    "sd": 0.687,
+    "min": 47.413,
+    "max": 49.002,
+    "n": 4
+   },
+   "torque_sd_pct_mvc": {
+    "mean": 2.438,
+    "sd": 0.1467,
+    "min": 2.3191,
+    "max": 2.6502,
+    "n": 4
+   },
+   "within_SOL": {
+    "mean": 0.6725,
+    "sd": 0.0184,
+    "min": 0.6558,
+    "max": 0.6988,
+    "n": 4
+   },
+   "within_all_SOL": {
+    "mean": 0.9947,
+    "sd": 0.0006,
+    "min": 0.9942,
+    "max": 0.9956,
+    "n": 4
+   },
+   "units_per_group_all_SOL": {
+    "mean": 354.75,
+    "sd": 5.8523,
+    "min": 348,
+    "max": 361,
+    "n": 4
+   },
+   "isi_cv_SOL": {
+    "mean": 0.0728,
+    "sd": 0.0022,
+    "min": 0.0709,
+    "max": 0.0755,
+    "n": 4
+   },
+   "rate_SOL": {
+    "mean": 19.335,
+    "sd": 0.1363,
+    "min": 19.17,
+    "max": 19.5,
+    "n": 4
+   },
+   "within_GM": {
+    "mean": 0.7966,
+    "sd": 0.0265,
+    "min": 0.7799,
+    "max": 0.836,
+    "n": 4
+   },
+   "within_all_GM": {
+    "mean": 0.9852,
+    "sd": 0.0023,
+    "min": 0.9831,
+    "max": 0.9885,
+    "n": 4
+   },
+   "units_per_group_all_GM": {
+    "mean": 132.25,
+    "sd": 2.0616,
+    "min": 130,
+    "max": 135,
+    "n": 4
+   },
+   "isi_cv_GM": {
+    "mean": 0.0716,
+    "sd": 0.0022,
+    "min": 0.0696,
+    "max": 0.0746,
+    "n": 4
+   },
+   "rate_GM": {
+    "mean": 19.4925,
+    "sd": 0.3087,
+    "min": 19.06,
+    "max": 19.77,
+    "n": 4
+   },
+   "within_GL": {
+    "mean": 0.702,
+    "sd": 0.0318,
+    "min": 0.6721,
+    "max": 0.7443,
+    "n": 4
+   },
+   "within_all_GL": {
+    "mean": 0.9658,
+    "sd": 0.005,
+    "min": 0.9606,
+    "max": 0.9725,
+    "n": 4
+   },
+   "units_per_group_all_GL": {
+    "mean": 56.75,
+    "sd": 1.2583,
+    "min": 55,
+    "max": 58,
+    "n": 4
+   },
+   "isi_cv_GL": {
+    "mean": 0.0715,
+    "sd": 0.0025,
+    "min": 0.0684,
+    "max": 0.0744,
+    "n": 4
+   },
+   "rate_GL": {
+    "mean": 19.5225,
+    "sd": 0.2958,
+    "min": 19.25,
+    "max": 19.86,
+    "n": 4
+   },
+   "between_GM-SOL": {
+    "mean": 0.5954,
+    "sd": 0.0293,
+    "min": 0.5732,
+    "max": 0.638,
+    "n": 4
+   },
+   "within_matched_GM-SOL": {
+    "mean": 0.5989,
+    "sd": 0.0219,
+    "min": 0.5796,
+    "max": 0.6304,
+    "n": 4
+   },
+   "within_matched_min_GM-SOL": {
+    "mean": 0.5938,
+    "sd": 0.025,
+    "min": 0.5735,
+    "max": 0.6302,
+    "n": 4
+   },
+   "between_GM-GL": {
+    "mean": 0.7052,
+    "sd": 0.03,
+    "min": 0.6797,
+    "max": 0.7468,
+    "n": 4
+   },
+   "within_matched_GM-GL": {
+    "mean": 0.7043,
+    "sd": 0.0297,
+    "min": 0.6821,
+    "max": 0.748,
+    "n": 4
+   },
+   "within_matched_min_GM-GL": {
+    "mean": 0.6966,
+    "sd": 0.0324,
+    "min": 0.6721,
+    "max": 0.7443,
+    "n": 4
+   },
+   "between_GL-SOL": {
+    "mean": 0.5903,
+    "sd": 0.0347,
+    "min": 0.5703,
+    "max": 0.6423,
+    "n": 4
+   },
+   "within_matched_GL-SOL": {
+    "mean": 0.5983,
+    "sd": 0.0338,
+    "min": 0.5732,
+    "max": 0.6465,
+    "n": 4
+   },
+   "within_matched_min_GL-SOL": {
+    "mean": 0.5847,
+    "sd": 0.0358,
+    "min": 0.5524,
+    "max": 0.6307,
+    "n": 4
+   },
+   "between_all_SOL-GM": {
+    "mean": 0.9928,
+    "sd": 0.0019,
+    "min": 0.9901,
+    "max": 0.9942,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GM": {
+    "mean": 265,
+    "sd": 3.7417,
+    "min": 261,
+    "max": 270,
+    "n": 4
+   },
+   "between_all_SOL-GL": {
+    "mean": 0.9842,
+    "sd": 0.004,
+    "min": 0.9796,
+    "max": 0.9893,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GL": {
+    "mean": 114.25,
+    "sd": 2.5,
+    "min": 111,
+    "max": 117,
+    "n": 4
+   },
+   "between_all_GM-GL": {
+    "mean": 0.9844,
+    "sd": 0.0046,
+    "min": 0.9783,
+    "max": 0.9894,
+    "n": 4
+   },
+   "units_per_group_between_all_GM-GL": {
+    "mean": 114.25,
+    "sd": 2.5,
+    "min": 111,
+    "max": 117,
+    "n": 4
+   }
+  },
+  "per-muscle-own-d02": {
+   "torque_mean_pct_mvc": {
+    "mean": 47.426,
+    "sd": 0.5006,
+    "min": 46.955,
+    "max": 47.902,
+    "n": 4
+   },
+   "torque_sd_pct_mvc": {
+    "mean": 0.7642,
+    "sd": 0.1031,
+    "min": 0.6124,
+    "max": 0.829,
+    "n": 4
+   },
+   "within_SOL": {
+    "mean": 0.3563,
+    "sd": 0.0385,
+    "min": 0.3194,
+    "max": 0.4103,
+    "n": 4
+   },
+   "within_all_SOL": {
+    "mean": 0.9772,
+    "sd": 0.004,
+    "min": 0.9746,
+    "max": 0.9832,
+    "n": 4
+   },
+   "units_per_group_all_SOL": {
+    "mean": 333.25,
+    "sd": 2.63,
+    "min": 331,
+    "max": 337,
+    "n": 4
+   },
+   "isi_cv_SOL": {
+    "mean": 0.0474,
+    "sd": 0.0013,
+    "min": 0.0459,
+    "max": 0.0489,
+    "n": 4
+   },
+   "rate_SOL": {
+    "mean": 19.7475,
+    "sd": 0.1204,
+    "min": 19.6,
+    "max": 19.86,
+    "n": 4
+   },
+   "within_GM": {
+    "mean": 0.5421,
+    "sd": 0.0421,
+    "min": 0.4979,
+    "max": 0.5796,
+    "n": 4
+   },
+   "within_all_GM": {
+    "mean": 0.945,
+    "sd": 0.0087,
+    "min": 0.9374,
+    "max": 0.9544,
+    "n": 4
+   },
+   "units_per_group_all_GM": {
+    "mean": 125,
+    "sd": 3.1623,
+    "min": 121,
+    "max": 128,
+    "n": 4
+   },
+   "isi_cv_GM": {
+    "mean": 0.0489,
+    "sd": 0.001,
+    "min": 0.0476,
+    "max": 0.0499,
+    "n": 4
+   },
+   "rate_GM": {
+    "mean": 19.84,
+    "sd": 0.2517,
+    "min": 19.47,
+    "max": 20.03,
+    "n": 4
+   },
+   "within_GL": {
+    "mean": 0.4056,
+    "sd": 0.0335,
+    "min": 0.3667,
+    "max": 0.4481,
+    "n": 4
+   },
+   "within_all_GL": {
+    "mean": 0.8793,
+    "sd": 0.0151,
+    "min": 0.862,
+    "max": 0.8936,
+    "n": 4
+   },
+   "units_per_group_all_GL": {
+    "mean": 54.25,
+    "sd": 1.2583,
+    "min": 53,
+    "max": 56,
+    "n": 4
+   },
+   "isi_cv_GL": {
+    "mean": 0.0493,
+    "sd": 0.0005,
+    "min": 0.0487,
+    "max": 0.0499,
+    "n": 4
+   },
+   "rate_GL": {
+    "mean": 19.655,
+    "sd": 0.3875,
+    "min": 19.12,
+    "max": 20.01,
+    "n": 4
+   },
+   "between_GM-SOL": {
+    "mean": 0.1003,
+    "sd": 0.0184,
+    "min": 0.087,
+    "max": 0.127,
+    "n": 4
+   },
+   "within_matched_GM-SOL": {
+    "mean": 0.3066,
+    "sd": 0.0267,
+    "min": 0.2779,
+    "max": 0.3404,
+    "n": 4
+   },
+   "within_matched_min_GM-SOL": {
+    "mean": 0.2912,
+    "sd": 0.0329,
+    "min": 0.2652,
+    "max": 0.3382,
+    "n": 4
+   },
+   "between_GM-GL": {
+    "mean": 0.0964,
+    "sd": 0.0163,
+    "min": 0.0858,
+    "max": 0.1205,
+    "n": 4
+   },
+   "within_matched_GM-GL": {
+    "mean": 0.4254,
+    "sd": 0.0349,
+    "min": 0.3907,
+    "max": 0.4612,
+    "n": 4
+   },
+   "within_matched_min_GM-GL": {
+    "mean": 0.4056,
+    "sd": 0.0335,
+    "min": 0.3667,
+    "max": 0.4481,
+    "n": 4
+   },
+   "between_GL-SOL": {
+    "mean": 0.1017,
+    "sd": 0.0133,
+    "min": 0.0857,
+    "max": 0.1183,
+    "n": 4
+   },
+   "within_matched_GL-SOL": {
+    "mean": 0.2935,
+    "sd": 0.0186,
+    "min": 0.2809,
+    "max": 0.3204,
+    "n": 4
+   },
+   "within_matched_min_GL-SOL": {
+    "mean": 0.2781,
+    "sd": 0.0167,
+    "min": 0.2652,
+    "max": 0.3026,
+    "n": 4
+   },
+   "between_all_SOL-GM": {
+    "mean": 0.1095,
+    "sd": 0.0791,
+    "min": 0.0504,
+    "max": 0.2207,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GM": {
+    "mean": 250.5,
+    "sd": 6.1373,
+    "min": 243,
+    "max": 256,
+    "n": 4
+   },
+   "between_all_SOL-GL": {
+    "mean": 0.1051,
+    "sd": 0.0625,
+    "min": 0.0408,
+    "max": 0.1767,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GL": {
+    "mean": 109.25,
+    "sd": 2.0616,
+    "min": 107,
+    "max": 112,
+    "n": 4
+   },
+   "between_all_GM-GL": {
+    "mean": 0.1023,
+    "sd": 0.0594,
+    "min": 0.0697,
+    "max": 0.1914,
+    "n": 4
+   },
+   "units_per_group_between_all_GM-GL": {
+    "mean": 109.25,
+    "sd": 2.0616,
+    "min": 107,
+    "max": 112,
+    "n": 4
+   }
+  },
+  "per-muscle-own-d05": {
+   "torque_mean_pct_mvc": {
+    "mean": 48.4427,
+    "sd": 0.4008,
+    "min": 48.08,
+    "max": 48.842,
+    "n": 4
+   },
+   "torque_sd_pct_mvc": {
+    "mean": 1.7945,
+    "sd": 0.182,
+    "min": 1.5744,
+    "max": 1.9658,
+    "n": 4
+   },
+   "within_SOL": {
+    "mean": 0.6728,
+    "sd": 0.0264,
+    "min": 0.6475,
+    "max": 0.7095,
+    "n": 4
+   },
+   "within_all_SOL": {
+    "mean": 0.9948,
+    "sd": 0.0007,
+    "min": 0.9941,
+    "max": 0.9956,
+    "n": 4
+   },
+   "units_per_group_all_SOL": {
+    "mean": 356.25,
+    "sd": 4.9917,
+    "min": 351,
+    "max": 361,
+    "n": 4
+   },
+   "isi_cv_SOL": {
+    "mean": 0.0721,
+    "sd": 0.0033,
+    "min": 0.0676,
+    "max": 0.075,
+    "n": 4
+   },
+   "rate_SOL": {
+    "mean": 19.4225,
+    "sd": 0.1394,
+    "min": 19.27,
+    "max": 19.6,
+    "n": 4
+   },
+   "within_GM": {
+    "mean": 0.7944,
+    "sd": 0.0329,
+    "min": 0.7564,
+    "max": 0.8335,
+    "n": 4
+   },
+   "within_all_GM": {
+    "mean": 0.9853,
+    "sd": 0.0021,
+    "min": 0.983,
+    "max": 0.988,
+    "n": 4
+   },
+   "units_per_group_all_GM": {
+    "mean": 132.75,
+    "sd": 3.5,
+    "min": 129,
+    "max": 137,
+    "n": 4
+   },
+   "isi_cv_GM": {
+    "mean": 0.0762,
+    "sd": 0.0017,
+    "min": 0.0744,
+    "max": 0.0777,
+    "n": 4
+   },
+   "rate_GM": {
+    "mean": 19.2425,
+    "sd": 0.2504,
+    "min": 18.92,
+    "max": 19.49,
+    "n": 4
+   },
+   "within_GL": {
+    "mean": 0.7107,
+    "sd": 0.027,
+    "min": 0.6711,
+    "max": 0.7317,
+    "n": 4
+   },
+   "within_all_GL": {
+    "mean": 0.9663,
+    "sd": 0.003,
+    "min": 0.964,
+    "max": 0.9704,
+    "n": 4
+   },
+   "units_per_group_all_GL": {
+    "mean": 57,
+    "sd": 0.8165,
+    "min": 56,
+    "max": 58,
+    "n": 4
+   },
+   "isi_cv_GL": {
+    "mean": 0.074,
+    "sd": 0.0043,
+    "min": 0.0681,
+    "max": 0.0775,
+    "n": 4
+   },
+   "rate_GL": {
+    "mean": 19.425,
+    "sd": 0.3343,
+    "min": 18.98,
+    "max": 19.78,
+    "n": 4
+   },
+   "between_GM-SOL": {
+    "mean": 0.0964,
+    "sd": 0.0249,
+    "min": 0.069,
+    "max": 0.1266,
+    "n": 4
+   },
+   "within_matched_GM-SOL": {
+    "mean": 0.6017,
+    "sd": 0.0292,
+    "min": 0.5707,
+    "max": 0.6346,
+    "n": 4
+   },
+   "within_matched_min_GM-SOL": {
+    "mean": 0.594,
+    "sd": 0.0275,
+    "min": 0.5623,
+    "max": 0.6263,
+    "n": 4
+   },
+   "between_GM-GL": {
+    "mean": 0.0861,
+    "sd": 0.0221,
+    "min": 0.0562,
+    "max": 0.1094,
+    "n": 4
+   },
+   "within_matched_GM-GL": {
+    "mean": 0.7123,
+    "sd": 0.027,
+    "min": 0.6859,
+    "max": 0.7422,
+    "n": 4
+   },
+   "within_matched_min_GM-GL": {
+    "mean": 0.6987,
+    "sd": 0.0329,
+    "min": 0.6697,
+    "max": 0.7317,
+    "n": 4
+   },
+   "between_GL-SOL": {
+    "mean": 0.0926,
+    "sd": 0.0238,
+    "min": 0.0716,
+    "max": 0.1239,
+    "n": 4
+   },
+   "within_matched_GL-SOL": {
+    "mean": 0.6083,
+    "sd": 0.0276,
+    "min": 0.5768,
+    "max": 0.643,
+    "n": 4
+   },
+   "within_matched_min_GL-SOL": {
+    "mean": 0.5984,
+    "sd": 0.0334,
+    "min": 0.5674,
+    "max": 0.6429,
+    "n": 4
+   },
+   "between_all_SOL-GM": {
+    "mean": 0.0903,
+    "sd": 0.0458,
+    "min": 0.0451,
+    "max": 0.1457,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GM": {
+    "mean": 265.75,
+    "sd": 6.6521,
+    "min": 259,
+    "max": 274,
+    "n": 4
+   },
+   "between_all_SOL-GL": {
+    "mean": 0.0856,
+    "sd": 0.0428,
+    "min": 0.0443,
+    "max": 0.126,
+    "n": 4
+   },
+   "units_per_group_between_all_SOL-GL": {
+    "mean": 114.25,
+    "sd": 1.7078,
+    "min": 112,
+    "max": 116,
+    "n": 4
+   },
+   "between_all_GM-GL": {
+    "mean": 0.0802,
+    "sd": 0.0301,
+    "min": 0.0483,
+    "max": 0.1186,
+    "n": 4
+   },
+   "units_per_group_between_all_GM-GL": {
+    "mean": 114.25,
+    "sd": 1.7078,
+    "min": 112,
+    "max": 116,
+    "n": 4
+   }
+  }
+ }
+}

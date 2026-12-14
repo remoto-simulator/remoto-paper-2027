@@ -1,5 +1,9 @@
 # Material for the paper: the common input to the motor units (ReMoto issue #95)
 
+*Section, table and figure numbers in this README are those of the single manuscript of
+2026-12-14, before it was split into a software paper and a JCNS paper; the root README maps
+them to the two papers.*
+
 The analysis behind the coherence results of the paper: Sections 2.10.1 "Coherence of motor-unit
 discharges", 3.10.2 "Common input to the motor units", 4.6 "Limitations" and 4.7 "Outlook", Fig. 7
 and the coherence table. Everything here was measured on 2026-12-14. The study is ReMoto issue #95
@@ -9,39 +13,50 @@ and the coherence table. Everything here was measured on 2026-12-14. The study i
 |---|---|
 | `coherence_data.py` | Generates `coherence.json`, with all the numbers of the text, the table and the figure, from the runs and from the data of Hug et al. |
 | `coherence.json` | The output of the script, which the text cites: `human` and `human_between` (the people), `model` (one tract, by depth) and `model_per_muscle` (one tract per muscle: `split`, `own`, `same`) |
-| `tables.py` | Writes, from `coherence.json`, `table_coherence.tex` and `results_coherence.csv` (standard library only) |
-| `results_coherence.csv` | One row per condition (the people and the nine runs), with more columns than the table: coherence with all the units, rates, coefficients of variation, number of cases, engine, seed and hash of each run |
-| `fig_coherence.js` | Generates `Fig7` (SVG and HTML) from `coherence.json`, with the library `../scripts/svg.js` of the other figures |
+| `seeds_data.py` | Measures the 20 runs of the five main conditions (one tract at 0, 2 and 5%; a signal of its own per muscle at 2 and 5%; seeds 1 to 4) at the group sizes of the people stored in `coherence.json`, and summarizes each measure across the seeds (mean, SD, minimum, maximum) |
+| `coherence_seeds.json` | The output of `seeds_data.py`: `runs` (the measures of each run, by condition and seed) and `summary` (across the seeds) |
+| `tables.py` | Writes, from `coherence.json`, `table_coherence.tex` and `results_coherence.csv`; with `coherence_seeds.json` in the same folder, the table gives the mean across the seeds where there are four, and it also writes `results_coherence_seeds.csv` (standard library only) |
+| `results_coherence_seeds.csv` | One row per run of the five conditions with four seeds |
+| `results_coherence.csv` | One row per condition (the people and the nine runs of seed 1), with more columns than the table: coherence with all the units, rates, coefficients of variation, number of cases, engine, seed and hash of each run |
+| `fig_coherence.js` | Generates `Fig7` (SVG and HTML) from `coherence.json`, with the library `../scripts/svg.js` of the other figures; with `coherence_seeds.json` as a third argument, panels e and f give the mean across the seeds and panel e also shows each seed |
 
-The figure is 174 x 116 mm, like the other double-width figures of the paper. In the paper it is
+The figure is 174 x 120.5 mm (116 mm without the seeds), like the other double-width figures of the paper. In the paper it is
 drawn into `paper/figures`, which is not part of this repository: regenerate it into a folder of
 your choice (see below). The manuscript text, its bibliography and the LaTeX table that `tables.py`
 writes (`table_coherence.tex`) are not part of this repository.
 
-The nine runs (scenarios, manifests, hashes of all the outputs and the outputs that the analysis
+The 24 runs (the nine conditions with seed 1, and five of them also with seeds 2, 3 and 4; scenarios, manifests, hashes of all the outputs and the outputs that the analysis
 reads) are in `../simulations/coherence/`, with the `README.md` there.
 
 ## What the material shows
 
+Where there are four seeds (one tract at 0, 2 and 5%; a signal of its own at 2 and 5%), the numbers
+are the mean across them; the SD across the seeds was at most 0.06 for the coherence at the group
+sizes of the people and at most 0.18% of the MVC for the SD of the torque. The other conditions are
+seed 1.
+
 - With the number of units that an experiment decomposes (median of 3, 7 and 4 per group in the
   soleus and in the medial and lateral gastrocnemii), the coherence of the force-variability
-  scenario from 1 to 5 Hz stays near chance (0.13 to 0.15), and that of the people does not
+  scenario from 1 to 5 Hz stays near chance (0.12 to 0.15), and that of the people does not
   (medians of 0.23, 0.61 and 0.56).
 - A common slow modulation of the rate of the tract (below 5 Hz, with a standard deviation of 1 to
   10% of the mean rate) brings the coherence to the human values between 2 and 5% (in the soleus,
-  between 1 and 2%), but the standard deviation of the torque goes to 1.04% and 2.65% of the MVC,
+  between 1 and 2%), but the standard deviation of the torque goes to 0.99% and 2.44% of the MVC,
   against 0.46% (SD 0.18) in Watanabe et al. (2013). At 1%, the torque stays within the experiment
   and the coherence of the gastrocnemii below half of the human one.
 - Between muscles, in the people, the coherence from 1 to 5 Hz stays near chance (medians of 0.13
   to 0.15 in the three pairs) and below that within the two muscles in 32 of 33 cases, with the
   same number of units in every group (half of those of the smaller muscle). In the model, it is
   equal to the coherence within muscles at every depth, because a single tract feeds the three
-  muscles (panel f of Fig. 7).
+  muscles (panel f of Fig. 7), and below both within values in only 13 of 36 cases of a pair, a
+  depth and a seed.
 - With one tract per muscle, each one with its own slow signal, the coherence within muscles stays
-  like that of the common signal (0.35, 0.51 and 0.37 at 2%; 0.65, 0.76 and 0.72 at 5%) and the
-  coherence between muscles stays at 0.06 to 0.13, as in the people. The torque fluctuates one
-  fifth to one quarter less (0.83% and 1.92% of the MVC, against 1.04% and 2.65%), still above the
-  experiment. The control with the same signal in the three tracts gives the same as the single
+  like that of the common signal (0.36, 0.54 and 0.41 at 2%; 0.67, 0.79 and 0.71 at 5%) and the
+  coherence between muscles stays at 0.09 to 0.10 on average (0.06 to 0.13 across the runs), below
+  both within values in all 24 cases, as in the people. The torque fluctuates about one quarter
+  less (0.76% and 1.79% of the MVC, against 0.99% and 2.44%, with no overlap between the seeds of
+  the two forms), still above the experiment on average (at 2%, the seed with the lowest torque,
+  0.61%, falls within the spread of the subjects). The control with the same signal in the three tracts gives the same as the single
   tract (2.61%), so the difference comes from the independence of the signals, not from the split.
 - The units of the model discharge at 20/s with a coefficient of variation of the intervals of
   0.04; those of the people, at 8 to 10/s with 0.14 to 0.21. This difference was not tested as a
@@ -61,10 +76,11 @@ short:
 2. The runs need not be rerun to recompute the numbers: the outputs that the analysis reads are in
    `../simulations/coherence/runs/`. To rerun them, the scenarios are in
    `../simulations/coherence/scenarios/`, each one runs with the `remoto-cli.jar` of version 4.5.0
-   (12.8 to 16.3 min on the laptop used for the paper, with `-Xmx8g`), and the `outputs.sha256` of
+   (10.2 to 19.1 min on the laptop used for the paper, with `-Xmx8g`), and the `outputs.sha256` of
    each run checks the result with `../scripts/hash-run.js`.
-3. `coherence_data.py` on the nine stored runs (about 2 min), then `tables.py`.
-4. `node paper/coherence/fig_coherence.js paper/coherence/coherence.json out` and
+3. `coherence_data.py` on the nine stored runs of seed 1 (about 2 min), `seeds_data.py` on the 20
+   runs of the five main conditions, then `tables.py`.
+4. `node paper/coherence/fig_coherence.js paper/coherence/coherence.json out paper/coherence/coherence_seeds.json` and
    `node paper/scripts/pdf.js out`, where `out` is any folder of your choice. `pdf.js` prints every
    `Fig*.html` in the folder.
 
@@ -78,9 +94,9 @@ short:
   isometric plantar flexion with the 40% command of Watanabe et al. (2013), which gives 47% of the
   MVC. A comparison by force level needs the raw recordings of Hug et al. (20 GB), which were not
   downloaded.
-- **One seed, one realization of the common noise** at each depth. The test shows the direction and
-  the order of magnitude; the dispersion across seeds was not measured. Runs with further seeds
-  will be added in a later version of this repository.
+- **Four seeds at most**, and only in the five main conditions; 1 and 10%, the split tract without
+  modulation and the control with the same signal are one run each (seed 1). The spread across the
+  four seeds changes none of the conclusions above.
 - **The common noise is a choice of this test**, not a model: Gaussian, below 5 Hz, the same for the
   400 axons and the three muscles. What form to give the common drive (the band, the fraction,
   whether it enters through the rate of the tract or through trains with a common source, such as

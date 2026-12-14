@@ -1,5 +1,9 @@
 # Simulations of the default scenario and of the synapse defect (configuration 17, seed 17)
 
+*Section, table and figure numbers in this README are those of the single manuscript of
+2026-12-14, before it was split into a software paper and a JCNS paper; the root README maps
+them to the two papers.*
+
 The runs of Section 3.2 "Example: the default scenario" and Section 3.3 "First defect: synaptic
 conductances that did not decay" of the paper, of Figs. 5 and 6 and of Table 4, and the short checks
 of Section 3.1 "Equivalence and repeatability". All of them run the public scenario

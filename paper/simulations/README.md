@@ -1,5 +1,9 @@
 # Simulations of the paper
 
+*Section, table and figure numbers in this README are those of the single manuscript of
+2026-12-14, before it was split into a software paper and a JCNS paper; the root README maps
+them to the two papers.*
+
 One folder per study of the paper. Each one holds the scenarios, the record of each run and the
 outputs that the analysis reads, so that the numbers of the text, the tables and the figures can be
 recomputed without running the simulator again, and the runs can be redone and checked byte for
@@ -42,7 +46,7 @@ keep the names ReMoto gives them, for example `disparos-*` (spike times), `forca
 
 | Study | Where it enters the paper | Folder | Status |
 |---|---|---|---|
-| Coherence of the motor units (issue 95) | Section 3.10.2 "Common input to the motor units", Fig. 7, Table 8 | `coherence/` | Complete: 9 runs |
+| Coherence of the motor units (issue 95) | Section 3.10.2 "Common input to the motor units", Fig. 7, Table 8 | `coherence/` | Complete: 24 runs (the nine conditions with seed 1; five of them also with seeds 2, 3 and 4) |
 | Default scenario and the synapse defect (configuration 17, seed 17, engine of release 4.0.0) | Sections 3.2 "Example: the default scenario" and 3.3 "First defect: synaptic conductances that did not decay", Figs. 5 and 6, Table 4; the checks of Section 3.1 "Equivalence and repeatability" | `default-scenario/` | Complete: 8 runs, redone on 2026-12-14; tag `v4.0.0` writes 48 of the 49 outputs in the hash files of `paper/scripts/`, and commit `f855a62` all 49 (see its README) |
 | Measures of the test campaign (2026-11-28 to 2026-12-01) | Sections 3.5 "Third defect: coincident synaptic events lost charge" to 3.9 "Physiological invariants" | `campaign/` | Partial: the record of the 80 runs that still exist, with the outputs of 11. The outputs of the other 69 (about 300 MB of what the analysis reads) are not in this repository; what the analysis took from them is in `campaign/conferencias/`. The other numbers come from tests of the public ReMoto repository or from runs that were not kept; the README says which is which, number by number |
 | Force variability at several levels (issue 25, engine `...-hill1-gam1`) | Section 3.10.1 "Force variability across contraction levels" | `variability/` | Complete in its records: 366 runs. The script deleted each run, so in place of the manifest and the outputs there is the record of each run, and the scenarios checked against the engine; the originals are kept outside this repository |

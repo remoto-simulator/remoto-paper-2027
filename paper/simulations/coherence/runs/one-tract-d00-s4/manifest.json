@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9V88PBNN3RMS67K5Y34602W",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Force variability - seed 4",
+  "scenarioSha256" : "4163e86bcd486c91135ce5462bc653c50d3e703381253a81ce51900ee611c255",
+  "seed" : 4,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T21:45:15.064633Z",
+  "startedAt" : "2026-12-14T21:45:15.064633Z",
+  "finishedAt" : "2026-12-14T21:57:28.005014400Z",
+  "error" : null,
+  "pinned" : false
+}

@@ -1,5 +1,9 @@
 # Simulations of force variability across contraction levels (ReMoto issue #25)
 
+*Section, table and figure numbers in this README are those of the single manuscript of
+2026-12-14, before it was split into a software paper and a JCNS paper; the root README maps
+them to the two papers.*
+
 The runs of Section 3.10.1 of the paper, "Force variability across contraction levels": the eight
 commands of Watanabe et al. (2013) in the public triceps surae scenario of ReMoto
 (`projectfr-force-variability`: the soleus and the two gastrocnemii, 400 descending axons,

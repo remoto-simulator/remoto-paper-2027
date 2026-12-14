@@ -1,6 +1,8 @@
 // The figure of the coherence material (issue #95), in the style of paper/scripts/figs.js.
-// Usage: node paper/coherence/fig_coherence.js <coherence.json from coherence_data.py> <out folder>
+// Usage: node paper/coherence/fig_coherence.js <coherence.json from coherence_data.py> <out folder> [coherence_seeds.json]
 // then: node paper/scripts/pdf.js <out folder>
+// With coherence_seeds.json (seeds_data.py), panels e and f show the mean across seeds of the conditions
+// that were run with several seeds, and e also each seed; panels a-d are seed 1.
 const fs = require('fs'), path = require('path');
 const S = require('../scripts/svg.js');
 const { Panel, text, svg, html, BLACK, VERM, GREY, f } = S;
@@ -8,6 +10,11 @@ const { Panel, text, svg, html, BLACK, VERM, GREY, f } = S;
 const data = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const OUT = process.argv[3];
 fs.mkdirSync(OUT, { recursive: true });
+const seeds = process.argv[4] ? JSON.parse(fs.readFileSync(process.argv[4], 'utf8')) : null;
+const pad = d => String(Math.round(d * 100)).padStart(2, '0');
+// the summary and the runs across seeds of a condition, if it was run with several seeds
+const seedSum = (form, d) => (seeds && seeds.summary[`${form}-d${pad(d)}`]) || null;
+const seedRuns = (form, d) => (seeds && seeds.runs[`${form}-d${pad(d)}`]) || null;
 
 // one hue, light to dark, for the depth of the common modulation (a magnitude)
 const DEPTH_COLOURS = ['#A9CCE6', '#6FA8D6', '#3B87C2', '#0072B2', '#003D63'];
@@ -81,9 +88,12 @@ const nGM = data.human_median_units_per_group.GM;
 // ------------------------------------------------ e: the fluctuation of the torque against the depth
 {
   // the depths are equally spaced on the axis (they are 0, 1, 2, 5 and 10%)
-  const xs = depths.map((d, i) => i), sd = depths.map(d => data.model[key(d)].torque.sd_pct_mvc);
+  const sdOf = (form, d, rec) => { const s = seedSum(form, d); return s ? s.torque_sd_pct_mvc.mean : rec.torque.sd_pct_mvc; };
+  const xs = depths.map((d, i) => i), sd = depths.map(d => sdOf('one-tract', d, data.model[key(d)]));
+  const everySeed = [].concat(...depths.map(d => Object.values(seedRuns('one-tract', d) || {}).map(r => r.torque_sd_pct_mvc)),
+    ...ownDepths.map(d => Object.values(seedRuns('per-muscle-own', d) || {}).map(r => r.torque_sd_pct_mvc)));
   const L = Math.log10, all = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50];
-  const top = all.find(v => v >= Math.max(...sd) * 1.05), ticks = all.filter(v => v <= top);
+  const top = all.find(v => v >= Math.max(...sd, ...everySeed) * 1.05), ticks = all.filter(v => v <= top);
   const p = new Panel({ x: 76, y: bot.y, w: 36, h: bot.h }, [-0.5, xs.length - 0.5], [L(0.1), L(ticks[ticks.length - 1])],
     { id: 'tq', xticks: xs, xfmt: i => pct(depths[i]), yticks: ticks.map(L), yfmt: v => String(+(10 ** v).toPrecision(1)),
       xlabel: 'Depth of the modulation', ylabel: 'Torque SD (% MVC)', tag: 'e', yoff: 9.5 });
@@ -91,12 +101,17 @@ const nGM = data.human_median_units_per_group.GM;
   band(p, L(0.46 - 0.18), L(0.46 + 0.18), '#F6D7C3');
   p.hline(L(0.46), { stroke: VERM, dash: '1.2 0.8', width: 0.25 });
   p.poly(xs, sd.map(L), { stroke: GREY, width: 0.25 });
+  // each seed, small, under the mean
+  depths.forEach((d, i) => Object.values(seedRuns('one-tract', d) || {}).forEach(r =>
+    dot(p, xs[i] - 0.22, L(r.torque_sd_pct_mvc), { fill: colourOf(d), r: 0.45 })));
   depths.forEach((d, i) => dot(p, xs[i], L(sd[i]), { fill: colourOf(d), r: 0.9 }));
   const ownAt = ownDepths.filter(d => depths.includes(d));
   if (ownAt.length) {
     const ox = ownAt.map(d => depths.indexOf(d) + 0.22);
-    const oy = ownAt.map(d => L(own[Object.keys(own).find(k => Number(k) === d)].torque.sd_pct_mvc));
+    const oy = ownAt.map(d => L(sdOf('per-muscle-own', d, own[Object.keys(own).find(k => Number(k) === d)])));
     p.poly(ox, oy, { stroke: GREY, width: 0.25, dash: '0.8 0.6' });
+    ownAt.forEach((d, i) => Object.values(seedRuns('per-muscle-own', d) || {}).forEach(r =>
+      square(p, ox[i] + 0.22, L(r.torque_sd_pct_mvc), { stroke: colourOf(d), h: 0.4 })));
     ownAt.forEach((d, i) => square(p, ox[i], oy[i], { stroke: colourOf(d) }));
   }
   o.push(p.render());
@@ -118,12 +133,17 @@ if (data.human_between) {
     const m = h.first_10s.matched;
     if (m) dot(p, within(m, h.pair), m.between['1-5'], { r: 0.6 });
   }
+  // the mean across seeds where there are several, else seed 1
+  const xy = (form, d, pair, v) => {
+    const s = seedSum(form, d);
+    return s ? [s[`within_matched_${pair}`].mean, s[`between_${pair}`].mean] : [within(v.matched, pair), v.matched.between['1-5']];
+  };
   for (const d of depths)
     for (const [pair, v] of Object.entries(data.model[key(d)].pairs_at_human_n))
-      dot(p, within(v.matched, pair), v.matched.between['1-5'], { fill: colourOf(d), r: 0.6 });
+      dot(p, ...xy('one-tract', d, pair, v), { fill: colourOf(d), r: 0.6 });
   for (const d of ownDepths)
     for (const [pair, v] of Object.entries(own[Object.keys(own).find(k => Number(k) === d)].pairs_at_human_n))
-      square(p, within(v.matched, pair), v.matched.between['1-5'], { stroke: colourOf(d), h: 0.65 });
+      square(p, ...xy(d === 0 ? 'per-muscle-split' : 'per-muscle-own', d, pair, v), { stroke: colourOf(d), h: 0.65 });
   o.push(p.render());
   o.push(text(132 + 16, bot.y - 2.2, 'Two muscles, 1\u20135 Hz', { anchor: 'middle' }));
 }
@@ -146,10 +166,15 @@ if (data.human_between) {
     parts.push(`<rect x="${f(lx + 1.7)}" y="${f(y3 - 1.8)}" width="1.6" height="1.6" fill="#FFFFFF" stroke="${GREY}" stroke-width="0.3"/>`,
       text(lx + 6, y3, 'ReMoto with one tract per muscle, each with a slow input of its own (e, f), same colours by depth'));
   }
+  if (seeds) {
+    const n = Math.max(...Object.values(seeds.summary).map(s => s.torque_sd_pct_mvc.n));
+    parts.push(text(lx, ly + (ownDepths.length ? 13.5 : 9),
+      `In e and f, where there are ${n} seeds, the mean across them; in e, each seed beside it in small; elsewhere, seed 1`));
+  }
   o.push(parts.join(''));
 }
 
-const W = 174, H = ownDepths.length ? 116 : 112;
+const W = 174, H = (ownDepths.length ? 116 : 112) + (seeds ? 4.5 : 0);
 const s = svg(W, H, o.join('\n'));
 fs.writeFileSync(path.join(OUT, 'Fig7.svg'), s);
 fs.writeFileSync(path.join(OUT, 'Fig7.html'), html(W, H, s));

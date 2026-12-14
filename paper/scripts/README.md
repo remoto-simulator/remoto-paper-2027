@@ -1,5 +1,9 @@
 # Scripts for the figures and the run checks of the paper
 
+*Section, table and figure numbers in this README are those of the single manuscript of
+2026-12-14, before it was split into a software paper and a JCNS paper; the root README maps
+them to the two papers.*
+
 The `.js` scripts run with Node, with no dependencies. The simulations need JDK 25 (in the commands
 below, `java` stands for the JDK 25 executable; give its full path if the `java` on your PATH is an
 older version), and `pdf.js` needs Chrome or Edge.

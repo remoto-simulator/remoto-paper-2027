@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-title: "ReMoto 4 paper: simulations and analyses"
+title: "ReMoto 4 papers: simulations and analyses"
 abstract: >-
   Simulations of the ReMoto simulator of the spinal motor nuclei of the human ankle, with the
-  scripts that turn them into the numbers, tables and figures of the paper that describes
-  ReMoto 4, and the measurements derived from open human data that the paper compares with
-  the model.
+  scripts that turn them into the numbers, tables and figures of two papers on ReMoto 4 (the
+  simulator and how it was tested; the model compared with open human data and calibrated), and
+  the measurements derived from open human data that the second paper compares with the model.
 type: dataset
 message: >-
-  If you use these data, please cite the paper that describes ReMoto 4 once it is published,
+  If you use these data, please cite the papers on ReMoto 4 once they are published,
   and the archived version of this repository.
 authors:
   - family-names: Cisi

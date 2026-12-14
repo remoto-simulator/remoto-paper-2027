@@ -8,23 +8,38 @@ Use: python -I index.py
 import csv
 import hashlib
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
-# what each run is: command form, depth of the slow signal (SD as a % of the mean rate), how it was made
-RUNS = {
-    "one-tract-d00": ("one tract", "none", 0, "public scenario projectfr-force-variability, unchanged"),
-    "one-tract-d01": ("one tract", "common", 1, "sentido.py, depth 0.01"),
-    "one-tract-d02": ("one tract", "common", 2, "sentido.py, depth 0.02"),
-    "one-tract-d05": ("one tract", "common", 5, "sentido.py, depth 0.05"),
-    "one-tract-d10": ("one tract", "common", 10, "sentido.py, depth 0.10"),
-    "per-muscle-split-d00": ("one tract per muscle", "none", 0, "por_musculo.py split:0"),
-    "per-muscle-own-d02": ("one tract per muscle", "own", 2, "por_musculo.py own:0.02"),
-    "per-muscle-own-d05": ("one tract per muscle", "own", 5, "por_musculo.py own:0.05"),
-    "per-muscle-same-d05": ("one tract per muscle", "same", 5, "por_musculo.py same:0.05"),
+# what each run is, read from its name: <form>-d<depth>[-s<seed>]
+FORMS = {
+    "one-tract": ("one tract", "common"),
+    "per-muscle-split": ("one tract per muscle", "none"),
+    "per-muscle-own": ("one tract per muscle", "own"),
+    "per-muscle-same": ("one tract per muscle", "same"),
 }
+NAME = re.compile(r"^(?P<form>[a-z-]+)-d(?P<depth>\d\d)(?:-s(?P<seed>\d+))?$")
+
+
+def describe(name):
+    m = NAME.match(name)
+    if not m or m["form"] not in FORMS:
+        raise SystemExit(f"{name}: not a run name of this study")
+    command, slow = FORMS[m["form"]]
+    depth = int(m["depth"])
+    if depth == 0:
+        slow = "none"
+    seed = int(m["seed"] or 1)
+    if m["seed"]:
+        made = f"sementes.py, seed {seed}"
+    elif m["form"] == "one-tract":
+        made = "public scenario projectfr-force-variability, unchanged" if depth == 0 else f"sentido.py, depth {depth / 100:.2f}"
+    else:
+        made = f"por_musculo.py {m['form'].split('-')[-1]}:{depth / 100:g}"
+    return command, slow, depth, made
 
 
 def sha256(path):
@@ -38,11 +53,9 @@ def seconds(a, b):
 
 if __name__ == "__main__":
     rows = []
-    for name, (command, slow, depth, made) in RUNS.items():
-        run = HERE / "runs" / name
-        if not run.exists():
-            print(f"{name}: not here yet")
-            continue
+    for run in sorted(p for p in (HERE / "runs").iterdir() if p.is_dir()):
+        name = run.name
+        command, slow, depth, made = describe(name)
         man = json.loads((run / "manifest.json").read_text(encoding="utf-8"))
         cfg = json.loads((run / "config.json").read_text(encoding="utf-8"))
         ok = sha256(run / "config.json") == man["scenarioSha256"]

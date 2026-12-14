@@ -1,5 +1,9 @@
 # Simulations of the test campaign (2026-11-28 to 2026-12-01)
 
+*Section, table and figure numbers in this README are those of the single manuscript of
+2026-12-14, before it was split into a software paper and a JCNS paper; the root README maps
+them to the two papers.*
+
 The measurements of Sections 3.5 to 3.9 of the paper and of Section S7 of the supplement:
 
 - Section 3.5 "Third defect: coincident synaptic events lost charge";

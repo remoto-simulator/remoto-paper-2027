@@ -1,24 +1,28 @@
-# ReMoto 4 paper: simulations and analyses
+# ReMoto 4 papers: simulations and analyses
 
-This repository holds the simulations behind the paper that describes ReMoto 4, together with the
-scripts that turn them into the numbers, tables and figures of the paper. The paper is in
+This repository holds the simulations behind two papers on ReMoto 4, together with the scripts
+that turn them into the numbers, tables and figures of the papers: a software paper on the simulator
+and how it was tested (for PLOS Computational Biology) and a paper that compares the model with open
+human data and calibrates it (for the Journal of Computational Neuroscience). Both are in
 preparation. ReMoto, the simulator, is at https://github.com/remoto-simulator/remoto.
 
-**Status.** The repository is being assembled. The version that accompanies the submitted paper
-will be archived on Zenodo with a DOI; until then files may be added or changed. Section numbers
-below refer to the current draft of the paper.
+**Status.** The repository is being assembled. The version that accompanies each submitted
+paper will be archived on Zenodo with a DOI; until then files may be added or changed. The table
+below gives the sections of the drafts of the two papers; the READMEs of the folders cite the
+numbers of the single manuscript that preceded them, which the section "From the manuscript to the
+two papers" maps.
 
 ## Contents
 
-| Folder | In the paper | What it holds |
+| Folder | In the papers | What it holds |
 |---|---|---|
-| `paper/simulations/default-scenario/` | Sections 3.1 to 3.3: equivalence and repeatability, the default scenario (Fig. 5) and the synaptic conductances that did not decay (Fig. 6) | 8 runs |
-| `paper/simulations/campaign/` | Sections 3.5 to 3.9: the measurements of the test campaign | the records of 80 runs, with the outputs of 11, and the analysis scripts that measured them |
-| `paper/simulations/variability/` | Section 3.10.1: force variability across contraction levels | the records of 366 runs and the build of the engine that ran them |
-| `paper/simulations/coherence/` | Section 3.10.2: common input to the motor units (Fig. 7 and its table) | the runs with seed 1 |
-| `paper/simulations/m-wave/` | Section 3.11: the H reflex and the M wave of the public scenario, among the inherited behaviors | the runs and the measurements |
-| `paper/coherence/` | Section 3.10.2 | the analysis that turns the coherence runs and the human data into the numbers, the table and Fig. 7 |
-| `paper/scripts/` | Figs. 5 and 6, and the checks of Section 3.1 | the figure scripts, the hashing tool and the reference hashes |
+| `paper/simulations/default-scenario/` | Software paper, Sections 3.1 and 3.2: equivalence and repeatability, the default scenario (Fig. 3) and the synaptic conductances that did not decay (Fig. 4 and Table 1) | 8 runs |
+| `paper/simulations/campaign/` | Software paper, Sections 3.2 to 3.4 (S1 Text, Sections S26 to S30): the measurements of the test campaign | the records of 80 runs, with the outputs of 11, and the analysis scripts that measured them |
+| `paper/simulations/variability/` | Software paper, Section 3.5, and JCNS paper, Section 3.1.1: force variability across contraction levels | the records of 366 runs and the build of the engine that ran them |
+| `paper/simulations/coherence/` | JCNS paper, Section 3.1.2: common input to the motor units (Fig. 3 and Table 1) | the runs with seed 1 |
+| `paper/simulations/m-wave/` | Software paper, Section 3.6, and JCNS paper, Section 3.1.4: the H reflex and the M wave of the public scenario, among the inherited behaviors | the runs and the measurements |
+| `paper/coherence/` | JCNS paper, Section 3.1.2 | the analysis that turns the coherence runs and the human data into the numbers, the table and Fig. 7 |
+| `paper/scripts/` | Software paper, Figs. 3 and 4, and the checks of Section 3.1 | the figure scripts, the hashing tool and the reference hashes |
 
 `paper/simulations/README.md` describes the common layout of a study folder, and each folder has
 a README of its own.
@@ -68,8 +72,41 @@ those sources.
 - `paper/simulations/variability/engine/remoto-cli-gam1.jar` is a build of ReMoto, which is under
   the MIT license.
 
+## From the manuscript to the two papers
+
+Until 2026-12-14 the work was one manuscript. It was then split in two: a software paper on the
+simulator and how it was tested, for PLOS Computational Biology, and a paper that compares the
+model with open human data and calibrates it, for the Journal of Computational Neuroscience (JCNS).
+The READMEs of the folders still cite the numbers of the single manuscript; this table gives where
+each item is in the drafts of the two papers of 2026-12-14. The numbers will change as the papers
+are revised.
+
+| Single manuscript | Software paper (PLOS Comput Biol) | JCNS paper |
+|---|---|---|
+| Section 1, Introduction | Section 1 (in full: S1 Text, Section S13) | Section 1 |
+| Section 2.9, simulations reported here | Section 2.8 (S22) | Section 2.3 |
+| Section 2.10, comparisons with human data | - | Section 2.4 |
+| Section 3.1, equivalence and repeatability | Section 3.1 (S23) | - |
+| Section 3.2, the default scenario; Fig. 5 | Section 3.2, Fig. 3 (S24) | - |
+| Section 3.3, the synapse defect; Fig. 6 and Table 4 | Section 3.2, Fig. 4 and Table 1 (S25) | Online Resource 1, Section S3 and Table S3 |
+| Sections 3.4 to 3.6, gamma order, coincident events, Hill muscle; Table 5 | Section 3.2 (S26 to S28, Table S8) | Online Resource 1, Section S3 and Table S4 |
+| Section 3.7, smaller corrections | Section 3.2 (S7) | Online Resource 1, Section S3 |
+| Section 3.8, the integration step; Table 6 | Section 3.3 (S29, Table S9) | Online Resource 1, Section S2 and Table S2 |
+| Section 3.9, physiological invariants; Table 7 | Section 3.4 (S30, Table S10) | Section 3.1, in summary |
+| Section 3.10.1, force variability | Section 3.5 (S31) | Section 3.1.1 |
+| Section 3.10.2, coherence; Fig. 7 and Table 8 | - | Section 3.1.2, Fig. 3 and Table 1 |
+| Section 3.10.3, H reflex and M wave; Table 9 | - | Section 3.1.3 and Table 2 |
+| Section 3.11, inherited behavior | Section 3.6 (S32) | Section 3.1.4 (Online Resource 1, Section S5) |
+| Table 2, engine suffixes | Table S6 | Online Resource 1, Table S1 |
+| Figs. 1 and 2, the model | Figs. S1 and S2 | Figs. 1 and 2 |
+| Figs. 3 and 4, architecture and parallel update | Figs. 1 and 2 | - |
+| Supplement, Sections S1 to S11 | S1 Text, Sections S1 to S11 | parts in Online Resource 1, Sections S1 to S5 |
+
+In the software paper, "S1 Text" is its supporting information; in the JCNS paper, "Online
+Resource 1" is its electronic supplementary material.
+
 ## Citation
 
-Please cite the paper once it is published. To cite this repository, use `CITATION.cff`, and the
+Please cite the papers once they are published. To cite this repository, use `CITATION.cff`, and the
 DOI of the archived version once there is one. ReMoto itself is archived at
 https://doi.org/10.5281/zenodo.24488862 (concept DOI, always the latest version).

@@ -1,8 +1,13 @@
 """Tables of the coherence section, written from coherence.json (made by coherence_data.py).
 
 Writes, next to this script:
-  table_coherence.tex   the table of the manuscript (booktabs, table*), \\label{tab:coherence}
-  results_coherence.csv one row per condition, with more columns than the table
+  table_coherence.tex          the table of the manuscript (booktabs, table*), \\label{tab:coherence}
+  results_coherence.csv        one row per condition, seed 1, with more columns than the table
+  results_coherence_seeds.csv  one row per run of the conditions run with several seeds
+                               (only with coherence_seeds.json, from seeds_data.py)
+
+With coherence_seeds.json next to coherence.json, the rows of the table whose condition was run with
+several seeds give the mean across the seeds, and the torque SD also the SD across them.
 
 Every number of the table comes from coherence.json: rerun this after coherence_data.py.
 Standard library only.
@@ -83,6 +88,23 @@ def model_row(rec, group, condition, depth):
     return row
 
 
+SEED_CONDITION = {("one_tract", 0): "one-tract-d00", ("one_tract", 2): "one-tract-d02", ("one_tract", 5): "one-tract-d05",
+                  ("per_muscle_own", 2): "per-muscle-own-d02", ("per_muscle_own", 5): "per-muscle-own-d05"}
+
+
+def with_seeds(row, seeds):
+    """The row with the means across seeds, where its condition was run with several."""
+    cond = SEED_CONDITION.get((row["group"], row["depth_pct"])) if seeds else None
+    if not cond:
+        return {**row, "seeds": 1}
+    s = seeds["summary"][cond]
+    out = {**row, "seeds": s["torque_sd_pct_mvc"]["n"], "torque_sd_sd_pct_mvc": s["torque_sd_pct_mvc"]["sd"]}
+    for k, v in s.items():
+        if k in out:
+            out[k] = v["mean"]
+    return out
+
+
 def rows(data):
     out = [people(data)]
     for d in sorted(data["model"], key=float):
@@ -101,8 +123,13 @@ def f2(x):
     return "--" if x is None else f"{x:.2f}"
 
 
-def tex(table, data):
+def tex(table, data, seeds=None):
     n = data["human_median_units_per_group"]
+    seeds_note = ""
+    if seeds:
+        coh = [v["sd"] for s in seeds["summary"].values() for k, v in s.items()
+               if (k.startswith("within_") or k.startswith("between_")) and "_all_" not in k and v["sd"] is not None]
+        seeds_note = f" (for the coherence, at most {max(coh):.2f})"
     pn = {p: data["human_between_median_units"][p]["matched"] for p in PAIRS}
     lines = [
         "% Written by tables.py from coherence.json: do not edit by hand.",
@@ -114,16 +141,18 @@ def tex(table, data):
         " Between: one group of each muscle of the pair, with as many units as half those of the smaller muscle, and"
         " in parentheses the mean coherence within the two muscles at that size. People: medians of the first 10\\,s of"
         " the subjects of \\citet{Hug2021} (standing heel raise); torque, mean and SD across 11 subjects of"
-        " \\citet{Watanabe2013} at the level whose mean torque was closest to the model's. Model: one run each"
-        " (16\\,s, seed 1, the last 10\\,s analyzed); depth, the standard deviation of the slow signal as a"
-        " percentage of the mean rate of the tract. Coherence of independent trains: 0.10 on average}"
+        " \\citet{Watanabe2013} at the level whose mean torque was closest to the model's. Model: 16\\,s runs,"
+        " the last 10\\,s analyzed; depth, the standard deviation of the slow signal as a percentage of the mean"
+        " rate of the tract; seeds, the number of runs, each with its own seed for the network and for the slow"
+        " signals (seed 1 where there is one); with several, the mean across them, and for the torque SD also the"
+        " SD across them" + seeds_note + ". Coherence of independent trains: 0.10 on average}"
         "\\label{tab:coherence}",
         "\\small",
-        "\\begin{tabular}{@{}lrrrrrrrrr@{}}",
+        "\\begin{tabular}{@{}lrrrrrrrrrr@{}}",
         "\\toprule",
-        " & & \\multicolumn{2}{c}{Torque (\\% MVC)} & \\multicolumn{3}{c}{Within} & \\multicolumn{3}{c}{Between} \\\\",
-        "\\cmidrule(lr){3-4}\\cmidrule(lr){5-7}\\cmidrule(l){8-10}",
-        f"Command & Depth & Mean & SD & SOL ({n['SOL']}) & GM ({n['GM']}) & GL ({n['GL']})"
+        " & & & \\multicolumn{2}{c}{Torque (\\% MVC)} & \\multicolumn{3}{c}{Within} & \\multicolumn{3}{c}{Between} \\\\",
+        "\\cmidrule(lr){4-5}\\cmidrule(lr){6-8}\\cmidrule(l){9-11}",
+        f"Command & Depth & Seeds & Mean & SD & SOL ({n['SOL']}) & GM ({n['GM']}) & GL ({n['GL']})"
         f" & GM--SOL ({pn['GM-SOL']}) & GM--GL ({pn['GM-GL']}) & GL--SOL ({pn['GL-SOL']}) \\\\",
         "\\midrule",
     ]
@@ -136,14 +165,17 @@ def tex(table, data):
     for r in table:
         if r["group"] == "people":
             sd = f"{r['torque_sd_pct_mvc']:.2f} $\\pm$ {r['torque_sd_sd_pct_mvc']:.2f}"
-            cells = ["People", "--", f"{r['torque_mean_pct_mvc']:.1f}", sd]
+            cells = ["People", "--", "--", f"{r['torque_mean_pct_mvc']:.1f}", sd]
         else:
             if r["group"] != group and heads.get(r["group"]):
                 lines.append("\\addlinespace")
-                lines.append(f"\\multicolumn{{10}}{{@{{}}l}}{{\\emph{{{heads[r['group']]}}}}} \\\\")
+                lines.append(f"\\multicolumn{{11}}{{@{{}}l}}{{\\emph{{{heads[r['group']]}}}}} \\\\")
             group = r["group"]
-            cells = [f"\\quad {sub[r['group']](r)}", f"{r['depth_pct']}\\%",
-                     f"{r['torque_mean_pct_mvc']:.1f}", f"{r['torque_sd_pct_mvc']:.2f}"]
+            sd = f"{r['torque_sd_pct_mvc']:.2f}"
+            if r.get("seeds", 1) > 1:
+                sd += f" $\\pm$ {r['torque_sd_sd_pct_mvc']:.2f}"
+            cells = [f"\\quad {sub[r['group']](r)}", f"{r['depth_pct']}\\%", str(r.get("seeds", 1)),
+                     f"{r['torque_mean_pct_mvc']:.1f}", sd]
         cells += [f2(r[f"within_{m}"]) for m in MUSCLES]
         cells += [f"{f2(r[f'between_{p}'])} ({f2(r[f'within_matched_{p}'])})" for p in PAIRS]
         lines.append(" & ".join(cells) + " \\\\")
@@ -154,8 +186,11 @@ def tex(table, data):
 if __name__ == "__main__":
     src = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "coherence.json"
     data = json.loads(src.read_text(encoding="utf-8"))
-    table = rows(data)
-    (HERE / "table_coherence.tex").write_text(tex(table, data), encoding="utf-8", newline="\n")
+    seeds_path = src.parent / "coherence_seeds.json"
+    seeds = json.loads(seeds_path.read_text(encoding="utf-8")) if seeds_path.exists() else None
+    table = [with_seeds(r, seeds) if r["group"] != "people" else r for r in rows(data)]
+    (HERE / "table_coherence.tex").write_text(tex(table, data, seeds), encoding="utf-8", newline="\n")
+    table = rows(data)  # the CSV stays seed 1; the seeds go to their own file
     cols = []
     for r in table:
         cols += [k for k in r if k not in cols]
@@ -164,4 +199,13 @@ if __name__ == "__main__":
         w.writeheader()
         for r in table:
             w.writerow({k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()})
-    print(f"table_coherence.tex and results_coherence.csv: {len(table)} rows")
+    msg = f"table_coherence.tex and results_coherence.csv: {len(table)} rows"
+    if seeds:
+        long = [{"condition": c, "seed": int(k), **v} for c, runs in seeds["runs"].items() for k, v in runs.items()]
+        with open(HERE / "results_coherence_seeds.csv", "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=list(long[0]))
+            w.writeheader()
+            for r in long:
+                w.writerow({k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()})
+        msg += f"; results_coherence_seeds.csv: {len(long)} runs"
+    print(msg)
