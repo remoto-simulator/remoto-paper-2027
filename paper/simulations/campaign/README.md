@@ -102,8 +102,11 @@ only print.
 What each check printed is in `conferencias/`, one file per script and batch, without the final line
 that said where the table was written. `aidp-pacote-inv10.txt` is the only record, apart from the
 raw outputs, of the CV per seed in the 10% task (the 30 runs of S0, S1 and S2); the two `mede30-*`
-files repeat, in summary, the tables `invariante-9-torque-30s*.tsv` kept with the campaign scripts.
-Neither these tables nor the campaign scripts are published in this repository.
+files repeat, in summary, the tables `invariante-9-torque-30s*.tsv` kept with the authors' working records, which are not
+published here; `mede30.py` writes them again from regenerated outputs. The files in
+`conferencias/` were printed by the original versions of the scripts, whose messages were in
+Portuguese; the versions in `scripts/` print the same numbers with English labels (checked on
+2026-12-14 on the same outputs: identical numbers and identical tables).
 
 ## Rerun and check
 
@@ -117,26 +120,34 @@ node paper/scripts/hash-run.js <rerun folder> paper/simulations/campaign/runs/pa
 ## From the files to the paper
 
 From the root of this repository, with a Python that has numpy and scipy. The analysis scripts
-`pic.py`, `aidp.py` and `mede30.py` are not in this repository; `<scripts folder>` stands for the
-folder that holds them.
+are in `scripts/`: `pic.py` (bistability by persistent inward currents, Table 7), `aidp.py`
+(conduction block, Table 7) and `mede30.py` (scaling of force variability in the 30-s runs,
+Section 3.6 and Table 7), with the helpers `ondaF.py` (spike and F-wave readers) and `sinal.py`
+(signal processing). They were translated into English for this repository; only comments,
+docstrings and messages changed. The two below run on the outputs kept here.
 
 ```powershell
-python -I <scripts folder>/pic.py par paper/simulations/campaign/scenarios/pacote-hill1/pic8-g0.00.json paper/simulations/campaign/runs/pacote-hill1/saida-pic8-g0.00 paper/simulations/campaign/scenarios/pacote-hill1/pic8-g0.60.json paper/simulations/campaign/runs/pacote-hill1/saida-pic8-g0.60
+python -I paper/simulations/campaign/scripts/pic.py par paper/simulations/campaign/scenarios/pacote-hill1/pic8-g0.00.json paper/simulations/campaign/runs/pacote-hill1/saida-pic8-g0.00 paper/simulations/campaign/scenarios/pacote-hill1/pic8-g0.60.json paper/simulations/campaign/runs/pacote-hill1/saida-pic8-g0.60
 ```
 
 ```powershell
-python -I <scripts folder>/aidp.py paper/simulations/campaign/runs/pacote-hill1 1 2 3
+python -I paper/simulations/campaign/scripts/aidp.py paper/simulations/campaign/runs/pacote-hill1 1 2 3
 ```
 
 The ones that read outputs not archived here, with `<outputs of ...>` standing for the folder that
-holds the outputs of that batch:
+holds the regenerated outputs of that batch. Without `REMOTO_FASE3_MOTOR`, `mede30.py` records the
+engine of `pacote-30s`:
 
 ```powershell
-$env:REMOTO_FASE3_RES = "<outputs of pacote-hill1>"; $env:REMOTO_FASE3_TSV = "<output folder>\inv9-hill1.tsv"; $env:REMOTO_FASE3_MOTOR = "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1"; python -I <scripts folder>/mede30.py
+$env:REMOTO_FASE3_RES = "<outputs of pacote-30s>"; $env:REMOTO_FASE3_TSV = "<output folder>\inv9-30s.tsv"; python -I paper/simulations/campaign/scripts/mede30.py
 ```
 
 ```powershell
-python -I <scripts folder>/aidp.py <outputs of pacote-inv10> 1,2,3 1,2,3,4,5,6,7,8,9,10
+$env:REMOTO_FASE3_RES = "<outputs of pacote-hill1>"; $env:REMOTO_FASE3_TSV = "<output folder>\inv9-hill1.tsv"; $env:REMOTO_FASE3_MOTOR = "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1"; python -I paper/simulations/campaign/scripts/mede30.py
+```
+
+```powershell
+python -I paper/simulations/campaign/scripts/aidp.py <outputs of pacote-inv10> 1,2,3 1,2,3,4,5,6,7,8,9,10
 ```
 
 ## Where each number of Sections 3.5 to 3.9 comes from

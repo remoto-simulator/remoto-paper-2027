@@ -13,7 +13,7 @@ below refer to the current draft of the paper.
 | Folder | In the paper | What it holds |
 |---|---|---|
 | `paper/simulations/default-scenario/` | Sections 3.1 to 3.3: equivalence and repeatability, the default scenario (Fig. 5) and the synaptic conductances that did not decay (Fig. 6) | 8 runs |
-| `paper/simulations/campaign/` | Sections 3.5 to 3.9: the measurements of the test campaign | the records of 80 runs, with the outputs of 11 |
+| `paper/simulations/campaign/` | Sections 3.5 to 3.9: the measurements of the test campaign | the records of 80 runs, with the outputs of 11, and the analysis scripts that measured them |
 | `paper/simulations/variability/` | Section 3.10.1: force variability across contraction levels | the records of 366 runs and the build of the engine that ran them |
 | `paper/simulations/coherence/` | Section 3.10.2: common input to the motor units (Fig. 7 and its table) | the runs with seed 1 |
 | `paper/simulations/m-wave/` | Section 3.11: the H reflex and the M wave of the public scenario, among the inherited behaviors | the runs and the measurements |

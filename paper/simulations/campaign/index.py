@@ -2,7 +2,7 @@
 
 The runs come from the three batches ("pacotes") of the third phase of the test campaign
 (pacote-30s, pacote-hill1, pacote-inv10) and keep their names there, so that the analysis scripts
-of the campaign find them; the column "script" names the script that measured each run. For each folder of
+of the campaign (in scripts/) find them; the column "script" names the script that measured each run. For each folder of
 runs/<package>/ it reads the manifest that ReMoto saved with the run and checks that the config.json
 kept there, when there is one, is the scenario the manifest names (its SHA-256). Standard library
 only.
@@ -68,7 +68,7 @@ if __name__ == "__main__":
                 duration, checked = json.loads(scenario.read_text(encoding="utf-8")).get("durationMs"), "no config.json"
             what, script = paper(package, run.name)
             rows.append({
-                "package": package, "run": run.name, "in_the_paper": what, "script": script,
+                "package": package, "run": run.name, "in_the_paper": what, "script": f"scripts/{script}",
                 "scenario_file": f"scenarios/{package}/{scenario.name}", "scenario_file_sha256": sha256(scenario),
                 "config_sha256": man["scenarioSha256"], "config_checked": checked,
                 "scenario_name": man["scenarioName"], "engine_in_manifest": label, "engine": engine,
