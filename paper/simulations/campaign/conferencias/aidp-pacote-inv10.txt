@@ -1,0 +1,54 @@
+procedencia: remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1
+sementes: CVM [1, 2, 3]; tarefa de 10% [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+1. O BLOQUEIO, CONTADO NAS UNIDADES (CVM; nem todas recrutam, as FF ficam mudas):
+   S0 sem1:  838 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S0 sem2:  829 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S0 sem3:  830 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S1 sem1:  833 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S1 sem2:  831 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S1 sem3:  831 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S2 sem1:  832 unidades disparam no soma,  585 nunca chegam ao terminal =  70.3% (indices 1 a 585)
+   S2 sem2:  828 unidades disparam no soma,  585 nunca chegam ao terminal =  70.7% (indices 1 a 585)
+   S2 sem3:  831 unidades disparam no soma,  585 nunca chegam ao terminal =  70.4% (indices 1 a 585)
+   declarado em S2: 65% dos axonios motores, os de menor indice
+
+2. CVM, torque medio no plato [4000, 10000] ms:
+   S0:  -103.438 N.m   (-103.566, -103.461, -103.287)
+   S1:  -103.543 N.m   (-103.684, -103.612, -103.334)
+   S2:   -45.203 N.m   (-45.214, -45.089, -45.306)
+   S1 / S0 = 1.001
+   S2 / S0 = 0.437
+   afirmacao: S1 ~ S0, S2 < S0
+   o maximo do torque (filtrado a 20 Hz), como o artigo mede a CVM: o de maior modulo em
+   cada corrida, e o maior das sementes 1 a 3, as tres corridas do artigo
+   S0:  -116.954 N.m   (-116.936, -116.954, -116.772)
+   S1:  -116.605 N.m   (-116.484, -116.605, -116.243)
+   S2:   -50.903 N.m   (-50.860, -50.673, -50.903)
+   S1 / S0 = 0.997
+   S2 / S0 = 0.435
+   artigo: S0 118,83, S1 118,56, S2 57,76 N.m; S1/S0 = 0,998, S2/S0 = 0,486
+   taxa dos motoneuronios do soleo que disparam no plato (artigo: perto de 30/s):
+   S0: 828 a 30.5/s, 828 a 30.3/s, 829 a 30.4/s
+   S1: 829 a 30.6/s, 827 a 30.5/s, 829 a 30.4/s
+   S2: 831 a 30.5/s, 828 a 30.5/s, 831 a 30.4/s
+
+3. TAREFA DE 10% DA CVM (CVM de referencia: a de S0, -103.438 N.m):
+   janela [4000, 8000] ms (a da dissertacao)
+      S0: torque  7.84 %CVM | CV 1.002% +- 0.056 (EP), DP 0.176 | alvo 1.67
+          por semente: 0.92, 1.05, 0.86, 0.74, 0.94, 0.99, 1.02, 1.40, 0.99, 1.11
+      S1: torque  7.82 %CVM | CV 1.014% +- 0.066 (EP), DP 0.208 | alvo 1.57 a 1.70
+          por semente: 0.99, 1.23, 1.35, 0.79, 0.74, 0.90, 1.01, 0.81, 1.22, 1.09
+      S2: torque  7.11 %CVM | CV 1.493% +- 0.074 (EP), DP 0.232 | alvo 3.20 a 3.50
+          por semente: 1.66, 1.35, 1.42, 1.28, 1.48, 1.56, 1.95, 1.37, 1.16, 1.69
+      S1/S0 = 1.01 +- 0.09  IC95% bootstrap [0.86, 1.18]  (afirmacao ~1)   Welch t = 0.14, gl 17.5   pares S1>S0: 51 de 100
+      S2/S0 = 1.49 +- 0.11  IC95% bootstrap [1.30, 1.71]  (afirmacao ~2)   Welch t = 5.33, gl 16.8   pares S2>S0: 96 de 100
+   janela [4000, 10000] ms (a do artigo)
+      S0: torque  7.85 %CVM | CV 1.038% +- 0.032 (EP), DP 0.101 | alvo 1.67
+          por semente: 0.97, 1.10, 0.94, 0.87, 1.09, 1.07, 1.01, 1.20, 0.99, 1.13
+      S1: torque  7.83 %CVM | CV 1.058% +- 0.052 (EP), DP 0.164 | alvo 1.57 a 1.70
+          por semente: 1.05, 1.16, 1.22, 0.93, 0.88, 0.96, 1.25, 0.77, 1.19, 1.16
+      S2: torque  7.11 %CVM | CV 1.520% +- 0.086 (EP), DP 0.272 | alvo 3.20 a 3.50
+          por semente: 1.71, 1.53, 1.29, 1.15, 1.50, 1.65, 2.09, 1.44, 1.23, 1.61
+      S1/S0 = 1.02 +- 0.06  IC95% bootstrap [0.91, 1.13]  (afirmacao ~1)   Welch t = 0.32, gl 14.9   pares S1>S0: 56 de 100
+      S2/S0 = 1.46 +- 0.09  IC95% bootstrap [1.30, 1.65]  (afirmacao ~2)   Welch t = 5.27, gl 11.4   pares S2>S0: 99 de 100

@@ -1,0 +1,3 @@
+# Byte-exact: no line-ending conversion anywhere, so the SHA-256 of config.json matches its
+# manifest, the scenarios match runs.csv, and the scripts are the ones that produced the numbers.
+* -text

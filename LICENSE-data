@@ -1,0 +1,16 @@
+The data in this repository (scenarios, manifests, simulation outputs, hashes, tables and derived
+measurements) are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+Copyright (c) 2026 Rogerio R. L. Cisi and the ReMoto contributors
+
+You are free to share and adapt the data for any purpose, provided that you give appropriate
+credit, provide a link to the license, and indicate if changes were made.
+
+Summary of the license: https://creativecommons.org/licenses/by/4.0/
+Full legal code:        https://creativecommons.org/licenses/by/4.0/legalcode
+
+Measurements derived from third-party human data (see README.md) are shared under the same
+license, which is the license of those data; credit their sources as well.
+
+The scripts are under the MIT license (LICENSE).

@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9TRSXP0EBPBJ753CCCPSGYJ",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Force variability - one tract per muscle",
+  "scenarioSha256" : "36d7bc93ae2ecd54fcc9ca3f40fbeec04f15dd17a633dbe64351f84269ecd827",
+  "seed" : 1,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T17:15:02.372887800Z",
+  "startedAt" : "2026-12-14T17:15:02.372887800Z",
+  "finishedAt" : "2026-12-14T17:27:47.200078500Z",
+  "error" : null,
+  "pinned" : false
+}

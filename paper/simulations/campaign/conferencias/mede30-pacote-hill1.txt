@@ -1,0 +1,75 @@
+CVM de referencia (herdada das corridas de 6 s): -103.2081 N.m
+Janela longa [1000, 29000] ms; sub-janelas de 4000 ms
+
+nivel     ordem  sem    media %CVM  desvio 28 s  desvio em 4 s (7 sub)
+9% CVM    7      1          8.9717      0.13252    0.09897 +- 0.01751  
+9% CVM    7      2          9.0993      0.14847    0.09961 +- 0.02346  
+9% CVM    7      3          8.7735      0.15502    0.09587 +- 0.02808  
+   -> 9% CVM: media 8.948 +- 0.164, desvio 0.1453 +- 0.0116  (dispersao 8.0%)
+      sorteio da janela de 4 s (7 sub-janelas x 3 sementes): de 0.0717 a 0.1486, ou 2.1x
+
+18% CVM   5      1         18.0162      0.18101    0.13987 +- 0.03026  
+18% CVM   5      2         18.2726      0.21417    0.16459 +- 0.04664  
+18% CVM   5      3         18.1313      0.22588    0.15445 +- 0.04750  
+   -> 18% CVM: media 18.140 +- 0.128, desvio 0.2070 +- 0.0233  (dispersao 11.2%)
+      sorteio da janela de 4 s (7 sub-janelas x 3 sementes): de 0.0977 a 0.2395, ou 2.5x
+
+39% CVM   4      1         38.8220      0.28212    0.24081 +- 0.05529  
+39% CVM   4      2         38.2795      0.31361    0.25678 +- 0.03816  
+39% CVM   4      3         38.1400      0.29149    0.23816 +- 0.06003  
+   -> 39% CVM: media 38.414 +- 0.360, desvio 0.2957 +- 0.0162  (dispersao 5.5%)
+      sorteio da janela de 4 s (7 sub-janelas x 3 sementes): de 0.1570 a 0.3257, ou 2.1x
+
+75% CVM   3      1         63.8336      0.43353    0.36213 +- 0.04565  
+75% CVM   3      2         63.3061      0.44717    0.36677 +- 0.10419  
+75% CVM   3      3         63.3057      0.39281    0.27414 +- 0.08763  
+   -> 75% CVM: media 63.482 +- 0.305, desvio 0.4245 +- 0.0283  (dispersao 6.7%)
+      sorteio da janela de 4 s (7 sub-janelas x 3 sementes): de 0.1545 a 0.5867, ou 3.8x
+
+82% CVM   2      1         80.6347      0.39176    0.31400 +- 0.02503  
+82% CVM   2      2         80.7086      0.35785    0.31323 +- 0.05822  
+82% CVM   2      3         80.4183      0.40917    0.37848 +- 0.04949  
+   -> 82% CVM: media 80.587 +- 0.151, desvio 0.3863 +- 0.0261  (dispersao 6.8%)
+      sorteio da janela de 4 s (7 sub-janelas x 3 sementes): de 0.2185 a 0.4409, ou 2.0x
+
+AJUSTE log-log sobre os 5 niveis medidos, janela de 28 s:
+   inclinacao k = 0.484 +- 0.047   (r2 = 0.9720)
+   alvo gama   = 0,74   IC 95% 0,62 a 0,80
+   Poisson     = 0,45   IC 95% 0,16 a 0,64
+   dentro do IC do gama? NAO
+
+   Atencao: r2 alto sobre poucos pontos nao autoriza a inclinacao. Se a relacao
+   nao for monotonica, a reta e um artefato -- confira a coluna de desvios.
+
+   Razao de desvios entre niveis consecutivos (o que decide o pico), e o
+   EXPOENTE LOCAL de cada par, que e a inclinacao vista so ali:
+      9% CVM    -> 18% CVM   :   1.42x   k local = +0.50
+      18% CVM   -> 39% CVM   :   1.43x   k local = +0.48
+      39% CVM   -> 75% CVM   :   1.44x   k local = +0.72
+      75% CVM   -> 82% CVM   :   0.91x   k local = -0.40
+
+AJUSTE RESTRITO a faixa abaixo de 50% da CVM (9% CVM -> 18% CVM -> 39% CVM):
+   inclinacao k = 0.487 +- 0.007   (r2 = 0.9998)
+   dentro do IC do gama (0,62 a 0,80)?     NAO
+   dentro do IC do Poisson (0,16 a 0,64)?  SIM
+
+   Sao 3 pontos. O item 19 dos achados existe porque eu ja reportei uma
+   inclinacao de tres pontos como se fosse resultado: tres pontos quase sempre
+   caem perto de uma reta, e dois caem sempre. O que vale aqui e a barra de
+   erro, e ela so e honesta porque cada ponto tem tres sementes.
+
+   A MESMA inclinacao restrita, com a janela de analise variando:
+     janela        k       +-       r2   dentro do IC de
+        2 s    0.643    0.013   0.9996   gama
+        4 s    0.629    0.000   1.0000   gama e Poisson
+        7 s    0.601    0.017   0.9992   Poisson
+       14 s    0.562    0.011   0.9996   Poisson
+       28 s    0.487    0.007   0.9998   Poisson
+
+   Vies de janela por nivel, desvio(28 s) / desvio(4 s):
+      9% CVM    1.48x
+      18% CVM   1.35x
+      39% CVM   1.21x
+   Se o vies cai com a forca, a janela longa achata a inclinacao; e o que mede
+   a tabela acima. O veredito gama-ou-Poisson depende da janela de Watanabe.
+

@@ -1,0 +1,15 @@
+{
+  "runId" : "01M8PTHFRSWEV1ACRMVZM0VFTT",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "tarefa de forca: ISI 6.510 ms, ordem 3",
+  "scenarioSha256" : "af4274fb10e7723766671de06cf0c7c3f27b3d63da405e597283a283454e0caa",
+  "seed" : 2,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn1",
+  "status" : "DONE",
+  "createdAt" : "2026-11-30T18:12:43.636193100Z",
+  "startedAt" : "2026-11-30T18:12:43.636193100Z",
+  "finishedAt" : "2026-11-30T18:43:48.058177Z",
+  "error" : null,
+  "pinned" : false
+}

@@ -1,0 +1,41 @@
+dendrito PASSIVO (gammaCa = 0)
+   unidades do soleo que disparam: 605 na subida, 610 na descida
+   taxa pedida       entr.sub entr.desc    subindo  descendo diferenca
+    72.0 a  76.2 Hz      79.8      79.2     10.790    13.757    +2.966
+    76.2 a  80.3 Hz      81.5      82.4     11.466    16.960    +5.494
+    80.3 a  84.5 Hz      87.4      87.3     13.024    19.668    +6.644
+    84.5 a  88.7 Hz      90.9      92.8     15.838    22.154    +6.316
+    88.7 a  92.8 Hz      95.5      95.6     18.245    25.343    +7.098
+    92.8 a  97.0 Hz      99.2      98.9     20.776    28.739    +7.963
+    97.0 a 101.2 Hz     103.3     103.9     24.747    32.893    +8.146
+   101.2 a 105.3 Hz     106.9     109.3     27.192    35.558    +8.366
+   105.3 a 109.5 Hz     113.3     111.5     31.094    39.000    +7.907
+   109.5 a 113.7 Hz     116.7     117.3     34.927    41.542    +6.614
+   113.7 a 117.8 Hz     121.3     120.9     38.473    44.194    +5.720
+   117.8 a 122.0 Hz     125.8     125.3     41.986    44.745    +2.760
+   -> histerese media +6.333 %CVM; faixa de torque na subida 31.195 %CVM; indice +0.203
+
+dendrito ATIVO (gammaCa = 0,60)
+   unidades do soleo que disparam: 803 na subida, 806 na descida
+   taxa pedida       entr.sub entr.desc    subindo  descendo diferenca
+    72.0 a  76.2 Hz      78.9      78.3     52.754    58.831    +6.077
+    76.2 a  80.3 Hz      84.3      83.4     55.824    61.206    +5.382
+    80.3 a  84.5 Hz      88.0      87.8     59.930    64.244    +4.314
+    84.5 a  88.7 Hz      91.6      91.9     63.611    68.591    +4.980
+    88.7 a  92.8 Hz      96.6      95.6     67.202    71.532    +4.330
+    92.8 a  97.0 Hz      99.8      99.5     71.647    74.975    +3.328
+    97.0 a 101.2 Hz     104.0     103.2     74.474    78.088    +3.614
+   101.2 a 105.3 Hz     108.1     107.9     77.287    80.682    +3.395
+   105.3 a 109.5 Hz     113.4     111.3     80.475    83.599    +3.124
+   109.5 a 113.7 Hz     116.8     115.8     83.286    85.497    +2.211
+   113.7 a 117.8 Hz     119.4     120.9     84.564    87.030    +2.466
+   117.8 a 122.0 Hz     124.4     123.9     85.700    87.196    +1.496
+   -> histerese media +3.726 %CVM; faixa de torque na subida 32.946 %CVM; indice +0.113
+
+CRITERIO: histerese marcada com 0,60 e nenhuma evidente com 0.
+   passivo: +6.333 %CVM (indice +0.203)
+   ativo:   +3.726 %CVM (indice +0.113)
+
+BIESTABILIDADE: a mesma taxa basal antes e depois do triangulo.
+   passivo: antes  12.11 %CVM,  285 unidades ( 76.6 Hz) | depois   9.97 %CVM,  286 unidades ( 76.7 Hz) |  -2.14 %CVM, +1 unidades
+   ativo  : antes  52.13 %CVM,  662 unidades ( 77.4 Hz) | depois  51.69 %CVM,  670 unidades ( 78.1 Hz) |  -0.43 %CVM, +8 unidades

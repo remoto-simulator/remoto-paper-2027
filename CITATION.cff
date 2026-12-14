@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+title: "ReMoto 4 paper: simulations and analyses"
+abstract: >-
+  Simulations of the ReMoto simulator of the spinal motor nuclei of the human ankle, with the
+  scripts that turn them into the numbers, tables and figures of the paper that describes
+  ReMoto 4, and the measurements derived from open human data that the paper compares with
+  the model.
+type: dataset
+message: >-
+  If you use these data, please cite the paper that describes ReMoto 4 once it is published,
+  and the archived version of this repository.
+authors:
+  - family-names: Cisi
+    given-names: Rogerio R. L.
+repository-code: https://github.com/remoto-simulator/remoto-paper-2027
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - neuromuscular simulation
+  - motoneuron pool
+  - motor unit coherence
+  - H reflex
+  - reproducibility
+references:
+  - type: software
+    title: ReMoto
+    repository-code: https://github.com/remoto-simulator/remoto
+    doi: 10.5281/zenodo.24488862
+    authors:
+      - family-names: Cisi
+        given-names: Rogerio R. L.
+      - family-names: Elias
+        given-names: Leonardo Abdala
+      - family-names: Watanabe
+        given-names: Renato Naville
+      - family-names: Chaud
+        given-names: Vitor Martins
+      - family-names: Oliveira
+        given-names: Marina Cardoso de
+      - family-names: Kohn
+        given-names: André Fábio
+  - type: dataset
+    title: >-
+      Muscles from the same muscle group do not necessarily share common drive: evidence from
+      the human triceps surae (data)
+    doi: 10.6084/m9.figshare.12126627.v1
+    year: 2020
+    authors:
+      - family-names: Hug
+        given-names: François
+      - family-names: Del Vecchio
+        given-names: Alessandro
+      - family-names: Avrillon
+        given-names: Simon
+      - family-names: Farina
+        given-names: Dario
+      - family-names: Tucker
+        given-names: Kylie
+  - type: dataset
+    title: Dataset
+    doi: 10.6084/m9.figshare.31946604
+    year: 2026
+    authors:
+      - family-names: Krenn
+        given-names: Matthias
+      - family-names: Gordineer
+        given-names: Elizabeth
+      - family-names: Stokic
+        given-names: Dobrivoje

@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9TE9C4QTW4ZN0XYQZB52YQE",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Force variability - slow common modulation 5%",
+  "scenarioSha256" : "adc51861f3577a81e688f4c6c07c072995a35010a258c3a34f74c874073242b3",
+  "seed" : 1,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T14:11:14.388014300Z",
+  "startedAt" : "2026-12-14T14:11:14.388014300Z",
+  "finishedAt" : "2026-12-14T14:27:20.986174800Z",
+  "error" : null,
+  "pinned" : false
+}

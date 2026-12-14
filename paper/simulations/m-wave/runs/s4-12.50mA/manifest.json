@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9V3HTSY0J95GWT0APMH8HW5",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "H-reflex and M-wave curve",
+  "scenarioSha256" : "7ba35b786ce1559736fcce99b2be9cfef20d0be3df0fc26539708d53c6adbf71",
+  "seed" : 4,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T20:22:51.454718400Z",
+  "startedAt" : "2026-12-14T20:22:51.454718400Z",
+  "finishedAt" : "2026-12-14T20:22:51.998255500Z",
+  "error" : null,
+  "pinned" : false
+}

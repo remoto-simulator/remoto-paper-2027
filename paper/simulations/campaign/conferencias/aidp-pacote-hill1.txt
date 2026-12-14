@@ -1,0 +1,36 @@
+procedencia: remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1
+sementes: CVM [1, 2, 3]; tarefa de 10% [1, 2, 3]
+
+1. O BLOQUEIO, CONTADO NAS UNIDADES (CVM; nem todas recrutam, as FF ficam mudas):
+   S0 sem1:  830 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S0 sem2:  828 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S0 sem3:  831 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S1 sem1:  829 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S1 sem2:  829 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S1 sem3:  830 unidades disparam no soma,    0 nunca chegam ao terminal =   0.0%
+   S2 sem1:  830 unidades disparam no soma,  585 nunca chegam ao terminal =  70.5% (indices 1 a 585)
+   S2 sem2:  829 unidades disparam no soma,  585 nunca chegam ao terminal =  70.6% (indices 1 a 585)
+   S2 sem3:  828 unidades disparam no soma,  585 nunca chegam ao terminal =  70.7% (indices 1 a 585)
+   declarado em S2: 65% dos axonios motores, os de menor indice
+
+2. CVM, torque medio no plato [4000, 10000] ms:
+   S0:  -104.269 N.m   (-104.504, -104.251, -104.051)
+   S1:  -104.190 N.m   (-104.311, -104.139, -104.120)
+   S2:   -45.189 N.m   (-45.176, -45.099, -45.292)
+   S1 / S0 = 0.999
+   S2 / S0 = 0.433
+   afirmacao: S1 ~ S0, S2 < S0
+   o maximo do torque (filtrado a 20 Hz), como o artigo mede a CVM: o de maior modulo em
+   cada corrida, e o maior das sementes 1 a 3, as tres corridas do artigo
+   S0:  -118.009 N.m   (-117.310, -117.468, -118.009)
+   S1:  -117.614 N.m   (-117.011, -117.420, -117.614)
+   S2:   -50.904 N.m   (-50.904, -50.678, -50.703)
+   S1 / S0 = 0.997
+   S2 / S0 = 0.431
+   artigo: S0 118,83, S1 118,56, S2 57,76 N.m; S1/S0 = 0,998, S2/S0 = 0,486
+   taxa dos motoneuronios do soleo que disparam no plato (artigo: perto de 30/s):
+   S0: 830 a 30.6/s, 828 a 30.4/s, 829 a 30.4/s
+   S1: 827 a 30.6/s, 827 a 30.4/s, 829 a 30.4/s
+   S2: 830 a 30.5/s, 827 a 30.5/s, 828 a 30.5/s
+
+3. TAREFA DE 10% DA CVM: nenhuma corrida saida-dez-* das sementes pedidas. Pulada.

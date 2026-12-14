@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9TYAT7Z62NERP3PDCHNWKW1",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Default - Soleus contraction",
+  "scenarioSha256" : "817c13b58d29c8111414728b4826b1ff29a97cbbd697197b77a9343e64537801",
+  "seed" : 17,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T18:51:39.448899700Z",
+  "startedAt" : "2026-12-14T18:51:39.448899700Z",
+  "finishedAt" : "2026-12-14T18:51:56.104301600Z",
+  "error" : null,
+  "pinned" : false
+}

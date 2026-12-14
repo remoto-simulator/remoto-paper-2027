@@ -1,0 +1,15 @@
+{
+  "runId" : "01M8S276TNGRY3QSR4PQV7XJDN",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "biestabilidade, triangulo de 8 s (1.11), refeita no motor hill1",
+  "scenarioSha256" : "af461ea506236f8df6275d568f22f0b8518c15cf61ab081075ed71e2ad794d96",
+  "seed" : 1,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-01T15:05:24.232970100Z",
+  "startedAt" : "2026-12-01T15:05:24.232970100Z",
+  "finishedAt" : "2026-12-01T15:19:36.336895800Z",
+  "error" : null,
+  "pinned" : false
+}
