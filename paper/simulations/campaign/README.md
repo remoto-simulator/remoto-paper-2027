@@ -150,11 +150,45 @@ $env:REMOTO_FASE3_RES = "<outputs of pacote-hill1>"; $env:REMOTO_FASE3_TSV = "<o
 python -I paper/simulations/campaign/scripts/aidp.py <outputs of pacote-inv10> 1,2,3 1,2,3,4,5,6,7,8,9,10
 ```
 
+### Scripts that build scenarios or measure runs not kept here
+
+The other four scripts in `scripts/` were translated in the same way, and the scenarios they write
+are byte-identical to those written by the originals (checked on 2026-12-14). Their runs are not
+kept here. They read the public scenarios from a checkout of the ReMoto repository, named by the
+environment variable `REMOTO_RAIZ`:
+
+- `monta10.py` builds the scenarios of invariant 10, the conduction block (Table 7), from the three
+  public `aidp-force-task` scenarios: the MVC (`cvm`) and the 10% MVC task (`dez`) of S0 to S2 for
+  each seed, and the position task;
+- `emgforca.py` builds a descending ramp on `aidp-force-task-s0` and measures the EMG-force
+  relation of the soleus (`monta`, then `mede` on the outputs);
+- `tabelas2008.py` builds four runs from public scenarios and measures the soleus motoneurons
+  against Tables 2 and 5 of Cisi and Kohn (2008): threshold, input resistance, rheobase, AHP and
+  f-I slope;
+- `estiramento.py` measures the latencies of the stretch reflex (invariant 13) on the outputs of
+  `cited/cenario-estiramento-rapido.json`.
+
+```powershell
+$env:REMOTO_RAIZ = "<remoto checkout>"
+python -I paper/simulations/campaign/scripts/monta10.py <output folder> 1 2 3
+python -I paper/simulations/campaign/scripts/emgforca.py monta <output folder> 1 2
+python -I paper/simulations/campaign/scripts/tabelas2008.py monta <output folder> <remoto checkout>/scenarios
+```
+
+`cited/` holds three files that the table below cites:
+
+- `converge-publicos.txt`, the text printed by the step-convergence check of phase 2 (in
+  Portuguese, as the runner of the campaign printed it);
+- `convergencia-realizacao-fixa.json`, the variant of scenario 17 with Gaussian tract intervals and
+  no afferents used for Table 6 (its description is in Portuguese);
+- `cenario-estiramento-rapido.json`, the stretch-reflex scenario with the 10 ms ramp.
+
 ## Where each number of Sections 3.5 to 3.9 comes from
 
 Surveyed on 2026-12-14 in the internal findings report of the campaign (A), in the campaign scripts
-of phases 1 to 3 and in the tests of the public repository. Neither A nor the campaign scripts are
-published here; scripts and files named in the table without a path belong to the campaign. "Test"
+of phases 1 to 3 and in the tests of the public repository. A is not published. The scripts named in
+the table are in `scripts/` and the files in `cited/`; other files named without a path belong to
+the campaign and are not published. "Test"
 means a simulation run inside an automated test of the public repository, which runs on every change
 and keeps no output; "isolated", a component computed on its own, without a scenario; "not kept", a
 run whose outputs are not kept anywhere (they were pruned or the run used temporary folders).
@@ -179,9 +213,9 @@ run whose outputs are not kept anywhere (they were pruned or the run used tempor
 | Ceiling of 198 Hz against 200 Hz | 3.7, S7 | A 4.2a, 4.3c, 1.5; `RefractoryCeilingTest` | test |
 | Latency error ~20 times smaller | 3.7, S7 | A 4.3c | isolated |
 | One scenario affected by the modulation of the stimulus | 3.7, S7 | A 2.15; `NerveModulationTest` | not kept |
-| +3.7% and +3.5% (scenario 24); -0.4% and -3.2% (scenario 17) | 3.8 | A 4.1; `converge-publicos.txt` (phase 2) | text output only |
+| +3.7% and +3.5% (scenario 24); -0.4% and -3.2% (scenario 17) | 3.8 | A 4.1; `cited/converge-publicos.txt` (phase 2) | text output only |
 | -1.71 +/- 1.20% and -1.65 +/- 1.51%; SD of 4.25% and range of 10.4%; 3.82% | 3.8 | A 4.3, 4.3b, 4.5; `remoto converge` | not kept |
-| Table 6; order 1.01; 0.14 to 0.26%; -0.076 +/- 0.008% | 3.8 | A 4.6; the scenario is `convergencia-realizacao-fixa.json` (phase 2) | not kept |
+| Table 6; order 1.01; 0.14 to 0.26%; -0.076 +/- 0.008% | 3.8 | A 4.6; the scenario is `cited/convergencia-realizacao-fixa.json` (phase 2) | not kept |
 | One motoneuron: -2.7 to -0.04%; -6.0 to +4.6%; -0.41 to +0.49% | 3.8 | A 4.8; `MotoneuronStepSurveyTest` (optional), `ap1` engine | test |
 | Continuous membrane: 0.46% and 0.11% against 1.13%; 0.35% against 0.09% | 3.8 | A 3.17; `remoto converge`, `ap1` engine | not kept |
 | 377 of 600 units; no inverted pair in 70,876 | Table 7 | A 1.4; `RecruitmentOrderTest` | test |
@@ -195,7 +229,7 @@ run whose outputs are not kept anywhere (they were pruned or the run used tempor
 | 585 of 900 blocked; MVC ratios 1.00 and 0.43 | Table 7 | A 1.12; `aidp.py` | **`pacote-hill1/saida-cvm-*`, with outputs** |
 | CV 1.5 times larger; control at 0.6 of the published value | Table 7 | A 1.12; `aidp.py`, `nrv1` engine | **`pacote-inv10/*`, record only** |
 | F wave: one spike at the terminal per unit | Table 7 | A 2.14; `ondaF.py`; `FWaveAbsenceTest` | not kept; test |
-| Latency of 41.8 ms with a 10 ms ramp | Table 7 | A 1.10; `estiramento.py` on `cenario-estiramento-rapido.json` (phase 3); `StretchReflexLatencyTest` | not kept; test |
+| Latency of 41.8 ms with a 10 ms ramp | Table 7 | A 1.10; `estiramento.py` on `cited/cenario-estiramento-rapido.json` (phase 3); `StretchReflexLatencyTest` | not kept; test |
 | Input resistance 1.63, 0.92 and 0.61 MOhm; AHP of 111 to 135 ms | after Table 7 | A 1.13; `tabelas2008.py` | not kept |
 
 The test names are classes in `remoto-core/src/test/java` of the public repository.
