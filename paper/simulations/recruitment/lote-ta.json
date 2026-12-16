@@ -1,0 +1,36 @@
+{
+ "cenario": "recruitment-ta-trapezoid.json",
+ "calibracao": "calibracao-ta.json",
+ "trato": "CM_flex",
+ "taxa_base_hz": 62.5,
+ "niveis": [
+  10.0,
+  30.0,
+  50.0
+ ],
+ "sementes": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "largura": {
+  "rampa_pct_s": 5.0
+ },
+ "taxa_por_nivel_hz": {
+  "10": 121.894,
+  "30": 159.768,
+  "50": 193.493
+ },
+ "motor": [
+  "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1"
+ ],
+ "linhas": 15,
+ "segundos": 1229.1,
+ "maquina": {
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "processador": "AMD64 Family 25 Model 97 Stepping 3, AuthenticAMD",
+  "cpus": 12
+ }
+}

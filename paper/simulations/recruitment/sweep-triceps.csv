@@ -1,0 +1,16 @@
+"DESCENDING_COMMANDS:CD_NUCLEUS=DT,CD_NEURON_TYPE=CM_ext:AMP","DESCENDING_COMMANDS:CD_NUCLEUS=DT,CD_NEURON_TYPE=CM_ext:WIDTH","DESCENDING_COMMANDS:CD_NUCLEUS=DT,CD_NEURON_TYPE=CM_ext:TFIN",durationMs,seed,engineVersion,m0,m1,m2,m3
+46.43,5000,16000,17000,1,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,28774,10812,4765
+46.43,5000,16000,17000,2,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,29597,10107,4341
+46.43,5000,16000,17000,3,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,28927,10974,4919
+46.43,5000,16000,17000,4,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,29054,11170,4500
+46.43,5000,16000,17000,5,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,28767,10969,4707
+77.864,5000,16000,17000,1,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,72020,27174,11768
+77.864,5000,16000,17000,2,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,72262,26381,11573
+77.864,5000,16000,17000,3,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,72101,27193,11872
+77.864,5000,16000,17000,4,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,72348,27452,11072
+77.864,5000,16000,17000,5,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,71198,27270,11994
+103.808,5000,16000,17000,1,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,110243,41735,17919
+103.808,5000,16000,17000,2,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,111325,41150,17863
+103.808,5000,16000,17000,3,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,110006,41508,17992
+103.808,5000,16000,17000,4,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,110328,41665,17128
+103.808,5000,16000,17000,5,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,0,109283,41732,18500

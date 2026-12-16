@@ -1,0 +1,36 @@
+{
+ "cenario": "recruitment-triceps-trapezoid.json",
+ "calibracao": "calibracao-triceps.json",
+ "trato": "CM_ext",
+ "taxa_base_hz": 40.0,
+ "niveis": [
+  10.0,
+  30.0,
+  50.0
+ ],
+ "sementes": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "largura": {
+  "ms": 5000.0
+ },
+ "taxa_por_nivel_hz": {
+  "10": 86.43,
+  "30": 117.864,
+  "50": 143.808
+ },
+ "motor": [
+  "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1"
+ ],
+ "linhas": 15,
+ "segundos": 2646.6,
+ "maquina": {
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "processador": "AMD64 Family 25 Model 97 Stepping 3, AuthenticAMD",
+  "cpus": 12
+ }
+}

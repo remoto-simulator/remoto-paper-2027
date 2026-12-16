@@ -1,0 +1,16 @@
+"DESCENDING_COMMANDS:CD_NUCLEUS=DT,CD_NEURON_TYPE=CM_flex:AMP","DESCENDING_COMMANDS:CD_NUCLEUS=DT,CD_NEURON_TYPE=CM_flex:WIDTH","DESCENDING_COMMANDS:CD_NUCLEUS=DT,CD_NEURON_TYPE=CM_flex:TFIN",durationMs,seed,engineVersion,m0,m1,m2,m3
+59.394,2000,7000,8000,1,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,2970,0,0,0
+59.394,2000,7000,8000,2,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,2808,0,0,0
+59.394,2000,7000,8000,3,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,2840,0,0,0
+59.394,2000,7000,8000,4,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,2796,0,0,0
+59.394,2000,7000,8000,5,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,2906,0,0,0
+97.268,6000,19000,20000,1,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,21349,0,0,0
+97.268,6000,19000,20000,2,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,21148,0,0,0
+97.268,6000,19000,20000,3,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,21953,0,0,0
+97.268,6000,19000,20000,4,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,21377,0,0,0
+97.268,6000,19000,20000,5,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,21050,0,0,0
+130.993,10000,31000,32000,1,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,55737,0,0,0
+130.993,10000,31000,32000,2,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,55131,0,0,0
+130.993,10000,31000,32000,3,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,56020,0,0,0
+130.993,10000,31000,32000,4,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,55424,0,0,0
+130.993,10000,31000,32000,5,remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1,54996,0,0,0

@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9VBSAQG36N6H6ZN2ECW823K",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Trapezoidal contraction of the triceps surae",
+  "scenarioSha256" : "9df5faf8b4cd2c2489f7b241a43a40f84153fa63e9a3ec0fde13005cdc3d66bc",
+  "seed" : 4,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T22:46:45.744088200Z",
+  "startedAt" : "2026-12-14T22:46:45.744088200Z",
+  "finishedAt" : "2026-12-14T22:49:29.850727400Z",
+  "error" : null,
+  "pinned" : false
+}
