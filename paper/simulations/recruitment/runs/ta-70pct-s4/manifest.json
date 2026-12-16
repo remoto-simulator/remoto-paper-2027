@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9VEN08VHT7CM6YJ5Z20EG9K",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Trapezoidal contraction of the tibialis anterior",
+  "scenarioSha256" : "1c05bf501ce8e6dcf5a38a469c29a258a352ebbb3123806e375748c87b17010c",
+  "seed" : 4,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T23:36:49.691766300Z",
+  "startedAt" : "2026-12-14T23:36:49.691766300Z",
+  "finishedAt" : "2026-12-14T23:40:06.850167300Z",
+  "error" : null,
+  "pinned" : false
+}
