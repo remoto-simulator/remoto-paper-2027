@@ -37,10 +37,15 @@ def describe(name):
         slow = "none"
     seed = int(m["seed"] or 1)
     if m["level"]:
-        if m["level"] not in LEVELS or m["form"] != "one-tract" or depth != 0:
+        if m["level"] not in LEVELS:
             raise SystemExit(f"{name}: not a run name of this study")
-        command = f"one tract, {m['level']}% MVC command of 2013 ({LEVELS[m['level']]})"
-        made = f"niveis.py, level {m['level']}, seed {seed}"
+        if m["form"] == "one-tract" and depth == 0:
+            made = f"niveis.py, level {m['level']}, seed {seed}"
+        elif m["form"] == "per-muscle-own" and depth in (2, 5):
+            made = f"niveis_proprio.py, level {m['level']}, depth {depth / 100:.2f}, seed {seed}"
+        else:
+            raise SystemExit(f"{name}: not a run name of this study")
+        command = f"{command}, {m['level']}% MVC command of 2013 ({LEVELS[m['level']]})"
     elif m["seed"]:
         made = f"sementes.py, seed {seed}"
     elif m["form"] == "one-tract":

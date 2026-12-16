@@ -8,8 +8,8 @@ The runs of Section 3.10.2 of the paper, "Common input to the motor units", of F
 coherence table. All of them start from the public ReMoto scenario
 `scenarios/projectfr-force-variability.json` (the one of Section 3.10.1, "Force variability across
 contraction levels", with the command for 40% of the MVC): 16 s, time step 0.05 ms, analysed from
-6 to 16 s. There are 36 runs: the nine conditions with seed 1, and five of them also with seeds 2,
-3 and 4; and, for the comparison by level of isometric force, the 12 `level*` runs described
+6 to 16 s. There are 60 runs: the nine conditions with seed 1, and five of them also with seeds 2,
+3 and 4; and, for the comparison by level of isometric force, the 36 `level*` runs described
 below. The first 24 were run on 2026-12-14 on the laptop used for the paper (i5-10210U, 20 GB), with `-Xmx8g`, 10.2
 to 19.1 min each, except `one-tract-d00-s2` (41 min), which ran while other simulations used the
 laptop; the outputs do not depend on that, only the run time does. The study is ReMoto issue #95
@@ -26,6 +26,7 @@ laptop; the outputs do not depend on that, only the run time does. The study is 
 | `per-muscle-same-d05` | The three tracts with the same slow signal | common, through three tracts | 5% |
 | `one-tract-d00-sK`, `-d02-sK`, `-d05-sK`, `per-muscle-own-d02-sK`, `-d05-sK` (K = 2, 3, 4) | The five main conditions again, with another seed | as above | 0, 2 and 5% |
 | `level10-one-tract-d00`, `level30-…`, `level50-…`, and the same with `-sK` (K = 2, 3, 4) | The single tract as published, with the gamma command of the 2013 study for the level: 10% at 95/s of order 7, 30% at 125/s and 50% at 155/s, of order 4 (`COMMANDS_2013` of `python/examples/force_variability.py` of ReMoto) | none | 0 |
+| `level10-per-muscle-own-d02`, `-d05`, `level30-…`, `level50-…`, and the same with `-sK` (K = 2, 3, 4) | One tract per muscle, as above, with the rate and the gamma order of the level | of each muscle's own | 2 and 5% |
 
 **Slow signal.** Gaussian noise filtered below 5 Hz (4th-order Butterworth, forward and backward),
 with standard deviation 1, one point every 10 ms; the rate of the tract is 140*(1 + d*s(t)), and d,
@@ -62,7 +63,11 @@ order of `CM_ext` changed to those of the level (`set_descending_command` of `py
 seed. Run on 2026-12-14 and 15 (UTC) on a desktop (Ryzen 5 7500X3D, Windows 11), one at a time, with
 `-Xmx8g` and a `remoto-cli.jar` built from ReMoto commit `fcb589e3` (4.6.0-SNAPSHOT, the same
 engine as 4.5.0), 2.4 to 4.1 min each. The `made_with` column of `runs.csv` names `niveis.py`,
-kept with the authors' working records; the scenarios are in `scenarios/`.
+kept with the authors' working records; the scenarios are in `scenarios/`. The 24
+`level*-per-muscle-own-*` runs are these scenarios with one tract per muscle and a slow signal of
+each muscle's own at 2 and 5% (the rate of each tract is that of the level times 1 + d·s(t)); run
+on 2026-12-16 (UTC) on the same desktop with the same jar, 2.5 to 3.3 min each. Their `made_with`
+names `niveis_proprio.py`, also kept with the authors' working records.
 
 **A correction of `runs.csv`.** In the first version of `runs.csv`, nine runs of seed 1 had the
 SHA-256 of a copy of their scenario file with CRLF line ends, while the files stored are LF. The
@@ -110,8 +115,9 @@ node paper/scripts/hash-run.js <rerun folder>\per-muscle-own-d02 paper/simulatio
 
 Checked on 2026-12-14 with this run: rerun from the scenario stored in `scenarios/`, on the same
 laptop and with the same jar, it gave all 125 outputs identical (`identical: 125 outputs`). And on
-2026-12-15 with `level10-one-tract-d00`, on the desktop with its jar: `identical: 121 outputs`. The
-other 34 runs were not rerun. A fresh clone of the authors' working repository with
+2026-12-15 with `level10-one-tract-d00`, on the desktop with its jar: `identical: 121 outputs`. And
+on 2026-12-16 with `level30-per-muscle-own-d05-s3`, on the same desktop and jar: `identical: 125
+outputs`. The other 57 runs were not rerun. A fresh clone of the authors' working repository with
 `core.autocrlf=true` passed `index.py`: the `.gitattributes` in `paper/simulations/`, included
 here, keeps the files byte for byte.
 

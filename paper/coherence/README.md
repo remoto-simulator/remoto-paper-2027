@@ -19,18 +19,19 @@ and the coherence table. Everything here was measured on 2026-12-14. The study i
 | `results_coherence_seeds.csv` | One row per run of the five conditions with four seeds |
 | `results_coherence.csv` | One row per condition (the people and the nine runs of seed 1), with more columns than the table: coherence with all the units, rates, coefficients of variation, number of cases, engine, seed and hash of each run |
 | `fig_coherence.js` | Generates `Fig7` (SVG and HTML) from `coherence.json`, with the library `../scripts/svg.js` of the other figures; with `coherence_seeds.json` as a third argument, panels e and f give the mean across the seeds and panel e also shows each seed |
-| `levels_data.py` | Measures the people by level of force (the raw files of Hug et al. at 10, 30 and 50% MVC in isometric plantar flexion, 17 subjects) and the 12 `level*` runs (the published scenario with the 2013 command of the level, seeds 1 to 4) with the same measure, and writes `coherence_levels.json` |
-| `coherence_levels.json` | The output of `levels_data.py`: `human` (each contraction: window, force, units, coherence within and between muscles, spectrum from 0 to 60 Hz), `human_summary` (medians by level), `model` (each run) and `model_summary` (the mean and range of the four seeds) |
-| `levels_tables.py` | Writes, from `coherence_levels.json`, `results_coherence_levels.csv` (by level and muscle), `results_coherence_levels_between.csv` (by level and pair of muscles) and a LaTeX table (standard library only) |
-| `results_coherence_levels.csv`, `results_coherence_levels_between.csv` | The outputs of `levels_tables.py` |
+| `levels_data.py` | Measures the people by level of force (the raw files of Hug et al. at 10, 30 and 50% MVC in isometric plantar flexion, 17 subjects), the 12 `level*-one-tract-d00*` runs (the published scenario with the 2013 command of the level, seeds 1 to 4) and the 24 `level*-per-muscle-own-*` runs (the same with one tract per muscle, each with a slow input of its own of 2 or 5%) with the same measure, and writes `coherence_levels.json` |
+| `coherence_levels.json` | The output of `levels_data.py`: `human` (each contraction: window, force, units, coherence within and between muscles, spectrum from 0 to 60 Hz), `human_summary` (medians by level), `model` (each run) and `model_summary` (the mean and range of the four seeds), and `model_own` and `model_own_summary`, the same for the runs with an input of each muscle's own, by depth (`d02`, `d05`) and level |
+| `levels_tables.py` | Writes, from `coherence_levels.json`, `results_coherence_levels.csv` (by level and muscle), `results_coherence_levels_between.csv` (by level and pair of muscles), `results_coherence_levels_own.csv` and `results_coherence_levels_own_between.csv` (the same for the runs with an input of each muscle's own, by depth) and a LaTeX table (standard library only) |
+| `results_coherence_levels.csv`, `results_coherence_levels_between.csv`, `results_coherence_levels_own.csv`, `results_coherence_levels_own_between.csv` | The outputs of `levels_tables.py` |
 
 The figure is 174 x 120.5 mm (116 mm without the seeds), like the other double-width figures of the paper. In the paper it is
 drawn into `paper/figures`, which is not part of this repository: regenerate it into a folder of
 your choice (see below). The manuscript text, its bibliography and the LaTeX table that `tables.py`
 writes (`table_coherence.tex`) are not part of this repository.
 
-The 36 runs (the nine conditions with seed 1, five of them also with seeds 2, 3 and 4, and the
-three levels of force with seeds 1 to 4; scenarios, manifests, hashes of all the outputs and the
+The 60 runs (the nine conditions with seed 1, five of them also with seeds 2, 3 and 4, and the
+three levels of force with seeds 1 to 4, without a slow input and with an input of each muscle's
+own at 2 and 5%; scenarios, manifests, hashes of all the outputs and the
 outputs that the analysis reads) are in `../simulations/coherence/`, with the `README.md` there.
 
 ## What the material shows
@@ -90,6 +91,25 @@ seeds 1 to 4, from 6 to 16 s; the mean of the seeds.
 - The units of the model discharge at 14, 18 and 21/s with a coefficient of variation of 0.06 to
   0.04, against 7 to 13/s and 0.10 to 0.18.
 
+### By level of force, with a slow input of each muscle's own (measured on 2026-12-16)
+
+The scenarios above with one tract per muscle, each with the rate of the level modulated by a slow
+signal of its own (seeds 95, 96 and 97 plus 10(k − 1) for seed k), at depths of 2 and 5%; seeds 1
+to 4; the mean of the seeds.
+
+- At 2% the torque SD is 0.39, 0.62 and 0.86% MVC, 2.6, 1.7 and 1.4 times the people's medians and
+  above their third quartile with every seed at every level; at 5%, 0.92, 1.49 and 1.90 (3.1 to
+  6.1 times).
+- The coherence at the people's group sizes is 0.19 to 0.54 at 2%, below the people's medians in
+  every muscle and level and inside their interquartile range in 5 of the 8 muscles and levels
+  with more than one subject; at 5%, 0.44 to 0.80, above their third quartile in all 8.
+- Between muscles the model is at chance (0.09 to 0.11) and below both within values with every
+  seed and pair.
+- So the coherence and the fluctuation of the force rise together with the depth, and at 2%, with
+  the coherence still below the people's, the torque already fluctuates more than theirs at every
+  level. Not tested: depths between 0 and 2%, an input shared in part between the muscles, and
+  slower and less regular units.
+
 ## How to rerun
 
 The full commands, from the runs to the numbers, are in `../simulations/coherence/README.md`. In
@@ -113,7 +133,7 @@ short:
    `Fig*.html` in the folder.
 5. By level of force: the three `Raw_*.zip` of the same figshare record (20.1 GB), each extracted
    to a folder with its own name; then `levels_data.py <folder with the Raw_* folders>
-   coherence_levels.json ../simulations/coherence/runs` (about 40 s) and `levels_tables.py`.
+   coherence_levels.json ../simulations/coherence/runs` (about 1 min with the 36 runs by level) and `levels_tables.py`.
 
 ## Caveats
 

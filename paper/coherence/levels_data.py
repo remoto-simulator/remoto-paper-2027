@@ -11,7 +11,11 @@ Use: python levels_data.py RAW_FOLDER OUT.json RUNS_FOLDER
     files of the standing heel raise (ToeNeutral, ToeIn) are not read.
   RUNS_FOLDER: paper/simulations/coherence/runs, with the runs level<LL>-one-tract-d00 (seed 1) and
     level<LL>-one-tract-d00-s<k> (seed k): projectfr-force-variability with the gamma command of
-    Watanabe et al. (2013) for the level, one tract for the three muscles, no modulation.
+    Watanabe et al. (2013) for the level, one tract for the three muscles, no modulation; and, where
+    they exist, level<LL>-per-muscle-own-d<XX>[-s<k>]: the same command in one tract per muscle, the
+    rate of each tract modulated by a slow signal of its own (below 5 Hz) with an SD of XX% of the
+    rate. The first go to "model" and "model_summary"; the others to "model_own" and
+    "model_own_summary", by depth ("d02", "d05") and level.
 
 The measure is that of coherence_data.py: cumulative_coherence of pyremoto, bins of 1 ms, Hann windows
 of 1 s without overlap, 100 draws, seed 1; the mean coherence from 1 to 5 Hz (and 15-30 and 100-250 Hz),
@@ -55,6 +59,7 @@ MODEL_WINDOW = (6000.0, 16000.0)
 MVC_NM = 180.40            # the MVC torque of the model, as in coherence_data.py
 SEEDS = (1, 2, 3, 4)
 SPECTRUM_HZ = 60
+OWN_DEPTHS = ("d02", "d05")
 
 
 def bands(c):
@@ -241,6 +246,30 @@ def spread(values):
     return {"mean": round(float(np.mean(v)), 4), "min": round(float(min(v)), 4), "max": round(float(max(v)), 4), "n": len(v)} if v else None
 
 
+def found_runs(runs, stem):
+    """The run folders of a condition, seed 1 (no suffix) to seed 4 (-s4), that exist."""
+    paths = [os.path.join(runs, stem + ("" if s == 1 else f"-s{s}")) for s in SEEDS]
+    return [p for p in paths if os.path.isdir(p)]
+
+
+def model_summary(recs):
+    """The mean and the range over the seeds of each measure of model()."""
+    summ = {"seeds": len(recs),
+            "torque_mean_pct_mvc": spread([r["torque"]["mean_pct_mvc"] for r in recs]),
+            "torque_sd_pct_mvc": spread([r["torque"]["sd_pct_mvc"] for r in recs]), "muscles": {}, "between": {}}
+    for m in MUSCLES:
+        summ["muscles"][m] = {
+            "median_rate_hz": spread([r["muscles"][m]["median_rate_hz"] for r in recs]),
+            "isi_cv_median": spread([r["muscles"][m]["isi_cv_median"] for r in recs]),
+            "all_units_1_5": spread([r["muscles"][m]["all_units"]["1-5"] for r in recs]),
+            "at_human_n_1_5": spread([r["muscles"][m].get("at_human_n", {}).get("1-5") for r in recs])}
+    for x, y in PAIRS:
+        key = f"{x}-{y}"
+        summ["between"][key] = {part: spread([r["between"].get(key, {}).get(part, {}).get("1-5") for r in recs])
+                                for part in ("between", "within_" + x, "within_" + y)}
+    return summ
+
+
 if __name__ == "__main__":
     raw, out, runs = sys.argv[1], sys.argv[2], sys.argv[3]
     records, fsamps = human(raw)
@@ -251,24 +280,15 @@ if __name__ == "__main__":
                            "commands_2013": {"10": [95.0, 7], "30": [125.0, 4], "50": [155.0, 4]}},
             "human": records, "human_summary": people, "model": {}, "model_summary": {}}
     for level in LEVELS:
-        found = [os.path.join(runs, f"level{level:02d}-one-tract-d00" + ("" if s == 1 else f"-s{s}")) for s in SEEDS]
-        found = [p for p in found if os.path.isdir(p)]
-        recs = [model(p, people[str(level)]) for p in found]
+        recs = [model(p, people[str(level)]) for p in found_runs(runs, f"level{level:02d}-one-tract-d00")]
         data["model"][str(level)] = recs
-        summ = {"seeds": len(recs),
-                "torque_mean_pct_mvc": spread([r["torque"]["mean_pct_mvc"] for r in recs]),
-                "torque_sd_pct_mvc": spread([r["torque"]["sd_pct_mvc"] for r in recs]), "muscles": {}, "between": {}}
-        for m in MUSCLES:
-            summ["muscles"][m] = {
-                "median_rate_hz": spread([r["muscles"][m]["median_rate_hz"] for r in recs]),
-                "isi_cv_median": spread([r["muscles"][m]["isi_cv_median"] for r in recs]),
-                "all_units_1_5": spread([r["muscles"][m]["all_units"]["1-5"] for r in recs]),
-                "at_human_n_1_5": spread([r["muscles"][m].get("at_human_n", {}).get("1-5") for r in recs])}
-        for x, y in PAIRS:
-            key = f"{x}-{y}"
-            summ["between"][key] = {part: spread([r["between"].get(key, {}).get(part, {}).get("1-5") for r in recs])
-                                    for part in ("between", "within_" + x, "within_" + y)}
-        data["model_summary"][str(level)] = summ
+        data["model_summary"][str(level)] = model_summary(recs)
+    for depth in OWN_DEPTHS:
+        for level in LEVELS:
+            recs = [model(p, people[str(level)]) for p in found_runs(runs, f"level{level:02d}-per-muscle-own-{depth}")]
+            if recs:
+                data.setdefault("model_own", {}).setdefault(depth, {})[str(level)] = recs
+                data.setdefault("model_own_summary", {}).setdefault(depth, {})[str(level)] = model_summary(recs)
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=1)
     print("written", out, "| fsamp read:", fsamps, "| contractions:", len(records))

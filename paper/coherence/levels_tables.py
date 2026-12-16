@@ -7,6 +7,9 @@ Writes, next to this script:
   results_coherence_levels.csv one row per level and muscle, with more columns than the table
   results_coherence_levels_between.csv  one row per level and pair of muscles: the coherence between
                                them and within each, at half the units of the smaller muscle per group
+  results_coherence_levels_own.csv and results_coherence_levels_own_between.csv  the same rows for
+                               the runs with a slow input of each muscle's own (model_own_summary, by
+                               depth of the input), written only when coherence_levels.json has them
 
 People: medians over subjects (a subject's value is the mean over its contractions). Model: the mean
 over the seeds, and the range in the CSV. Standard library only.
@@ -77,6 +80,53 @@ def between_rows(data):
     return out
 
 
+def span(s, key):
+    return None if s is None else s[key]
+
+
+def own_rows(data):
+    """One row per depth of the own slow input, level and muscle: the mean and the range over the seeds."""
+    out = []
+    for depth, by_level in data.get("model_own_summary", {}).items():
+        for level, ms in by_level.items():
+            for m in MUSCLES:
+                mm = ms["muscles"][m]
+                out.append({
+                    "depth": depth, "level_pct_mvc": int(level), "muscle": m, "model_seeds": ms["seeds"],
+                    "model_torque_sd_pct_mvc": mean(ms["torque_sd_pct_mvc"]),
+                    "model_torque_sd_min": span(ms["torque_sd_pct_mvc"], "min"),
+                    "model_torque_sd_max": span(ms["torque_sd_pct_mvc"], "max"),
+                    "model_coherence_at_people_n": mean(mm["at_human_n_1_5"]),
+                    "model_coherence_at_people_n_min": span(mm["at_human_n_1_5"], "min"),
+                    "model_coherence_at_people_n_max": span(mm["at_human_n_1_5"], "max"),
+                    "model_coherence_all_units": mean(mm["all_units_1_5"]),
+                    "model_rate_hz": mean(mm["median_rate_hz"]), "model_isi_cv": mean(mm["isi_cv_median"])})
+    return out
+
+
+def own_between_rows(data):
+    out = []
+    for depth, by_level in data.get("model_own_summary", {}).items():
+        for level, ms in by_level.items():
+            for p in PAIRS:
+                a, b = p.split("-")
+                mm = ms["between"][p]
+                out.append({"depth": depth, "level_pct_mvc": int(level), "pair": p, "muscle_a": a, "muscle_b": b,
+                            "model_seeds": ms["seeds"],
+                            "model_between": mean(mm["between"]),
+                            "model_between_min": span(mm["between"], "min"),
+                            "model_between_max": span(mm["between"], "max"),
+                            "model_within_a": mean(mm["within_" + a]), "model_within_b": mean(mm["within_" + b])})
+    return out
+
+
+def write_csv(name, rs):
+    with open(HERE / name, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rs[0]))
+        w.writeheader()
+        w.writerows(rs)
+
+
 def table(data, rs):
     lines = [
         "% Written by levels_tables.py from coherence_levels.json: do not edit by hand.",
@@ -134,3 +184,8 @@ if __name__ == "__main__":
         w.writerows(bs)
     (HERE / "table_coherence_levels.tex").write_text(table(data, rs), encoding="utf-8")
     print("written table_coherence_levels.tex, results_coherence_levels.csv, results_coherence_levels_between.csv")
+    os_, ob = own_rows(data), own_between_rows(data)
+    if os_:
+        write_csv("results_coherence_levels_own.csv", os_)
+        write_csv("results_coherence_levels_own_between.csv", ob)
+        print("written results_coherence_levels_own.csv, results_coherence_levels_own_between.csv")
