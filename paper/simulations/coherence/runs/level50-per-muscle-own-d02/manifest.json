@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9ZTDT6RGMPGPQER58PQKQZR",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Force variability - 50% MVC command of 2013, one tract per muscle, its own slow modulation 2%",
+  "scenarioSha256" : "d5d7e130ee5bcefc177afdf93b3013061587a45c0d27d153bce408db2c450bd2",
+  "seed" : 1,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-16T16:19:34.791281100Z",
+  "startedAt" : "2026-12-16T16:19:34.791281100Z",
+  "finishedAt" : "2026-12-16T16:22:49.955791600Z",
+  "error" : null,
+  "pinned" : false
+}
