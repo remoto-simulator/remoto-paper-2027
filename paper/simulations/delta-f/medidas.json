@@ -1,0 +1,5381 @@
+{
+ "scenario": "delta-f-ta-triangle",
+ "method": "delta_f.py, defaults (polynomial of degree 5, lag 1000 ms, r >= 0.7, modulation > 0.5 spikes/s)",
+ "all": {
+  "units_10_spikes": 524,
+  "units_delta_f": 382,
+  "delta_f_quartiles": [
+   -0.5935,
+   -0.0797,
+   0.4308
+  ],
+  "delta_f_mean": -0.0914,
+  "delta_f_sd": 0.8133,
+  "median_of_seed_medians": -0.1024,
+  "mean_of_seed_medians": -0.0826,
+  "sd_of_seed_medians": 0.115,
+  "threshold_quartiles_pct": [
+   1.3102,
+   4.1953,
+   8.9428
+  ],
+  "derecruitment_threshold_quartiles_pct": [
+   2.4779,
+   4.5248,
+   9.7737
+  ],
+  "rate_recruitment_quartiles": [
+   3.1775,
+   5.4964,
+   7.3718
+  ],
+  "rate_derecruitment_quartiles": [
+   2.9244,
+   5.0625,
+   6.8697
+  ],
+  "rate_peak_quartiles": [
+   11.8239,
+   14.2535,
+   16.1815
+  ],
+  "r_delta_f_threshold": 0.0415
+ },
+ "runs": [
+  {
+   "seed": 1,
+   "torque_peak_pct": 19.6672,
+   "torque_peak_ms": 11098.400000000001,
+   "torque_from_triangle_up_pct": [
+    -0.898,
+    0.821
+   ],
+   "torque_from_triangle_down_pct": [
+    -0.456,
+    1.188
+   ],
+   "units_fired": 111,
+   "units_10_spikes": 104,
+   "units_delta_f": 74,
+   "delta_f_median": -0.1348,
+   "units": [
+    {
+     "unit": 1,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.3857,
+     "derecruitment_threshold_pct": 2.996,
+     "rate_recruitment": 2.6146,
+     "rate_derecruitment": 4.6044,
+     "rate_peak": 13.962
+    },
+    {
+     "unit": 2,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0059,
+     "derecruitment_threshold_pct": 0.3457,
+     "rate_recruitment": 10.2094,
+     "rate_derecruitment": 9.6233,
+     "rate_peak": 18.5262
+    },
+    {
+     "unit": 3,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2873,
+     "derecruitment_threshold_pct": 2.4232,
+     "rate_recruitment": 6.9411,
+     "rate_derecruitment": 9.6218,
+     "rate_peak": 16.033
+    },
+    {
+     "unit": 4,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0212,
+     "derecruitment_threshold_pct": 0.2959,
+     "rate_recruitment": 9.5425,
+     "rate_derecruitment": 8.631,
+     "rate_peak": 18.2201
+    },
+    {
+     "unit": 5,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.1004,
+     "derecruitment_threshold_pct": 0.4666,
+     "rate_recruitment": 8.7606,
+     "rate_derecruitment": 8.8659,
+     "rate_peak": 17.8139
+    },
+    {
+     "unit": 6,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0111,
+     "derecruitment_threshold_pct": 0.307,
+     "rate_recruitment": 10.4553,
+     "rate_derecruitment": 9.9163,
+     "rate_peak": 18.8686
+    },
+    {
+     "unit": 7,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0061,
+     "derecruitment_threshold_pct": 0.3835,
+     "rate_recruitment": 9.1411,
+     "rate_derecruitment": 10.499,
+     "rate_peak": 18.8262
+    },
+    {
+     "unit": 8,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0,
+     "derecruitment_threshold_pct": 0.301,
+     "rate_recruitment": 9.6176,
+     "rate_derecruitment": 8.573,
+     "rate_peak": 18.6556
+    },
+    {
+     "unit": 9,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4779,
+     "derecruitment_threshold_pct": 0.6134,
+     "rate_recruitment": 7.0949,
+     "rate_derecruitment": 6.6901,
+     "rate_peak": 16.3997
+    },
+    {
+     "unit": 10,
+     "delta_f": -1.634698,
+     "pairs": 8,
+     "threshold_pct": 2.0536,
+     "derecruitment_threshold_pct": 4.611,
+     "rate_recruitment": 2.7487,
+     "rate_derecruitment": 5.5663,
+     "rate_peak": 13.8568
+    },
+    {
+     "unit": 11,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.8622,
+     "derecruitment_threshold_pct": 1.1148,
+     "rate_recruitment": 7.8715,
+     "rate_derecruitment": 5.4151,
+     "rate_peak": 15.8345
+    },
+    {
+     "unit": 12,
+     "delta_f": -0.628459,
+     "pairs": 18,
+     "threshold_pct": 2.9573,
+     "derecruitment_threshold_pct": 4.3365,
+     "rate_recruitment": 5.4642,
+     "rate_derecruitment": 4.8958,
+     "rate_peak": 14.0325
+    },
+    {
+     "unit": 13,
+     "delta_f": -0.061,
+     "pairs": 8,
+     "threshold_pct": 2.1011,
+     "derecruitment_threshold_pct": 3.1372,
+     "rate_recruitment": 5.5614,
+     "rate_derecruitment": 7.2016,
+     "rate_peak": 14.7751
+    },
+    {
+     "unit": 14,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.6903,
+     "derecruitment_threshold_pct": 1.1125,
+     "rate_recruitment": 8.6433,
+     "rate_derecruitment": 7.4064,
+     "rate_peak": 16.4824
+    },
+    {
+     "unit": 15,
+     "delta_f": 1.00376,
+     "pairs": 33,
+     "threshold_pct": 4.9246,
+     "derecruitment_threshold_pct": 3.9351,
+     "rate_recruitment": 5.6215,
+     "rate_derecruitment": 0.9296,
+     "rate_peak": 13.3782
+    },
+    {
+     "unit": 16,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0846,
+     "derecruitment_threshold_pct": 0.3024,
+     "rate_recruitment": 9.6811,
+     "rate_derecruitment": 8.8884,
+     "rate_peak": 18.7941
+    },
+    {
+     "unit": 17,
+     "delta_f": -0.285663,
+     "pairs": 1,
+     "threshold_pct": 1.4537,
+     "derecruitment_threshold_pct": 3.2555,
+     "rate_recruitment": 4.1664,
+     "rate_derecruitment": 6.7828,
+     "rate_peak": 14.8985
+    },
+    {
+     "unit": 18,
+     "delta_f": 0.122699,
+     "pairs": 20,
+     "threshold_pct": 3.1043,
+     "derecruitment_threshold_pct": 3.6574,
+     "rate_recruitment": 0.5344,
+     "rate_derecruitment": 1.5977,
+     "rate_peak": 13.2936
+    },
+    {
+     "unit": 19,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2867,
+     "derecruitment_threshold_pct": 0.408,
+     "rate_recruitment": 9.2056,
+     "rate_derecruitment": 6.9895,
+     "rate_peak": 17.3672
+    },
+    {
+     "unit": 20,
+     "delta_f": -0.135167,
+     "pairs": 20,
+     "threshold_pct": 3.1533,
+     "derecruitment_threshold_pct": 3.8767,
+     "rate_recruitment": 5.5489,
+     "rate_derecruitment": 4.7308,
+     "rate_peak": 14.291
+    },
+    {
+     "unit": 21,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.8442,
+     "derecruitment_threshold_pct": 1.2804,
+     "rate_recruitment": 8.2082,
+     "rate_derecruitment": 7.2282,
+     "rate_peak": 16.6169
+    },
+    {
+     "unit": 22,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.3121,
+     "derecruitment_threshold_pct": 1.7384,
+     "rate_recruitment": 8.0241,
+     "rate_derecruitment": 5.5308,
+     "rate_peak": 15.8978
+    },
+    {
+     "unit": 23,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2982,
+     "derecruitment_threshold_pct": 0.8391,
+     "rate_recruitment": 9.5167,
+     "rate_derecruitment": 8.8377,
+     "rate_peak": 17.7038
+    },
+    {
+     "unit": 24,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.3482,
+     "derecruitment_threshold_pct": 1.4087,
+     "rate_recruitment": 6.8667,
+     "rate_derecruitment": 7.9161,
+     "rate_peak": 16.7513
+    },
+    {
+     "unit": 25,
+     "delta_f": -1.236423,
+     "pairs": 8,
+     "threshold_pct": 1.8641,
+     "derecruitment_threshold_pct": 4.2686,
+     "rate_recruitment": 2.7723,
+     "rate_derecruitment": 4.875,
+     "rate_peak": 14.334
+    },
+    {
+     "unit": 26,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.3583,
+     "derecruitment_threshold_pct": 2.539,
+     "rate_recruitment": 5.2685,
+     "rate_derecruitment": 5.3297,
+     "rate_peak": 15.4179
+    },
+    {
+     "unit": 27,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.1451,
+     "derecruitment_threshold_pct": 1.6571,
+     "rate_recruitment": 6.0021,
+     "rate_derecruitment": 4.4996,
+     "rate_peak": 15.2797
+    },
+    {
+     "unit": 28,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4134,
+     "derecruitment_threshold_pct": 1.3468,
+     "rate_recruitment": 8.6212,
+     "rate_derecruitment": 9.3572,
+     "rate_peak": 17.4577
+    },
+    {
+     "unit": 29,
+     "delta_f": 0.134186,
+     "pairs": 13,
+     "threshold_pct": 2.5861,
+     "derecruitment_threshold_pct": 3.3098,
+     "rate_recruitment": 4.1464,
+     "rate_derecruitment": 4.2631,
+     "rate_peak": 14.4633
+    },
+    {
+     "unit": 30,
+     "delta_f": 0.131727,
+     "pairs": 20,
+     "threshold_pct": 3.1043,
+     "derecruitment_threshold_pct": 3.663,
+     "rate_recruitment": 3.0863,
+     "rate_derecruitment": 2.6487,
+     "rate_peak": 14.1111
+    },
+    {
+     "unit": 31,
+     "delta_f": 0.375268,
+     "pairs": 8,
+     "threshold_pct": 2.3364,
+     "derecruitment_threshold_pct": 2.9114,
+     "rate_recruitment": 6.7058,
+     "rate_derecruitment": 3.0134,
+     "rate_peak": 14.9588
+    },
+    {
+     "unit": 32,
+     "delta_f": -0.414775,
+     "pairs": 24,
+     "threshold_pct": 3.2876,
+     "derecruitment_threshold_pct": 4.4637,
+     "rate_recruitment": 7.6217,
+     "rate_derecruitment": 5.9865,
+     "rate_peak": 14.5225
+    },
+    {
+     "unit": 33,
+     "delta_f": -0.289655,
+     "pairs": 39,
+     "threshold_pct": 5.1077,
+     "derecruitment_threshold_pct": 5.3034,
+     "rate_recruitment": 3.8848,
+     "rate_derecruitment": 3.9886,
+     "rate_peak": 13.4839
+    },
+    {
+     "unit": 34,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2399,
+     "derecruitment_threshold_pct": 0.5842,
+     "rate_recruitment": 7.4144,
+     "rate_derecruitment": 6.2251,
+     "rate_peak": 17.0139
+    },
+    {
+     "unit": 35,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0366,
+     "derecruitment_threshold_pct": 0.3008,
+     "rate_recruitment": 9.1735,
+     "rate_derecruitment": 8.7087,
+     "rate_peak": 19.1656
+    },
+    {
+     "unit": 36,
+     "delta_f": -1.613827,
+     "pairs": 24,
+     "threshold_pct": 3.5305,
+     "derecruitment_threshold_pct": 6.001,
+     "rate_recruitment": 3.9436,
+     "rate_derecruitment": 5.1664,
+     "rate_peak": 13.745
+    },
+    {
+     "unit": 37,
+     "delta_f": 0.163975,
+     "pairs": 8,
+     "threshold_pct": 1.6086,
+     "derecruitment_threshold_pct": 2.8012,
+     "rate_recruitment": 7.89,
+     "rate_derecruitment": 7.124,
+     "rate_peak": 16.003
+    },
+    {
+     "unit": 38,
+     "delta_f": 0.724537,
+     "pairs": 16,
+     "threshold_pct": 2.8372,
+     "derecruitment_threshold_pct": 2.9186,
+     "rate_recruitment": 4.3579,
+     "rate_derecruitment": 4.3928,
+     "rate_peak": 14.9487
+    },
+    {
+     "unit": 39,
+     "delta_f": 1.396459,
+     "pairs": 67,
+     "threshold_pct": 8.848,
+     "derecruitment_threshold_pct": 8.121,
+     "rate_recruitment": 7.064,
+     "rate_derecruitment": 3.5148,
+     "rate_peak": 11.6889
+    },
+    {
+     "unit": 40,
+     "delta_f": -0.245567,
+     "pairs": 5,
+     "threshold_pct": 1.5001,
+     "derecruitment_threshold_pct": 2.9114,
+     "rate_recruitment": 6.4619,
+     "rate_derecruitment": 5.7951,
+     "rate_peak": 15.766
+    },
+    {
+     "unit": 41,
+     "delta_f": 1.884909,
+     "pairs": 31,
+     "threshold_pct": 4.6289,
+     "derecruitment_threshold_pct": 3.133,
+     "rate_recruitment": 1.3811,
+     "rate_derecruitment": 0.5255,
+     "rate_peak": 13.8502
+    },
+    {
+     "unit": 42,
+     "delta_f": 0.862068,
+     "pairs": 62,
+     "threshold_pct": 7.655,
+     "derecruitment_threshold_pct": 7.212,
+     "rate_recruitment": -4.4112,
+     "rate_derecruitment": 1.2062,
+     "rate_peak": 12.0424
+    },
+    {
+     "unit": 43,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.3386,
+     "derecruitment_threshold_pct": 2.9219,
+     "rate_recruitment": 5.1528,
+     "rate_derecruitment": 6.4132,
+     "rate_peak": 15.7987
+    },
+    {
+     "unit": 44,
+     "delta_f": 1.467233,
+     "pairs": 24,
+     "threshold_pct": 3.5,
+     "derecruitment_threshold_pct": 2.9124,
+     "rate_recruitment": 6.7207,
+     "rate_derecruitment": 1.7974,
+     "rate_peak": 15.1962
+    },
+    {
+     "unit": 45,
+     "delta_f": 0.035102,
+     "pairs": 21,
+     "threshold_pct": 3.2908,
+     "derecruitment_threshold_pct": 3.7555,
+     "rate_recruitment": 5.3493,
+     "rate_derecruitment": 4.7317,
+     "rate_peak": 14.6417
+    },
+    {
+     "unit": 46,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.5587,
+     "derecruitment_threshold_pct": 1.503,
+     "rate_recruitment": 6.8921,
+     "rate_derecruitment": 5.5512,
+     "rate_peak": 16.6599
+    },
+    {
+     "unit": 47,
+     "delta_f": 0.197888,
+     "pairs": 62,
+     "threshold_pct": 7.3152,
+     "derecruitment_threshold_pct": 8.1232,
+     "rate_recruitment": 7.8696,
+     "rate_derecruitment": 3.1334,
+     "rate_peak": 12.7354
+    },
+    {
+     "unit": 48,
+     "delta_f": -0.187501,
+     "pairs": 8,
+     "threshold_pct": 1.944,
+     "derecruitment_threshold_pct": 3.1372,
+     "rate_recruitment": 4.6445,
+     "rate_derecruitment": 7.3601,
+     "rate_peak": 15.8855
+    },
+    {
+     "unit": 49,
+     "delta_f": -1.535836,
+     "pairs": 30,
+     "threshold_pct": 3.8003,
+     "derecruitment_threshold_pct": 6.2402,
+     "rate_recruitment": 6.4074,
+     "rate_derecruitment": 5.7707,
+     "rate_peak": 14.0087
+    },
+    {
+     "unit": 50,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.5976,
+     "derecruitment_threshold_pct": 1.5439,
+     "rate_recruitment": 8.2492,
+     "rate_derecruitment": 7.373,
+     "rate_peak": 17.2709
+    },
+    {
+     "unit": 51,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4676,
+     "derecruitment_threshold_pct": 2.8734,
+     "rate_recruitment": 5.2465,
+     "rate_derecruitment": 9.674,
+     "rate_peak": 16.8476
+    },
+    {
+     "unit": 52,
+     "delta_f": 0.470985,
+     "pairs": 8,
+     "threshold_pct": 2.3185,
+     "derecruitment_threshold_pct": 2.9562,
+     "rate_recruitment": 7.0715,
+     "rate_derecruitment": 5.694,
+     "rate_peak": 15.8168
+    },
+    {
+     "unit": 53,
+     "delta_f": 1.709044,
+     "pairs": 29,
+     "threshold_pct": 4.225,
+     "derecruitment_threshold_pct": 3.0931,
+     "rate_recruitment": 4.7233,
+     "rate_derecruitment": 1.5856,
+     "rate_peak": 14.9054
+    },
+    {
+     "unit": 54,
+     "delta_f": 0.003879,
+     "pairs": 30,
+     "threshold_pct": 3.9128,
+     "derecruitment_threshold_pct": 4.3692,
+     "rate_recruitment": 4.171,
+     "rate_derecruitment": 4.999,
+     "rate_peak": 14.5257
+    },
+    {
+     "unit": 55,
+     "delta_f": -1.335726,
+     "pairs": 35,
+     "threshold_pct": 4.8861,
+     "derecruitment_threshold_pct": 6.5973,
+     "rate_recruitment": -0.9233,
+     "rate_derecruitment": 5.5532,
+     "rate_peak": 13.4277
+    },
+    {
+     "unit": 56,
+     "delta_f": 0.440817,
+     "pairs": 87,
+     "threshold_pct": 13.9996,
+     "derecruitment_threshold_pct": 13.4845,
+     "rate_recruitment": 4.491,
+     "rate_derecruitment": 2.9281,
+     "rate_peak": 9.5408
+    },
+    {
+     "unit": 57,
+     "delta_f": 0.49641,
+     "pairs": 72,
+     "threshold_pct": 14.1813,
+     "derecruitment_threshold_pct": 13.4799,
+     "rate_recruitment": 10.9896,
+     "rate_derecruitment": 0.9016,
+     "rate_peak": 10.9896
+    },
+    {
+     "unit": 58,
+     "delta_f": 0.03665,
+     "pairs": 12,
+     "threshold_pct": 2.448,
+     "derecruitment_threshold_pct": 3.3272,
+     "rate_recruitment": 4.409,
+     "rate_derecruitment": 5.2006,
+     "rate_peak": 15.5911
+    },
+    {
+     "unit": 59,
+     "delta_f": 1.368771,
+     "pairs": 80,
+     "threshold_pct": 12.5971,
+     "derecruitment_threshold_pct": 10.8454,
+     "rate_recruitment": 4.9773,
+     "rate_derecruitment": 0.5416,
+     "rate_peak": 9.5084
+    },
+    {
+     "unit": 60,
+     "delta_f": 0.644319,
+     "pairs": 30,
+     "threshold_pct": 3.7956,
+     "derecruitment_threshold_pct": 3.7511,
+     "rate_recruitment": 4.3648,
+     "rate_derecruitment": 3.0125,
+     "rate_peak": 14.7416
+    },
+    {
+     "unit": 61,
+     "delta_f": -0.648881,
+     "pairs": 20,
+     "threshold_pct": 3.2229,
+     "derecruitment_threshold_pct": 4.3674,
+     "rate_recruitment": 7.0464,
+     "rate_derecruitment": 6.5656,
+     "rate_peak": 15.342
+    },
+    {
+     "unit": 62,
+     "delta_f": 1.947306,
+     "pairs": 80,
+     "threshold_pct": 12.1548,
+     "derecruitment_threshold_pct": 9.9172,
+     "rate_recruitment": 6.963,
+     "rate_derecruitment": 2.1964,
+     "rate_peak": 10.8
+    },
+    {
+     "unit": 63,
+     "delta_f": -0.668037,
+     "pairs": 61,
+     "threshold_pct": 6.6644,
+     "derecruitment_threshold_pct": 8.5788,
+     "rate_recruitment": 1.1933,
+     "rate_derecruitment": 6.8988,
+     "rate_peak": 12.9605
+    },
+    {
+     "unit": 64,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.6587,
+     "derecruitment_threshold_pct": 2.1331,
+     "rate_recruitment": 7.8539,
+     "rate_derecruitment": 9.7162,
+     "rate_peak": 17.977
+    },
+    {
+     "unit": 65,
+     "delta_f": -0.669965,
+     "pairs": 62,
+     "threshold_pct": 7.9509,
+     "derecruitment_threshold_pct": 9.5615,
+     "rate_recruitment": 3.6156,
+     "rate_derecruitment": 5.1623,
+     "rate_peak": 12.4319
+    },
+    {
+     "unit": 66,
+     "delta_f": -1.238164,
+     "pairs": 1,
+     "threshold_pct": 14.3846,
+     "derecruitment_threshold_pct": 16.5948,
+     "rate_recruitment": 13.2111,
+     "rate_derecruitment": 1.3548,
+     "rate_peak": 13.2111
+    },
+    {
+     "unit": 67,
+     "delta_f": -0.426648,
+     "pairs": 51,
+     "threshold_pct": 5.7887,
+     "derecruitment_threshold_pct": 7.1866,
+     "rate_recruitment": 3.0575,
+     "rate_derecruitment": 6.1009,
+     "rate_peak": 13.7925
+    },
+    {
+     "unit": 68,
+     "delta_f": 0.65838,
+     "pairs": 33,
+     "threshold_pct": 4.6439,
+     "derecruitment_threshold_pct": 4.2655,
+     "rate_recruitment": 4.7061,
+     "rate_derecruitment": 2.143,
+     "rate_peak": 14.6473
+    },
+    {
+     "unit": 69,
+     "delta_f": -0.679279,
+     "pairs": 78,
+     "threshold_pct": 12.212,
+     "derecruitment_threshold_pct": 13.2592,
+     "rate_recruitment": -23.4963,
+     "rate_derecruitment": 0.9717,
+     "rate_peak": 8.0095
+    },
+    {
+     "unit": 71,
+     "delta_f": -0.458275,
+     "pairs": 12,
+     "threshold_pct": 2.4924,
+     "derecruitment_threshold_pct": 3.7505,
+     "rate_recruitment": 5.979,
+     "rate_derecruitment": 6.4964,
+     "rate_peak": 16.2863
+    },
+    {
+     "unit": 72,
+     "delta_f": -0.432501,
+     "pairs": 51,
+     "threshold_pct": 5.7609,
+     "derecruitment_threshold_pct": 7.1859,
+     "rate_recruitment": 2.2056,
+     "rate_derecruitment": 2.6321,
+     "rate_peak": 13.5175
+    },
+    {
+     "unit": 73,
+     "delta_f": -1.542207,
+     "pairs": 30,
+     "threshold_pct": 4.0203,
+     "derecruitment_threshold_pct": 6.3752,
+     "rate_recruitment": 5.7618,
+     "rate_derecruitment": 7.2272,
+     "rate_peak": 14.539
+    },
+    {
+     "unit": 74,
+     "delta_f": 0.335147,
+     "pairs": 70,
+     "threshold_pct": 9.4541,
+     "derecruitment_threshold_pct": 9.542,
+     "rate_recruitment": 3.4968,
+     "rate_derecruitment": 6.4359,
+     "rate_peak": 12.3216
+    },
+    {
+     "unit": 75,
+     "delta_f": -1.09443,
+     "pairs": 31,
+     "threshold_pct": 13.3174,
+     "derecruitment_threshold_pct": 15.6149,
+     "rate_recruitment": 9.2912,
+     "rate_derecruitment": 4.1735,
+     "rate_peak": 9.2923
+    },
+    {
+     "unit": 76,
+     "delta_f": -1.012249,
+     "pairs": 75,
+     "threshold_pct": 10.4957,
+     "derecruitment_threshold_pct": 12.795,
+     "rate_recruitment": 3.9384,
+     "rate_derecruitment": 5.2882,
+     "rate_peak": 11.4892
+    },
+    {
+     "unit": 77,
+     "delta_f": -0.367217,
+     "pairs": 57,
+     "threshold_pct": 6.4923,
+     "derecruitment_threshold_pct": 7.8561,
+     "rate_recruitment": 1.9908,
+     "rate_derecruitment": 6.1074,
+     "rate_peak": 13.586
+    },
+    {
+     "unit": 78,
+     "delta_f": -0.75153,
+     "pairs": 62,
+     "threshold_pct": 7.9499,
+     "derecruitment_threshold_pct": 9.1759,
+     "rate_recruitment": 2.3872,
+     "rate_derecruitment": 0.96,
+     "rate_peak": 11.1943
+    },
+    {
+     "unit": 79,
+     "delta_f": 0.058586,
+     "pairs": 75,
+     "threshold_pct": 10.7042,
+     "derecruitment_threshold_pct": 10.9945,
+     "rate_recruitment": 2.7788,
+     "rate_derecruitment": 2.3904,
+     "rate_peak": 11.4401
+    },
+    {
+     "unit": 80,
+     "delta_f": -0.134512,
+     "pairs": 83,
+     "threshold_pct": 13.5912,
+     "derecruitment_threshold_pct": 14.2546,
+     "rate_recruitment": 7.9198,
+     "rate_derecruitment": 3.2861,
+     "rate_peak": 9.9411
+    },
+    {
+     "unit": 81,
+     "delta_f": 0.767628,
+     "pairs": 52,
+     "threshold_pct": 6.2944,
+     "derecruitment_threshold_pct": 5.3416,
+     "rate_recruitment": 4.9185,
+     "rate_derecruitment": 2.6935,
+     "rate_peak": 14.3835
+    },
+    {
+     "unit": 82,
+     "delta_f": -1.099139,
+     "pairs": 75,
+     "threshold_pct": 10.6128,
+     "derecruitment_threshold_pct": 13.1075,
+     "rate_recruitment": 6.5382,
+     "rate_derecruitment": 1.6618,
+     "rate_peak": 10.4469
+    },
+    {
+     "unit": 83,
+     "delta_f": -2.028961,
+     "pairs": 17,
+     "threshold_pct": 2.8996,
+     "derecruitment_threshold_pct": 5.9837,
+     "rate_recruitment": 3.7958,
+     "rate_derecruitment": 5.6552,
+     "rate_peak": 15.0512
+    },
+    {
+     "unit": 85,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 7.3991,
+     "derecruitment_threshold_pct": 15.9619,
+     "rate_recruitment": 113.4325,
+     "rate_derecruitment": 3.8609,
+     "rate_peak": 113.4325
+    },
+    {
+     "unit": 86,
+     "delta_f": -1.381492,
+     "pairs": 82,
+     "threshold_pct": 12.5388,
+     "derecruitment_threshold_pct": 15.6762,
+     "rate_recruitment": -5.0319,
+     "rate_derecruitment": 5.546,
+     "rate_peak": 9.9681
+    },
+    {
+     "unit": 87,
+     "delta_f": -0.239337,
+     "pairs": 7,
+     "threshold_pct": 16.7034,
+     "derecruitment_threshold_pct": 16.7096,
+     "rate_recruitment": -19.7119,
+     "rate_derecruitment": 5.179,
+     "rate_peak": 8.24
+    },
+    {
+     "unit": 90,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.9347,
+     "derecruitment_threshold_pct": 2.9177,
+     "rate_recruitment": 6.2309,
+     "rate_derecruitment": 7.1712,
+     "rate_peak": 17.7781
+    },
+    {
+     "unit": 91,
+     "delta_f": -0.587636,
+     "pairs": 57,
+     "threshold_pct": 6.3732,
+     "derecruitment_threshold_pct": 8.0084,
+     "rate_recruitment": 2.0026,
+     "rate_derecruitment": 4.6802,
+     "rate_peak": 13.4973
+    },
+    {
+     "unit": 92,
+     "delta_f": 0.905056,
+     "pairs": 79,
+     "threshold_pct": 11.77,
+     "derecruitment_threshold_pct": 10.88,
+     "rate_recruitment": 2.0377,
+     "rate_derecruitment": 3.5745,
+     "rate_peak": 11.0727
+    },
+    {
+     "unit": 93,
+     "delta_f": -1.56629,
+     "pairs": 77,
+     "threshold_pct": 11.8853,
+     "derecruitment_threshold_pct": 15.676,
+     "rate_recruitment": 2.1792,
+     "rate_derecruitment": 5.1178,
+     "rate_peak": 9.179
+    },
+    {
+     "unit": 94,
+     "delta_f": -0.089627,
+     "pairs": 62,
+     "threshold_pct": 6.8858,
+     "derecruitment_threshold_pct": 8.0665,
+     "rate_recruitment": -1.7373,
+     "rate_derecruitment": 3.7097,
+     "rate_peak": 13.1923
+    },
+    {
+     "unit": 96,
+     "delta_f": 0.869389,
+     "pairs": 68,
+     "threshold_pct": 8.5817,
+     "derecruitment_threshold_pct": 8.77,
+     "rate_recruitment": 4.0334,
+     "rate_derecruitment": 1.39,
+     "rate_peak": 12.9983
+    },
+    {
+     "unit": 98,
+     "delta_f": -0.462799,
+     "pairs": 62,
+     "threshold_pct": 7.9115,
+     "derecruitment_threshold_pct": 9.4999,
+     "rate_recruitment": 3.9566,
+     "rate_derecruitment": 3.1556,
+     "rate_peak": 12.8312
+    },
+    {
+     "unit": 99,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 16.9073,
+     "derecruitment_threshold_pct": 17.6789,
+     "rate_recruitment": 6.5846,
+     "rate_derecruitment": 4.3527,
+     "rate_peak": 6.5846
+    },
+    {
+     "unit": 100,
+     "delta_f": -0.489091,
+     "pairs": 68,
+     "threshold_pct": 8.7292,
+     "derecruitment_threshold_pct": 10.8188,
+     "rate_recruitment": 2.5028,
+     "rate_derecruitment": 2.4273,
+     "rate_peak": 12.5794
+    },
+    {
+     "unit": 102,
+     "delta_f": 0.492961,
+     "pairs": 68,
+     "threshold_pct": 9.0463,
+     "derecruitment_threshold_pct": 9.6065,
+     "rate_recruitment": 0.8419,
+     "rate_derecruitment": 5.2293,
+     "rate_peak": 13.1012
+    },
+    {
+     "unit": 106,
+     "delta_f": 0.340976,
+     "pairs": 83,
+     "threshold_pct": 12.0801,
+     "derecruitment_threshold_pct": 12.7938,
+     "rate_recruitment": -3.5023,
+     "rate_derecruitment": 6.0059,
+     "rate_peak": 10.8071
+    },
+    {
+     "unit": 108,
+     "delta_f": 0.691857,
+     "pairs": 70,
+     "threshold_pct": 9.5571,
+     "derecruitment_threshold_pct": 9.6301,
+     "rate_recruitment": 5.9915,
+     "rate_derecruitment": 2.7668,
+     "rate_peak": 13.05
+    },
+    {
+     "unit": 109,
+     "delta_f": 1.100859,
+     "pairs": 78,
+     "threshold_pct": 11.7712,
+     "derecruitment_threshold_pct": 10.8398,
+     "rate_recruitment": 4.0085,
+     "rate_derecruitment": 1.7018,
+     "rate_peak": 12.2792
+    },
+    {
+     "unit": 111,
+     "delta_f": 0.165679,
+     "pairs": 62,
+     "threshold_pct": 6.979,
+     "derecruitment_threshold_pct": 8.1228,
+     "rate_recruitment": 5.3906,
+     "rate_derecruitment": 2.257,
+     "rate_peak": 14.0366
+    },
+    {
+     "unit": 113,
+     "delta_f": -1.880137,
+     "pairs": 30,
+     "threshold_pct": 3.9016,
+     "derecruitment_threshold_pct": 7.0601,
+     "rate_recruitment": 0.0382,
+     "rate_derecruitment": 8.4319,
+     "rate_peak": 15.7415
+    },
+    {
+     "unit": 114,
+     "delta_f": -0.781911,
+     "pairs": 75,
+     "threshold_pct": 10.6274,
+     "derecruitment_threshold_pct": 12.6918,
+     "rate_recruitment": 5.8741,
+     "rate_derecruitment": 2.9134,
+     "rate_peak": 11.4347
+    },
+    {
+     "unit": 116,
+     "delta_f": -0.781765,
+     "pairs": 75,
+     "threshold_pct": 10.6298,
+     "derecruitment_threshold_pct": 12.6918,
+     "rate_recruitment": 4.5271,
+     "rate_derecruitment": 2.4751,
+     "rate_peak": 11.534
+    },
+    {
+     "unit": 117,
+     "delta_f": -0.492659,
+     "pairs": 75,
+     "threshold_pct": 11.569,
+     "derecruitment_threshold_pct": 12.7723,
+     "rate_recruitment": 1.588,
+     "rate_derecruitment": 3.5978,
+     "rate_peak": 11.4213
+    },
+    {
+     "unit": 122,
+     "delta_f": 0.289658,
+     "pairs": 87,
+     "threshold_pct": 13.6507,
+     "derecruitment_threshold_pct": 13.1508,
+     "rate_recruitment": 9.0413,
+     "rate_derecruitment": 1.7233,
+     "rate_peak": 10.5373
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "torque_peak_pct": 20.0012,
+   "torque_peak_ms": 11321.25,
+   "torque_from_triangle_up_pct": [
+    -2.373,
+    -0.696
+   ],
+   "torque_from_triangle_down_pct": [
+    -1.897,
+    0.36
+   ],
+   "units_fired": 122,
+   "units_10_spikes": 101,
+   "units_delta_f": 78,
+   "delta_f_median": 0.024,
+   "units": [
+    {
+     "unit": 1,
+     "delta_f": 0.64532,
+     "pairs": 13,
+     "threshold_pct": 2.7668,
+     "derecruitment_threshold_pct": 2.6877,
+     "rate_recruitment": 3.522,
+     "rate_derecruitment": 2.6691,
+     "rate_peak": 13.85
+    },
+    {
+     "unit": 2,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0026,
+     "derecruitment_threshold_pct": 0.2266,
+     "rate_recruitment": 12.2712,
+     "rate_derecruitment": 12.3684,
+     "rate_peak": 20.2766
+    },
+    {
+     "unit": 3,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.3306,
+     "derecruitment_threshold_pct": 1.7291,
+     "rate_recruitment": 6.1511,
+     "rate_derecruitment": 8.3198,
+     "rate_peak": 16.0702
+    },
+    {
+     "unit": 4,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.1788,
+     "derecruitment_threshold_pct": 0.6359,
+     "rate_recruitment": 8.7243,
+     "rate_derecruitment": 8.634,
+     "rate_peak": 17.1184
+    },
+    {
+     "unit": 5,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0,
+     "derecruitment_threshold_pct": 0.1952,
+     "rate_recruitment": 12.205,
+     "rate_derecruitment": 11.9656,
+     "rate_peak": 20.7362
+    },
+    {
+     "unit": 6,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.1589,
+     "derecruitment_threshold_pct": 0.2886,
+     "rate_recruitment": 7.9204,
+     "rate_derecruitment": 8.4866,
+     "rate_peak": 17.5515
+    },
+    {
+     "unit": 7,
+     "delta_f": 0.308125,
+     "pairs": 5,
+     "threshold_pct": 1.4724,
+     "derecruitment_threshold_pct": 2.0893,
+     "rate_recruitment": 6.8489,
+     "rate_derecruitment": 6.8485,
+     "rate_peak": 15.3398
+    },
+    {
+     "unit": 8,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2631,
+     "derecruitment_threshold_pct": 0.7845,
+     "rate_recruitment": 7.9664,
+     "rate_derecruitment": 8.0609,
+     "rate_peak": 16.7916
+    },
+    {
+     "unit": 9,
+     "delta_f": -0.28851,
+     "pairs": 12,
+     "threshold_pct": 2.6374,
+     "derecruitment_threshold_pct": 3.5587,
+     "rate_recruitment": 3.4394,
+     "rate_derecruitment": 5.9206,
+     "rate_peak": 14.3333
+    },
+    {
+     "unit": 10,
+     "delta_f": 0.496168,
+     "pairs": 2,
+     "threshold_pct": 0.7311,
+     "derecruitment_threshold_pct": 1.8155,
+     "rate_recruitment": 8.0488,
+     "rate_derecruitment": 6.6708,
+     "rate_peak": 15.5392
+    },
+    {
+     "unit": 11,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.3256,
+     "derecruitment_threshold_pct": 0.9584,
+     "rate_recruitment": 7.2957,
+     "rate_derecruitment": 8.3994,
+     "rate_peak": 16.6981
+    },
+    {
+     "unit": 12,
+     "delta_f": -0.442054,
+     "pairs": 23,
+     "threshold_pct": 3.4698,
+     "derecruitment_threshold_pct": 4.5588,
+     "rate_recruitment": 7.4003,
+     "rate_derecruitment": 4.4773,
+     "rate_peak": 13.7064
+    },
+    {
+     "unit": 13,
+     "delta_f": -1.689715,
+     "pairs": 12,
+     "threshold_pct": 2.4695,
+     "derecruitment_threshold_pct": 4.7794,
+     "rate_recruitment": 2.7177,
+     "rate_derecruitment": 3.5959,
+     "rate_peak": 13.1336
+    },
+    {
+     "unit": 14,
+     "delta_f": -0.522568,
+     "pairs": 5,
+     "threshold_pct": 1.1271,
+     "derecruitment_threshold_pct": 3.1236,
+     "rate_recruitment": 5.0644,
+     "rate_derecruitment": 6.3764,
+     "rate_peak": 15.0807
+    },
+    {
+     "unit": 15,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0615,
+     "derecruitment_threshold_pct": 0.4123,
+     "rate_recruitment": 8.8253,
+     "rate_derecruitment": 9.6211,
+     "rate_peak": 18.4554
+    },
+    {
+     "unit": 16,
+     "delta_f": 1.180974,
+     "pairs": 23,
+     "threshold_pct": 3.5021,
+     "derecruitment_threshold_pct": 3.3377,
+     "rate_recruitment": 4.9029,
+     "rate_derecruitment": 2.7368,
+     "rate_peak": 13.6429
+    },
+    {
+     "unit": 17,
+     "delta_f": 0.373821,
+     "pairs": 5,
+     "threshold_pct": 1.2548,
+     "derecruitment_threshold_pct": 1.8189,
+     "rate_recruitment": 6.3362,
+     "rate_derecruitment": 4.4694,
+     "rate_peak": 15.2444
+    },
+    {
+     "unit": 18,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.49,
+     "derecruitment_threshold_pct": 0.8934,
+     "rate_recruitment": 9.0093,
+     "rate_derecruitment": 6.0045,
+     "rate_peak": 16.9266
+    },
+    {
+     "unit": 19,
+     "delta_f": -0.275831,
+     "pairs": 8,
+     "threshold_pct": 2.0911,
+     "derecruitment_threshold_pct": 3.3472,
+     "rate_recruitment": 7.9049,
+     "rate_derecruitment": 7.6373,
+     "rate_peak": 15.6423
+    },
+    {
+     "unit": 20,
+     "delta_f": -0.230071,
+     "pairs": 3,
+     "threshold_pct": 0.9116,
+     "derecruitment_threshold_pct": 2.8853,
+     "rate_recruitment": 7.347,
+     "rate_derecruitment": 8.239,
+     "rate_peak": 15.7336
+    },
+    {
+     "unit": 21,
+     "delta_f": -0.14034,
+     "pairs": 44,
+     "threshold_pct": 4.4669,
+     "derecruitment_threshold_pct": 5.151,
+     "rate_recruitment": 4.3629,
+     "rate_derecruitment": 3.2826,
+     "rate_peak": 13.0201
+    },
+    {
+     "unit": 22,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2872,
+     "derecruitment_threshold_pct": 0.6622,
+     "rate_recruitment": 8.2977,
+     "rate_derecruitment": 7.5473,
+     "rate_peak": 17.3823
+    },
+    {
+     "unit": 23,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0643,
+     "derecruitment_threshold_pct": 0.9924,
+     "rate_recruitment": 7.249,
+     "rate_derecruitment": 10.2755,
+     "rate_peak": 17.8615
+    },
+    {
+     "unit": 24,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.628,
+     "derecruitment_threshold_pct": 1.8179,
+     "rate_recruitment": 7.9978,
+     "rate_derecruitment": 6.593,
+     "rate_peak": 16.1259
+    },
+    {
+     "unit": 25,
+     "delta_f": -0.046177,
+     "pairs": 6,
+     "threshold_pct": 1.5909,
+     "derecruitment_threshold_pct": 2.6885,
+     "rate_recruitment": 6.692,
+     "rate_derecruitment": 4.0265,
+     "rate_peak": 15.1444
+    },
+    {
+     "unit": 26,
+     "delta_f": 0.731535,
+     "pairs": 10,
+     "threshold_pct": 2.3345,
+     "derecruitment_threshold_pct": 2.5261,
+     "rate_recruitment": 3.8781,
+     "rate_derecruitment": 2.279,
+     "rate_peak": 14.7757
+    },
+    {
+     "unit": 27,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.1834,
+     "derecruitment_threshold_pct": 0.996,
+     "rate_recruitment": 7.8791,
+     "rate_derecruitment": 8.8075,
+     "rate_peak": 17.8537
+    },
+    {
+     "unit": 28,
+     "delta_f": 1.196011,
+     "pairs": 17,
+     "threshold_pct": 3.1876,
+     "derecruitment_threshold_pct": 3.1239,
+     "rate_recruitment": 5.6825,
+     "rate_derecruitment": 2.3759,
+     "rate_peak": 14.3868
+    },
+    {
+     "unit": 29,
+     "delta_f": 0.207959,
+     "pairs": 5,
+     "threshold_pct": 1.1452,
+     "derecruitment_threshold_pct": 2.0018,
+     "rate_recruitment": 5.8235,
+     "rate_derecruitment": 2.5046,
+     "rate_peak": 15.2237
+    },
+    {
+     "unit": 30,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0134,
+     "derecruitment_threshold_pct": 0.226,
+     "rate_recruitment": 9.5861,
+     "rate_derecruitment": 9.7562,
+     "rate_peak": 19.1375
+    },
+    {
+     "unit": 31,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.6288,
+     "derecruitment_threshold_pct": 2.1168,
+     "rate_recruitment": 5.9052,
+     "rate_derecruitment": 7.8564,
+     "rate_peak": 16.2675
+    },
+    {
+     "unit": 32,
+     "delta_f": 0.148285,
+     "pairs": 3,
+     "threshold_pct": 0.8613,
+     "derecruitment_threshold_pct": 2.363,
+     "rate_recruitment": 6.2812,
+     "rate_derecruitment": 7.969,
+     "rate_peak": 16.2218
+    },
+    {
+     "unit": 33,
+     "delta_f": 0.115451,
+     "pairs": 5,
+     "threshold_pct": 1.0826,
+     "derecruitment_threshold_pct": 2.0908,
+     "rate_recruitment": 7.7382,
+     "rate_derecruitment": 6.7281,
+     "rate_peak": 16.2087
+    },
+    {
+     "unit": 34,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.3534,
+     "derecruitment_threshold_pct": 1.0679,
+     "rate_recruitment": 6.778,
+     "rate_derecruitment": 8.6625,
+     "rate_peak": 17.2027
+    },
+    {
+     "unit": 35,
+     "delta_f": -0.002623,
+     "pairs": 6,
+     "threshold_pct": 1.7603,
+     "derecruitment_threshold_pct": 2.6872,
+     "rate_recruitment": 7.7013,
+     "rate_derecruitment": 6.8954,
+     "rate_peak": 15.8007
+    },
+    {
+     "unit": 36,
+     "delta_f": -1.002398,
+     "pairs": 58,
+     "threshold_pct": 7.1856,
+     "derecruitment_threshold_pct": 9.7207,
+     "rate_recruitment": -13.9536,
+     "rate_derecruitment": 4.6641,
+     "rate_peak": 10.8117
+    },
+    {
+     "unit": 37,
+     "delta_f": -1.686132,
+     "pairs": 5,
+     "threshold_pct": 1.5218,
+     "derecruitment_threshold_pct": 4.3371,
+     "rate_recruitment": 2.1565,
+     "rate_derecruitment": 5.18,
+     "rate_peak": 14.1872
+    },
+    {
+     "unit": 38,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4628,
+     "derecruitment_threshold_pct": 1.1961,
+     "rate_recruitment": 7.4004,
+     "rate_derecruitment": 6.3893,
+     "rate_peak": 16.6517
+    },
+    {
+     "unit": 39,
+     "delta_f": 0.140811,
+     "pairs": 17,
+     "threshold_pct": 3.1361,
+     "derecruitment_threshold_pct": 4.1283,
+     "rate_recruitment": 6.1482,
+     "rate_derecruitment": 3.9722,
+     "rate_peak": 14.2624
+    },
+    {
+     "unit": 40,
+     "delta_f": -0.500843,
+     "pairs": 5,
+     "threshold_pct": 1.5056,
+     "derecruitment_threshold_pct": 3.3529,
+     "rate_recruitment": 5.1407,
+     "rate_derecruitment": 6.2289,
+     "rate_peak": 15.5929
+    },
+    {
+     "unit": 41,
+     "delta_f": -0.493131,
+     "pairs": 13,
+     "threshold_pct": 2.7277,
+     "derecruitment_threshold_pct": 3.8978,
+     "rate_recruitment": 4.7866,
+     "rate_derecruitment": 5.2535,
+     "rate_peak": 14.9994
+    },
+    {
+     "unit": 42,
+     "delta_f": 0.939663,
+     "pairs": 51,
+     "threshold_pct": 5.3836,
+     "derecruitment_threshold_pct": 5.1894,
+     "rate_recruitment": 7.4998,
+     "rate_derecruitment": 1.6615,
+     "rate_peak": 13.461
+    },
+    {
+     "unit": 43,
+     "delta_f": -0.130164,
+     "pairs": 5,
+     "threshold_pct": 1.3228,
+     "derecruitment_threshold_pct": 2.6814,
+     "rate_recruitment": 6.6112,
+     "rate_derecruitment": 8.2889,
+     "rate_peak": 16.4726
+    },
+    {
+     "unit": 44,
+     "delta_f": 0.431293,
+     "pairs": 2,
+     "threshold_pct": 0.734,
+     "derecruitment_threshold_pct": 1.9286,
+     "rate_recruitment": 8.2951,
+     "rate_derecruitment": 7.7391,
+     "rate_peak": 16.8875
+    },
+    {
+     "unit": 45,
+     "delta_f": 0.449668,
+     "pairs": 17,
+     "threshold_pct": 3.0792,
+     "derecruitment_threshold_pct": 3.5891,
+     "rate_recruitment": 6.7379,
+     "rate_derecruitment": 4.0801,
+     "rate_peak": 15.127
+    },
+    {
+     "unit": 46,
+     "delta_f": 0.021798,
+     "pairs": 3,
+     "threshold_pct": 0.8604,
+     "derecruitment_threshold_pct": 2.5696,
+     "rate_recruitment": 4.2424,
+     "rate_derecruitment": 6.2356,
+     "rate_peak": 15.9661
+    },
+    {
+     "unit": 47,
+     "delta_f": -0.271879,
+     "pairs": 5,
+     "threshold_pct": 1.1385,
+     "derecruitment_threshold_pct": 2.6845,
+     "rate_recruitment": 6.682,
+     "rate_derecruitment": 5.1798,
+     "rate_peak": 16.1724
+    },
+    {
+     "unit": 48,
+     "delta_f": -1.459825,
+     "pairs": 85,
+     "threshold_pct": 12.1832,
+     "derecruitment_threshold_pct": 16.0093,
+     "rate_recruitment": -15.6431,
+     "rate_derecruitment": 2.3596,
+     "rate_peak": 6.822
+    },
+    {
+     "unit": 49,
+     "delta_f": 0.436114,
+     "pairs": 56,
+     "threshold_pct": 6.3089,
+     "derecruitment_threshold_pct": 6.8701,
+     "rate_recruitment": 1.5479,
+     "rate_derecruitment": 4.0666,
+     "rate_peak": 12.7608
+    },
+    {
+     "unit": 50,
+     "delta_f": 0.262319,
+     "pairs": 3,
+     "threshold_pct": 0.838,
+     "derecruitment_threshold_pct": 2.0782,
+     "rate_recruitment": 6.6504,
+     "rate_derecruitment": 7.3362,
+     "rate_peak": 16.9081
+    },
+    {
+     "unit": 51,
+     "delta_f": -0.005053,
+     "pairs": 6,
+     "threshold_pct": 1.7844,
+     "derecruitment_threshold_pct": 2.6861,
+     "rate_recruitment": 4.8857,
+     "rate_derecruitment": 6.6085,
+     "rate_peak": 15.9001
+    },
+    {
+     "unit": 52,
+     "delta_f": 1.408235,
+     "pairs": 34,
+     "threshold_pct": 3.8413,
+     "derecruitment_threshold_pct": 3.3721,
+     "rate_recruitment": 5.6949,
+     "rate_derecruitment": 1.2326,
+     "rate_peak": 14.2127
+    },
+    {
+     "unit": 53,
+     "delta_f": 0.086827,
+     "pairs": 64,
+     "threshold_pct": 8.3153,
+     "derecruitment_threshold_pct": 9.0267,
+     "rate_recruitment": 4.9891,
+     "rate_derecruitment": 4.7514,
+     "rate_peak": 12.1761
+    },
+    {
+     "unit": 54,
+     "delta_f": 0.119149,
+     "pairs": 44,
+     "threshold_pct": 4.8764,
+     "derecruitment_threshold_pct": 5.1508,
+     "rate_recruitment": 1.0503,
+     "rate_derecruitment": 3.9622,
+     "rate_peak": 13.567
+    },
+    {
+     "unit": 55,
+     "delta_f": 0.527381,
+     "pairs": 62,
+     "threshold_pct": 7.8029,
+     "derecruitment_threshold_pct": 7.6526,
+     "rate_recruitment": 3.3846,
+     "rate_derecruitment": 2.1716,
+     "rate_peak": 11.447
+    },
+    {
+     "unit": 56,
+     "delta_f": 0.094273,
+     "pairs": 56,
+     "threshold_pct": 6.7567,
+     "derecruitment_threshold_pct": 7.3019,
+     "rate_recruitment": 4.1798,
+     "rate_derecruitment": 4.5915,
+     "rate_peak": 12.3991
+    },
+    {
+     "unit": 57,
+     "delta_f": -0.736716,
+     "pairs": 13,
+     "threshold_pct": 2.8279,
+     "derecruitment_threshold_pct": 4.2505,
+     "rate_recruitment": 3.7909,
+     "rate_derecruitment": 6.8127,
+     "rate_peak": 15.2068
+    },
+    {
+     "unit": 58,
+     "delta_f": 0.714563,
+     "pairs": 17,
+     "threshold_pct": 3.2308,
+     "derecruitment_threshold_pct": 3.376,
+     "rate_recruitment": 7.2408,
+     "rate_derecruitment": 2.8422,
+     "rate_peak": 15.502
+    },
+    {
+     "unit": 59,
+     "delta_f": 0.443731,
+     "pairs": 65,
+     "threshold_pct": 8.8353,
+     "derecruitment_threshold_pct": 9.0,
+     "rate_recruitment": 0.9474,
+     "rate_derecruitment": 2.2966,
+     "rate_peak": 11.0752
+    },
+    {
+     "unit": 60,
+     "delta_f": 0.132219,
+     "pairs": 82,
+     "threshold_pct": 11.2289,
+     "derecruitment_threshold_pct": 12.1329,
+     "rate_recruitment": -1.4178,
+     "rate_derecruitment": 4.5757,
+     "rate_peak": 9.3495
+    },
+    {
+     "unit": 61,
+     "delta_f": -0.454473,
+     "pairs": 63,
+     "threshold_pct": 7.9448,
+     "derecruitment_threshold_pct": 9.6338,
+     "rate_recruitment": 0.2789,
+     "rate_derecruitment": 3.2185,
+     "rate_peak": 11.4395
+    },
+    {
+     "unit": 62,
+     "delta_f": -0.55636,
+     "pairs": 54,
+     "threshold_pct": 6.2424,
+     "derecruitment_threshold_pct": 7.6759,
+     "rate_recruitment": 5.5287,
+     "rate_derecruitment": 5.7329,
+     "rate_peak": 12.943
+    },
+    {
+     "unit": 63,
+     "delta_f": 0.026122,
+     "pairs": 17,
+     "threshold_pct": 3.2851,
+     "derecruitment_threshold_pct": 4.1896,
+     "rate_recruitment": 7.0761,
+     "rate_derecruitment": 6.8564,
+     "rate_peak": 15.6161
+    },
+    {
+     "unit": 64,
+     "delta_f": 0.322775,
+     "pairs": 52,
+     "threshold_pct": 5.8794,
+     "derecruitment_threshold_pct": 5.7644,
+     "rate_recruitment": 4.5681,
+     "rate_derecruitment": 3.2862,
+     "rate_peak": 13.3667
+    },
+    {
+     "unit": 65,
+     "delta_f": 0.634516,
+     "pairs": 43,
+     "threshold_pct": 4.3688,
+     "derecruitment_threshold_pct": 4.4665,
+     "rate_recruitment": 5.8903,
+     "rate_derecruitment": 1.9157,
+     "rate_peak": 14.5108
+    },
+    {
+     "unit": 66,
+     "delta_f": -1.838545,
+     "pairs": 68,
+     "threshold_pct": 9.2121,
+     "derecruitment_threshold_pct": 11.8095,
+     "rate_recruitment": 2.2898,
+     "rate_derecruitment": 1.9235,
+     "rate_peak": 9.7827
+    },
+    {
+     "unit": 67,
+     "delta_f": 1.930089,
+     "pairs": 3,
+     "threshold_pct": 14.3206,
+     "derecruitment_threshold_pct": 13.012,
+     "rate_recruitment": 7.0825,
+     "rate_derecruitment": 1.8835,
+     "rate_peak": 7.0825
+    },
+    {
+     "unit": 69,
+     "delta_f": -0.722326,
+     "pairs": 52,
+     "threshold_pct": 5.7876,
+     "derecruitment_threshold_pct": 7.325,
+     "rate_recruitment": 5.3754,
+     "rate_derecruitment": 3.3909,
+     "rate_peak": 13.1117
+    },
+    {
+     "unit": 70,
+     "delta_f": 0.504054,
+     "pairs": 75,
+     "threshold_pct": 9.8364,
+     "derecruitment_threshold_pct": 9.7692,
+     "rate_recruitment": 6.703,
+     "rate_derecruitment": 2.1519,
+     "rate_peak": 10.4408
+    },
+    {
+     "unit": 71,
+     "delta_f": 1.318715,
+     "pairs": 57,
+     "threshold_pct": 6.8266,
+     "derecruitment_threshold_pct": 5.7436,
+     "rate_recruitment": 7.2609,
+     "rate_derecruitment": 1.6866,
+     "rate_peak": 13.4679
+    },
+    {
+     "unit": 72,
+     "delta_f": 0.128463,
+     "pairs": 56,
+     "threshold_pct": 6.3518,
+     "derecruitment_threshold_pct": 7.635,
+     "rate_recruitment": 4.9015,
+     "rate_derecruitment": 6.3066,
+     "rate_peak": 13.6863
+    },
+    {
+     "unit": 73,
+     "delta_f": -0.381623,
+     "pairs": 5,
+     "threshold_pct": 1.5118,
+     "derecruitment_threshold_pct": 3.1806,
+     "rate_recruitment": 6.3397,
+     "rate_derecruitment": 7.4497,
+     "rate_peak": 16.8781
+    },
+    {
+     "unit": 74,
+     "delta_f": -0.05435,
+     "pairs": 77,
+     "threshold_pct": 10.0589,
+     "derecruitment_threshold_pct": 10.2807,
+     "rate_recruitment": 6.883,
+     "rate_derecruitment": 3.759,
+     "rate_peak": 11.3406
+    },
+    {
+     "unit": 75,
+     "delta_f": 0.309332,
+     "pairs": 49,
+     "threshold_pct": 5.3072,
+     "derecruitment_threshold_pct": 5.5054,
+     "rate_recruitment": 5.573,
+     "rate_derecruitment": 4.7156,
+     "rate_peak": 14.0645
+    },
+    {
+     "unit": 76,
+     "delta_f": -0.289152,
+     "pairs": 61,
+     "threshold_pct": 7.5354,
+     "derecruitment_threshold_pct": 9.1505,
+     "rate_recruitment": 4.7634,
+     "rate_derecruitment": 4.1185,
+     "rate_peak": 11.9303
+    },
+    {
+     "unit": 77,
+     "delta_f": 0.84956,
+     "pairs": 43,
+     "threshold_pct": 5.1292,
+     "derecruitment_threshold_pct": 4.6716,
+     "rate_recruitment": 5.5651,
+     "rate_derecruitment": 2.787,
+     "rate_peak": 14.3712
+    },
+    {
+     "unit": 78,
+     "delta_f": 0.424436,
+     "pairs": 68,
+     "threshold_pct": 12.4935,
+     "derecruitment_threshold_pct": 12.5172,
+     "rate_recruitment": 6.994,
+     "rate_derecruitment": 0.9353,
+     "rate_peak": 7.716
+    },
+    {
+     "unit": 80,
+     "delta_f": 2.490437,
+     "pairs": 39,
+     "threshold_pct": 4.6284,
+     "derecruitment_threshold_pct": 3.4656,
+     "rate_recruitment": 7.5873,
+     "rate_derecruitment": 0.5996,
+     "rate_peak": 14.9436
+    },
+    {
+     "unit": 81,
+     "delta_f": -0.585748,
+     "pairs": 52,
+     "threshold_pct": 5.5812,
+     "derecruitment_threshold_pct": 7.5062,
+     "rate_recruitment": 1.2582,
+     "rate_derecruitment": 5.3793,
+     "rate_peak": 13.862
+    },
+    {
+     "unit": 82,
+     "delta_f": -0.566981,
+     "pairs": 52,
+     "threshold_pct": 6.1034,
+     "derecruitment_threshold_pct": 7.4308,
+     "rate_recruitment": -2.1972,
+     "rate_derecruitment": 5.9347,
+     "rate_peak": 13.3368
+    },
+    {
+     "unit": 83,
+     "delta_f": 0.635668,
+     "pairs": 84,
+     "threshold_pct": 12.4616,
+     "derecruitment_threshold_pct": 12.1655,
+     "rate_recruitment": 5.6157,
+     "rate_derecruitment": 1.5296,
+     "rate_peak": 9.5587
+    },
+    {
+     "unit": 84,
+     "delta_f": 1.023586,
+     "pairs": 79,
+     "threshold_pct": 10.0991,
+     "derecruitment_threshold_pct": 9.7872,
+     "rate_recruitment": 2.2682,
+     "rate_derecruitment": 0.7781,
+     "rate_peak": 10.8355
+    },
+    {
+     "unit": 85,
+     "delta_f": -0.323876,
+     "pairs": 63,
+     "threshold_pct": 7.803,
+     "derecruitment_threshold_pct": 9.5245,
+     "rate_recruitment": 4.129,
+     "rate_derecruitment": 3.4658,
+     "rate_peak": 12.6532
+    },
+    {
+     "unit": 86,
+     "delta_f": -0.948524,
+     "pairs": 85,
+     "threshold_pct": 11.8085,
+     "derecruitment_threshold_pct": 14.2382,
+     "rate_recruitment": -14.9234,
+     "rate_derecruitment": 1.1434,
+     "rate_peak": 8.4671
+    },
+    {
+     "unit": 88,
+     "delta_f": 0.440353,
+     "pairs": 57,
+     "threshold_pct": 7.2272,
+     "derecruitment_threshold_pct": 7.4184,
+     "rate_recruitment": 3.3281,
+     "rate_derecruitment": 3.5493,
+     "rate_peak": 12.8767
+    },
+    {
+     "unit": 89,
+     "delta_f": 0.216005,
+     "pairs": 64,
+     "threshold_pct": 8.4238,
+     "derecruitment_threshold_pct": 9.037,
+     "rate_recruitment": 3.1025,
+     "rate_derecruitment": 3.9491,
+     "rate_peak": 12.6408
+    },
+    {
+     "unit": 90,
+     "delta_f": -0.526892,
+     "pairs": 68,
+     "threshold_pct": 9.0947,
+     "derecruitment_threshold_pct": 10.0425,
+     "rate_recruitment": 7.7257,
+     "rate_derecruitment": 2.0013,
+     "rate_peak": 11.8617
+    },
+    {
+     "unit": 92,
+     "delta_f": -1.052474,
+     "pairs": 82,
+     "threshold_pct": 10.5988,
+     "derecruitment_threshold_pct": 12.483,
+     "rate_recruitment": -3.6785,
+     "rate_derecruitment": 4.2165,
+     "rate_peak": 9.9689
+    },
+    {
+     "unit": 94,
+     "delta_f": 0.01238,
+     "pairs": 6,
+     "threshold_pct": 1.9083,
+     "derecruitment_threshold_pct": 2.6851,
+     "rate_recruitment": 6.8942,
+     "rate_derecruitment": 6.1761,
+     "rate_peak": 17.1656
+    },
+    {
+     "unit": 95,
+     "delta_f": 0.006787,
+     "pairs": 56,
+     "threshold_pct": 6.3865,
+     "derecruitment_threshold_pct": 7.2675,
+     "rate_recruitment": -0.5796,
+     "rate_derecruitment": 2.6101,
+     "rate_peak": 12.726
+    },
+    {
+     "unit": 96,
+     "delta_f": -0.848976,
+     "pairs": 78,
+     "threshold_pct": 12.501,
+     "derecruitment_threshold_pct": 14.2763,
+     "rate_recruitment": 4.5329,
+     "rate_derecruitment": 1.8348,
+     "rate_peak": 6.8505
+    },
+    {
+     "unit": 97,
+     "delta_f": -0.243901,
+     "pairs": 81,
+     "threshold_pct": 11.2373,
+     "derecruitment_threshold_pct": 12.1322,
+     "rate_recruitment": 6.4563,
+     "rate_derecruitment": 6.0658,
+     "rate_peak": 10.8008
+    },
+    {
+     "unit": 98,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 13.0462,
+     "derecruitment_threshold_pct": 13.9041,
+     "rate_recruitment": 48.0027,
+     "rate_derecruitment": 0.9172,
+     "rate_peak": 48.0027
+    },
+    {
+     "unit": 99,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 13.5521,
+     "derecruitment_threshold_pct": 13.9862,
+     "rate_recruitment": 10.1044,
+     "rate_derecruitment": 2.3548,
+     "rate_peak": 10.1044
+    },
+    {
+     "unit": 101,
+     "delta_f": -2.216194,
+     "pairs": 44,
+     "threshold_pct": 4.6491,
+     "derecruitment_threshold_pct": 8.2449,
+     "rate_recruitment": -0.7558,
+     "rate_derecruitment": 6.2178,
+     "rate_peak": 13.7134
+    },
+    {
+     "unit": 103,
+     "delta_f": -1.452949,
+     "pairs": 60,
+     "threshold_pct": 7.5959,
+     "derecruitment_threshold_pct": 10.4795,
+     "rate_recruitment": 7.0896,
+     "rate_derecruitment": 3.4512,
+     "rate_peak": 11.6004
+    },
+    {
+     "unit": 107,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 14.4386,
+     "derecruitment_threshold_pct": 13.4603,
+     "rate_recruitment": 11.8518,
+     "rate_derecruitment": 0.7264,
+     "rate_peak": 11.8518
+    },
+    {
+     "unit": 110,
+     "delta_f": -0.303542,
+     "pairs": 73,
+     "threshold_pct": 9.5428,
+     "derecruitment_threshold_pct": 10.144,
+     "rate_recruitment": -1.3089,
+     "rate_derecruitment": 3.118,
+     "rate_peak": 11.7131
+    },
+    {
+     "unit": 114,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 14.6059,
+     "derecruitment_threshold_pct": 13.9149,
+     "rate_recruitment": 10.7282,
+     "rate_derecruitment": 0.871,
+     "rate_peak": 10.7282
+    },
+    {
+     "unit": 137,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 12.3283,
+     "derecruitment_threshold_pct": 13.1865,
+     "rate_recruitment": 16.0849,
+     "rate_derecruitment": 2.9474,
+     "rate_peak": 16.0849
+    },
+    {
+     "unit": 140,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 13.5882,
+     "derecruitment_threshold_pct": 15.9874,
+     "rate_recruitment": 11.5028,
+     "rate_derecruitment": 5.6378,
+     "rate_peak": 11.5028
+    }
+   ]
+  },
+  {
+   "seed": 3,
+   "torque_peak_pct": 21.5724,
+   "torque_peak_ms": 11103.150000000001,
+   "torque_from_triangle_up_pct": [
+    -1.644,
+    0.828
+   ],
+   "torque_from_triangle_down_pct": [
+    -1.076,
+    1.557
+   ],
+   "units_fired": 120,
+   "units_10_spikes": 108,
+   "units_delta_f": 75,
+   "delta_f_median": 0.0376,
+   "units": [
+    {
+     "unit": 1,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0956,
+     "derecruitment_threshold_pct": 1.2703,
+     "rate_recruitment": 7.0752,
+     "rate_derecruitment": 9.9637,
+     "rate_peak": 16.8861
+    },
+    {
+     "unit": 2,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0598,
+     "derecruitment_threshold_pct": 0.5695,
+     "rate_recruitment": 9.3259,
+     "rate_derecruitment": 7.9148,
+     "rate_peak": 17.6004
+    },
+    {
+     "unit": 3,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0,
+     "derecruitment_threshold_pct": 0.3054,
+     "rate_recruitment": 9.5768,
+     "rate_derecruitment": 8.605,
+     "rate_peak": 18.1454
+    },
+    {
+     "unit": 4,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.8516,
+     "derecruitment_threshold_pct": 2.2215,
+     "rate_recruitment": 7.7936,
+     "rate_derecruitment": 8.2842,
+     "rate_peak": 16.2646
+    },
+    {
+     "unit": 5,
+     "delta_f": 0.432212,
+     "pairs": 9,
+     "threshold_pct": 2.0379,
+     "derecruitment_threshold_pct": 2.6419,
+     "rate_recruitment": 6.9505,
+     "rate_derecruitment": 4.2963,
+     "rate_peak": 14.5321
+    },
+    {
+     "unit": 6,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.313,
+     "derecruitment_threshold_pct": 0.7194,
+     "rate_recruitment": 8.619,
+     "rate_derecruitment": 7.7077,
+     "rate_peak": 17.0682
+    },
+    {
+     "unit": 7,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0258,
+     "derecruitment_threshold_pct": 0.4349,
+     "rate_recruitment": 10.492,
+     "rate_derecruitment": 9.2219,
+     "rate_peak": 18.4182
+    },
+    {
+     "unit": 8,
+     "delta_f": 0.765787,
+     "pairs": 35,
+     "threshold_pct": 4.3288,
+     "derecruitment_threshold_pct": 4.0763,
+     "rate_recruitment": 6.7695,
+     "rate_derecruitment": 2.5758,
+     "rate_peak": 13.1397
+    },
+    {
+     "unit": 9,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0029,
+     "derecruitment_threshold_pct": 0.2832,
+     "rate_recruitment": 9.2211,
+     "rate_derecruitment": 8.4367,
+     "rate_peak": 18.286
+    },
+    {
+     "unit": 10,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0266,
+     "derecruitment_threshold_pct": 0.9967,
+     "rate_recruitment": 8.7951,
+     "rate_derecruitment": 9.7659,
+     "rate_peak": 17.5259
+    },
+    {
+     "unit": 11,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.8044,
+     "derecruitment_threshold_pct": 2.5313,
+     "rate_recruitment": 3.744,
+     "rate_derecruitment": 6.8541,
+     "rate_peak": 15.2516
+    },
+    {
+     "unit": 12,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.686,
+     "derecruitment_threshold_pct": 1.5729,
+     "rate_recruitment": 8.2875,
+     "rate_derecruitment": 8.1201,
+     "rate_peak": 16.8858
+    },
+    {
+     "unit": 13,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2005,
+     "derecruitment_threshold_pct": 1.5722,
+     "rate_recruitment": 6.4561,
+     "rate_derecruitment": 8.2854,
+     "rate_peak": 16.6129
+    },
+    {
+     "unit": 14,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.082,
+     "derecruitment_threshold_pct": 0.5946,
+     "rate_recruitment": 9.0155,
+     "rate_derecruitment": 6.7099,
+     "rate_peak": 17.6784
+    },
+    {
+     "unit": 15,
+     "delta_f": 0.207137,
+     "pairs": 25,
+     "threshold_pct": 2.8986,
+     "derecruitment_threshold_pct": 3.5539,
+     "rate_recruitment": 5.8756,
+     "rate_derecruitment": 6.6748,
+     "rate_peak": 14.3485
+    },
+    {
+     "unit": 16,
+     "delta_f": 0.561847,
+     "pairs": 36,
+     "threshold_pct": 4.5244,
+     "derecruitment_threshold_pct": 4.3104,
+     "rate_recruitment": 6.3769,
+     "rate_derecruitment": 3.5372,
+     "rate_peak": 13.2078
+    },
+    {
+     "unit": 17,
+     "delta_f": -1.031646,
+     "pairs": 25,
+     "threshold_pct": 2.8675,
+     "derecruitment_threshold_pct": 4.4604,
+     "rate_recruitment": 1.9858,
+     "rate_derecruitment": 4.9172,
+     "rate_peak": 13.581
+    },
+    {
+     "unit": 18,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.3046,
+     "derecruitment_threshold_pct": 2.708,
+     "rate_recruitment": 4.5663,
+     "rate_derecruitment": 6.2993,
+     "rate_peak": 15.2537
+    },
+    {
+     "unit": 19,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.1114,
+     "derecruitment_threshold_pct": 2.2249,
+     "rate_recruitment": 7.3204,
+     "rate_derecruitment": 7.6489,
+     "rate_peak": 16.1153
+    },
+    {
+     "unit": 20,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.8054,
+     "derecruitment_threshold_pct": 2.3993,
+     "rate_recruitment": 6.524,
+     "rate_derecruitment": 8.3302,
+     "rate_peak": 16.4685
+    },
+    {
+     "unit": 21,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.236,
+     "derecruitment_threshold_pct": 1.1693,
+     "rate_recruitment": 7.4812,
+     "rate_derecruitment": 8.6707,
+     "rate_peak": 17.2116
+    },
+    {
+     "unit": 22,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2241,
+     "derecruitment_threshold_pct": 0.8153,
+     "rate_recruitment": 8.4083,
+     "rate_derecruitment": 7.9758,
+     "rate_peak": 17.6213
+    },
+    {
+     "unit": 23,
+     "delta_f": 0.429348,
+     "pairs": 51,
+     "threshold_pct": 6.3428,
+     "derecruitment_threshold_pct": 6.2362,
+     "rate_recruitment": 6.2372,
+     "rate_derecruitment": 3.9016,
+     "rate_peak": 12.1516
+    },
+    {
+     "unit": 24,
+     "delta_f": 0.483191,
+     "pairs": 36,
+     "threshold_pct": 4.4947,
+     "derecruitment_threshold_pct": 4.3684,
+     "rate_recruitment": 3.9069,
+     "rate_derecruitment": 3.2663,
+     "rate_peak": 13.3012
+    },
+    {
+     "unit": 25,
+     "delta_f": 0.114984,
+     "pairs": 29,
+     "threshold_pct": 3.3842,
+     "derecruitment_threshold_pct": 4.1374,
+     "rate_recruitment": 3.8002,
+     "rate_derecruitment": 4.0745,
+     "rate_peak": 13.8267
+    },
+    {
+     "unit": 26,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.2714,
+     "derecruitment_threshold_pct": 2.6444,
+     "rate_recruitment": 3.8144,
+     "rate_derecruitment": 6.2183,
+     "rate_peak": 15.2464
+    },
+    {
+     "unit": 27,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2348,
+     "derecruitment_threshold_pct": 1.7621,
+     "rate_recruitment": 5.2133,
+     "rate_derecruitment": 7.9297,
+     "rate_peak": 16.4213
+    },
+    {
+     "unit": 28,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.0369,
+     "derecruitment_threshold_pct": 2.1356,
+     "rate_recruitment": 7.3444,
+     "rate_derecruitment": 8.2793,
+     "rate_peak": 16.5062
+    },
+    {
+     "unit": 29,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0245,
+     "derecruitment_threshold_pct": 0.2536,
+     "rate_recruitment": 11.1515,
+     "rate_derecruitment": 7.9448,
+     "rate_peak": 19.0717
+    },
+    {
+     "unit": 30,
+     "delta_f": 1.60454,
+     "pairs": 30,
+     "threshold_pct": 3.6635,
+     "derecruitment_threshold_pct": 3.0688,
+     "rate_recruitment": 5.827,
+     "rate_derecruitment": 5.1897,
+     "rate_peak": 14.6525
+    },
+    {
+     "unit": 31,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.3753,
+     "derecruitment_threshold_pct": 1.4901,
+     "rate_recruitment": 8.6078,
+     "rate_derecruitment": 6.2298,
+     "rate_peak": 16.8156
+    },
+    {
+     "unit": 32,
+     "delta_f": 1.207465,
+     "pairs": 2,
+     "threshold_pct": 1.6792,
+     "derecruitment_threshold_pct": 1.5146,
+     "rate_recruitment": 6.9906,
+     "rate_derecruitment": 5.6839,
+     "rate_peak": 15.9061
+    },
+    {
+     "unit": 33,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2377,
+     "derecruitment_threshold_pct": 1.2366,
+     "rate_recruitment": 8.0908,
+     "rate_derecruitment": 8.104,
+     "rate_peak": 17.4901
+    },
+    {
+     "unit": 34,
+     "delta_f": 0.173597,
+     "pairs": 33,
+     "threshold_pct": 4.0482,
+     "derecruitment_threshold_pct": 4.3027,
+     "rate_recruitment": 6.242,
+     "rate_derecruitment": 6.0591,
+     "rate_peak": 14.0583
+    },
+    {
+     "unit": 35,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.7107,
+     "derecruitment_threshold_pct": 1.1144,
+     "rate_recruitment": 9.1795,
+     "rate_derecruitment": 8.1414,
+     "rate_peak": 17.5417
+    },
+    {
+     "unit": 36,
+     "delta_f": -0.737096,
+     "pairs": 34,
+     "threshold_pct": 4.2237,
+     "derecruitment_threshold_pct": 5.7025,
+     "rate_recruitment": 5.2102,
+     "rate_derecruitment": 6.0278,
+     "rate_peak": 13.6041
+    },
+    {
+     "unit": 37,
+     "delta_f": 0.277327,
+     "pairs": 19,
+     "threshold_pct": 2.5583,
+     "derecruitment_threshold_pct": 3.1577,
+     "rate_recruitment": 7.0351,
+     "rate_derecruitment": 5.3825,
+     "rate_peak": 15.2501
+    },
+    {
+     "unit": 38,
+     "delta_f": 0.667217,
+     "pairs": 19,
+     "threshold_pct": 2.5587,
+     "derecruitment_threshold_pct": 3.0736,
+     "rate_recruitment": 3.2284,
+     "rate_derecruitment": 2.5876,
+     "rate_peak": 14.583
+    },
+    {
+     "unit": 39,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0802,
+     "derecruitment_threshold_pct": 1.42,
+     "rate_recruitment": 7.5752,
+     "rate_derecruitment": 9.5136,
+     "rate_peak": 17.8294
+    },
+    {
+     "unit": 40,
+     "delta_f": -0.334166,
+     "pairs": 61,
+     "threshold_pct": 7.4843,
+     "derecruitment_threshold_pct": 8.6991,
+     "rate_recruitment": 0.2314,
+     "rate_derecruitment": 6.9457,
+     "rate_peak": 12.3371
+    },
+    {
+     "unit": 41,
+     "delta_f": 0.174469,
+     "pairs": 19,
+     "threshold_pct": 2.4903,
+     "derecruitment_threshold_pct": 3.1609,
+     "rate_recruitment": 5.2972,
+     "rate_derecruitment": 5.525,
+     "rate_peak": 15.1599
+    },
+    {
+     "unit": 42,
+     "delta_f": 1.026276,
+     "pairs": 17,
+     "threshold_pct": 2.1951,
+     "derecruitment_threshold_pct": 2.3956,
+     "rate_recruitment": 4.349,
+     "rate_derecruitment": 2.3462,
+     "rate_peak": 14.8558
+    },
+    {
+     "unit": 43,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4948,
+     "derecruitment_threshold_pct": 1.7116,
+     "rate_recruitment": 8.2919,
+     "rate_derecruitment": 9.7687,
+     "rate_peak": 18.0876
+    },
+    {
+     "unit": 44,
+     "delta_f": 0.567493,
+     "pairs": 24,
+     "threshold_pct": 2.7948,
+     "derecruitment_threshold_pct": 3.1456,
+     "rate_recruitment": 6.6283,
+     "rate_derecruitment": 4.9953,
+     "rate_peak": 15.1098
+    },
+    {
+     "unit": 45,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.3285,
+     "derecruitment_threshold_pct": 2.5313,
+     "rate_recruitment": 6.2972,
+     "rate_derecruitment": 8.1332,
+     "rate_peak": 16.5008
+    },
+    {
+     "unit": 46,
+     "delta_f": 0.320393,
+     "pairs": 17,
+     "threshold_pct": 2.2663,
+     "derecruitment_threshold_pct": 3.069,
+     "rate_recruitment": 5.2483,
+     "rate_derecruitment": 4.5038,
+     "rate_peak": 15.2499
+    },
+    {
+     "unit": 47,
+     "delta_f": 0.470475,
+     "pairs": 69,
+     "threshold_pct": 8.9392,
+     "derecruitment_threshold_pct": 8.7782,
+     "rate_recruitment": 2.4271,
+     "rate_derecruitment": 3.8816,
+     "rate_peak": 11.4609
+    },
+    {
+     "unit": 48,
+     "delta_f": 1.000082,
+     "pairs": 17,
+     "threshold_pct": 2.332,
+     "derecruitment_threshold_pct": 2.5318,
+     "rate_recruitment": 7.6673,
+     "rate_derecruitment": 5.4039,
+     "rate_peak": 16.0566
+    },
+    {
+     "unit": 49,
+     "delta_f": -0.985293,
+     "pairs": 72,
+     "threshold_pct": 9.252,
+     "derecruitment_threshold_pct": 11.7685,
+     "rate_recruitment": -1.5819,
+     "rate_derecruitment": 1.2469,
+     "rate_peak": 9.2618
+    },
+    {
+     "unit": 50,
+     "delta_f": -0.63518,
+     "pairs": 77,
+     "threshold_pct": 10.8381,
+     "derecruitment_threshold_pct": 12.0547,
+     "rate_recruitment": -5.1415,
+     "rate_derecruitment": 2.9353,
+     "rate_peak": 9.6267
+    },
+    {
+     "unit": 51,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.9277,
+     "derecruitment_threshold_pct": 2.2012,
+     "rate_recruitment": 7.9783,
+     "rate_derecruitment": 7.5857,
+     "rate_peak": 17.296
+    },
+    {
+     "unit": 52,
+     "delta_f": -1.128253,
+     "pairs": 58,
+     "threshold_pct": 6.5359,
+     "derecruitment_threshold_pct": 8.6824,
+     "rate_recruitment": 4.2086,
+     "rate_derecruitment": 6.3067,
+     "rate_peak": 12.0755
+    },
+    {
+     "unit": 53,
+     "delta_f": 0.511504,
+     "pairs": 42,
+     "threshold_pct": 4.6468,
+     "derecruitment_threshold_pct": 4.637,
+     "rate_recruitment": 5.6193,
+     "rate_derecruitment": 3.5391,
+     "rate_peak": 13.684
+    },
+    {
+     "unit": 54,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2019,
+     "derecruitment_threshold_pct": 0.7486,
+     "rate_recruitment": 8.7502,
+     "rate_derecruitment": 8.0673,
+     "rate_peak": 18.6903
+    },
+    {
+     "unit": 55,
+     "delta_f": 0.201666,
+     "pairs": 66,
+     "threshold_pct": 8.148,
+     "derecruitment_threshold_pct": 8.6828,
+     "rate_recruitment": 5.106,
+     "rate_derecruitment": 5.3122,
+     "rate_peak": 11.9212
+    },
+    {
+     "unit": 56,
+     "delta_f": 0.274701,
+     "pairs": 2,
+     "threshold_pct": 1.7745,
+     "derecruitment_threshold_pct": 2.566,
+     "rate_recruitment": 6.0236,
+     "rate_derecruitment": 3.6675,
+     "rate_peak": 15.9969
+    },
+    {
+     "unit": 57,
+     "delta_f": -0.218664,
+     "pairs": 30,
+     "threshold_pct": 3.6616,
+     "derecruitment_threshold_pct": 4.3175,
+     "rate_recruitment": 2.3752,
+     "rate_derecruitment": 5.5577,
+     "rate_peak": 14.56
+    },
+    {
+     "unit": 58,
+     "delta_f": 0.464333,
+     "pairs": 5,
+     "threshold_pct": 1.904,
+     "derecruitment_threshold_pct": 2.5959,
+     "rate_recruitment": 7.8603,
+     "rate_derecruitment": 6.0509,
+     "rate_peak": 16.377
+    },
+    {
+     "unit": 60,
+     "delta_f": 0.148134,
+     "pairs": 78,
+     "threshold_pct": 11.49,
+     "derecruitment_threshold_pct": 11.579,
+     "rate_recruitment": 4.2587,
+     "rate_derecruitment": 6.5567,
+     "rate_peak": 9.5974
+    },
+    {
+     "unit": 61,
+     "delta_f": 1.329064,
+     "pairs": 29,
+     "threshold_pct": 3.3855,
+     "derecruitment_threshold_pct": 3.1174,
+     "rate_recruitment": 6.1318,
+     "rate_derecruitment": 2.5377,
+     "rate_peak": 15.0268
+    },
+    {
+     "unit": 62,
+     "delta_f": -0.531512,
+     "pairs": 75,
+     "threshold_pct": 10.4886,
+     "derecruitment_threshold_pct": 11.5803,
+     "rate_recruitment": -1.8141,
+     "rate_derecruitment": 1.2929,
+     "rate_peak": 10.0413
+    },
+    {
+     "unit": 63,
+     "delta_f": -1.605593,
+     "pairs": 33,
+     "threshold_pct": 4.1932,
+     "derecruitment_threshold_pct": 6.844,
+     "rate_recruitment": 0.0212,
+     "rate_derecruitment": 5.3754,
+     "rate_peak": 12.8983
+    },
+    {
+     "unit": 64,
+     "delta_f": 0.124034,
+     "pairs": 42,
+     "threshold_pct": 4.8405,
+     "derecruitment_threshold_pct": 5.2957,
+     "rate_recruitment": 6.4855,
+     "rate_derecruitment": 4.326,
+     "rate_peak": 14.267
+    },
+    {
+     "unit": 66,
+     "delta_f": 0.480321,
+     "pairs": 29,
+     "threshold_pct": 3.3093,
+     "derecruitment_threshold_pct": 3.7523,
+     "rate_recruitment": 6.6173,
+     "rate_derecruitment": 3.4175,
+     "rate_peak": 15.278
+    },
+    {
+     "unit": 67,
+     "delta_f": -0.05385,
+     "pairs": 49,
+     "threshold_pct": 5.6681,
+     "derecruitment_threshold_pct": 6.5528,
+     "rate_recruitment": 4.9772,
+     "rate_derecruitment": 3.7643,
+     "rate_peak": 13.6918
+    },
+    {
+     "unit": 68,
+     "delta_f": 0.25953,
+     "pairs": 61,
+     "threshold_pct": 13.3727,
+     "derecruitment_threshold_pct": 14.4656,
+     "rate_recruitment": 7.8299,
+     "rate_derecruitment": 1.6684,
+     "rate_peak": 7.926
+    },
+    {
+     "unit": 69,
+     "delta_f": -0.351368,
+     "pairs": 42,
+     "threshold_pct": 4.925,
+     "derecruitment_threshold_pct": 6.157,
+     "rate_recruitment": -4.5066,
+     "rate_derecruitment": 2.9779,
+     "rate_peak": 12.9147
+    },
+    {
+     "unit": 70,
+     "delta_f": 0.113434,
+     "pairs": 49,
+     "threshold_pct": 15.2416,
+     "derecruitment_threshold_pct": 14.9142,
+     "rate_recruitment": -8.9352,
+     "rate_derecruitment": 1.3815,
+     "rate_peak": 7.0339
+    },
+    {
+     "unit": 71,
+     "delta_f": 0.036103,
+     "pairs": 57,
+     "threshold_pct": 6.5338,
+     "derecruitment_threshold_pct": 6.7847,
+     "rate_recruitment": 0.3026,
+     "rate_derecruitment": 0.4218,
+     "rate_peak": 12.6757
+    },
+    {
+     "unit": 72,
+     "delta_f": 0.193849,
+     "pairs": 75,
+     "threshold_pct": 10.0345,
+     "derecruitment_threshold_pct": 10.1913,
+     "rate_recruitment": 4.6538,
+     "rate_derecruitment": 5.6137,
+     "rate_peak": 11.2558
+    },
+    {
+     "unit": 73,
+     "delta_f": -0.120648,
+     "pairs": 72,
+     "threshold_pct": 9.2892,
+     "derecruitment_threshold_pct": 10.2383,
+     "rate_recruitment": -2.5068,
+     "rate_derecruitment": 1.4822,
+     "rate_peak": 10.2038
+    },
+    {
+     "unit": 74,
+     "delta_f": -0.960277,
+     "pairs": 73,
+     "threshold_pct": 9.4662,
+     "derecruitment_threshold_pct": 12.4389,
+     "rate_recruitment": 8.3826,
+     "rate_derecruitment": 3.6019,
+     "rate_peak": 10.448
+    },
+    {
+     "unit": 75,
+     "delta_f": 0.604825,
+     "pairs": 72,
+     "threshold_pct": 9.0598,
+     "derecruitment_threshold_pct": 9.5105,
+     "rate_recruitment": 5.1546,
+     "rate_derecruitment": 1.7236,
+     "rate_peak": 11.313
+    },
+    {
+     "unit": 76,
+     "delta_f": -0.75387,
+     "pairs": 49,
+     "threshold_pct": 5.5572,
+     "derecruitment_threshold_pct": 6.4973,
+     "rate_recruitment": -0.1103,
+     "rate_derecruitment": 3.1885,
+     "rate_peak": 12.9013
+    },
+    {
+     "unit": 77,
+     "delta_f": -0.320023,
+     "pairs": 49,
+     "threshold_pct": 5.6537,
+     "derecruitment_threshold_pct": 6.9371,
+     "rate_recruitment": 6.2528,
+     "rate_derecruitment": 4.4567,
+     "rate_peak": 13.8226
+    },
+    {
+     "unit": 78,
+     "delta_f": 1.953303,
+     "pairs": 31,
+     "threshold_pct": 16.6045,
+     "derecruitment_threshold_pct": 14.9639,
+     "rate_recruitment": 4.3054,
+     "rate_derecruitment": 1.4957,
+     "rate_peak": 7.2365
+    },
+    {
+     "unit": 79,
+     "delta_f": 0.47581,
+     "pairs": 32,
+     "threshold_pct": 3.8961,
+     "derecruitment_threshold_pct": 4.106,
+     "rate_recruitment": 4.8113,
+     "rate_derecruitment": 5.167,
+     "rate_peak": 15.3115
+    },
+    {
+     "unit": 80,
+     "delta_f": -0.077489,
+     "pairs": 50,
+     "threshold_pct": 5.8484,
+     "derecruitment_threshold_pct": 6.675,
+     "rate_recruitment": 5.739,
+     "rate_derecruitment": 5.1247,
+     "rate_peak": 13.9541
+    },
+    {
+     "unit": 81,
+     "delta_f": -0.990716,
+     "pairs": 54,
+     "threshold_pct": 15.137,
+     "derecruitment_threshold_pct": 17.6887,
+     "rate_recruitment": -16.5182,
+     "rate_derecruitment": 8.278,
+     "rate_peak": 8.9842
+    },
+    {
+     "unit": 82,
+     "delta_f": -0.852983,
+     "pairs": 53,
+     "threshold_pct": 14.3757,
+     "derecruitment_threshold_pct": 16.4047,
+     "rate_recruitment": -167.6928,
+     "rate_derecruitment": 8.8106,
+     "rate_peak": 8.8106
+    },
+    {
+     "unit": 83,
+     "delta_f": -0.284491,
+     "pairs": 7,
+     "threshold_pct": 15.5197,
+     "derecruitment_threshold_pct": 18.0258,
+     "rate_recruitment": 3.4809,
+     "rate_derecruitment": 2.5786,
+     "rate_peak": 7.3893
+    },
+    {
+     "unit": 84,
+     "delta_f": -0.787281,
+     "pairs": 68,
+     "threshold_pct": 8.4845,
+     "derecruitment_threshold_pct": 10.3444,
+     "rate_recruitment": -1.2126,
+     "rate_derecruitment": 5.3439,
+     "rate_peak": 11.9145
+    },
+    {
+     "unit": 85,
+     "delta_f": 2.038367,
+     "pairs": 56,
+     "threshold_pct": 6.9493,
+     "derecruitment_threshold_pct": 5.2046,
+     "rate_recruitment": 7.6687,
+     "rate_derecruitment": 0.6082,
+     "rate_peak": 13.4313
+    },
+    {
+     "unit": 86,
+     "delta_f": -1.102011,
+     "pairs": 30,
+     "threshold_pct": 3.6616,
+     "derecruitment_threshold_pct": 5.2047,
+     "rate_recruitment": -5.4776,
+     "rate_derecruitment": 3.5889,
+     "rate_peak": 14.0218
+    },
+    {
+     "unit": 88,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 12.1289,
+     "derecruitment_threshold_pct": 14.5929,
+     "rate_recruitment": 8.214,
+     "rate_derecruitment": 7.0568,
+     "rate_peak": 8.3967
+    },
+    {
+     "unit": 90,
+     "delta_f": -0.10675,
+     "pairs": 69,
+     "threshold_pct": 8.9246,
+     "derecruitment_threshold_pct": 9.541,
+     "rate_recruitment": -4.9166,
+     "rate_derecruitment": 4.3564,
+     "rate_peak": 12.0718
+    },
+    {
+     "unit": 92,
+     "delta_f": -0.230374,
+     "pairs": 5,
+     "threshold_pct": 12.7532,
+     "derecruitment_threshold_pct": 12.8004,
+     "rate_recruitment": -52.7868,
+     "rate_derecruitment": 5.6835,
+     "rate_peak": 5.6835
+    },
+    {
+     "unit": 93,
+     "delta_f": -0.990461,
+     "pairs": 58,
+     "threshold_pct": 6.9594,
+     "derecruitment_threshold_pct": 8.6932,
+     "rate_recruitment": -0.6823,
+     "rate_derecruitment": 4.1272,
+     "rate_peak": 13.1643
+    },
+    {
+     "unit": 95,
+     "delta_f": 0.344387,
+     "pairs": 29,
+     "threshold_pct": 3.1575,
+     "derecruitment_threshold_pct": 3.7406,
+     "rate_recruitment": 3.5793,
+     "rate_derecruitment": 4.9163,
+     "rate_peak": 15.8903
+    },
+    {
+     "unit": 96,
+     "delta_f": -0.758331,
+     "pairs": 61,
+     "threshold_pct": 7.0722,
+     "derecruitment_threshold_pct": 8.6597,
+     "rate_recruitment": 5.2312,
+     "rate_derecruitment": 5.85,
+     "rate_peak": 13.2066
+    },
+    {
+     "unit": 97,
+     "delta_f": -2.384214,
+     "pairs": 34,
+     "threshold_pct": 4.2188,
+     "derecruitment_threshold_pct": 8.3846,
+     "rate_recruitment": -4.853,
+     "rate_derecruitment": 8.8701,
+     "rate_peak": 14.2164
+    },
+    {
+     "unit": 98,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 10.7136,
+     "derecruitment_threshold_pct": 14.5838,
+     "rate_recruitment": 17.1123,
+     "rate_derecruitment": 2.087,
+     "rate_peak": 17.1123
+    },
+    {
+     "unit": 99,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 13.7983,
+     "derecruitment_threshold_pct": 14.5531,
+     "rate_recruitment": 8.1076,
+     "rate_derecruitment": 5.6255,
+     "rate_peak": 8.5764
+    },
+    {
+     "unit": 100,
+     "delta_f": -0.800759,
+     "pairs": 37,
+     "threshold_pct": 4.6695,
+     "derecruitment_threshold_pct": 6.157,
+     "rate_recruitment": 3.9844,
+     "rate_derecruitment": 6.9582,
+     "rate_peak": 15.1269
+    },
+    {
+     "unit": 102,
+     "delta_f": 0.037587,
+     "pairs": 51,
+     "threshold_pct": 13.1661,
+     "derecruitment_threshold_pct": 14.4324,
+     "rate_recruitment": 9.4418,
+     "rate_derecruitment": 1.477,
+     "rate_peak": 9.7574
+    },
+    {
+     "unit": 103,
+     "delta_f": -1.130812,
+     "pairs": 66,
+     "threshold_pct": 8.406,
+     "derecruitment_threshold_pct": 10.1295,
+     "rate_recruitment": -49.4397,
+     "rate_derecruitment": 3.912,
+     "rate_peak": 11.5907
+    },
+    {
+     "unit": 106,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 13.9133,
+     "derecruitment_threshold_pct": 18.1106,
+     "rate_recruitment": 9.5391,
+     "rate_derecruitment": 5.3472,
+     "rate_peak": 9.5391
+    },
+    {
+     "unit": 107,
+     "delta_f": 0.538749,
+     "pairs": 77,
+     "threshold_pct": 10.8761,
+     "derecruitment_threshold_pct": 10.4765,
+     "rate_recruitment": 5.0094,
+     "rate_derecruitment": 0.7327,
+     "rate_peak": 10.7466
+    },
+    {
+     "unit": 109,
+     "delta_f": -0.565646,
+     "pairs": 75,
+     "threshold_pct": 10.2331,
+     "derecruitment_threshold_pct": 11.5597,
+     "rate_recruitment": 8.0533,
+     "rate_derecruitment": 2.2476,
+     "rate_peak": 11.0121
+    },
+    {
+     "unit": 112,
+     "delta_f": -0.325069,
+     "pairs": 15,
+     "threshold_pct": 12.9,
+     "derecruitment_threshold_pct": 14.4569,
+     "rate_recruitment": -35.1435,
+     "rate_derecruitment": 3.2873,
+     "rate_peak": 7.3063
+    },
+    {
+     "unit": 113,
+     "delta_f": -0.065018,
+     "pairs": 77,
+     "threshold_pct": 10.9596,
+     "derecruitment_threshold_pct": 11.5677,
+     "rate_recruitment": 4.8974,
+     "rate_derecruitment": 3.8689,
+     "rate_peak": 10.4955
+    },
+    {
+     "unit": 116,
+     "delta_f": -0.022049,
+     "pairs": 74,
+     "threshold_pct": 9.986,
+     "derecruitment_threshold_pct": 10.4275,
+     "rate_recruitment": 3.054,
+     "rate_derecruitment": 2.6973,
+     "rate_peak": 11.4886
+    },
+    {
+     "unit": 117,
+     "delta_f": 0.948165,
+     "pairs": 25,
+     "threshold_pct": 15.6821,
+     "derecruitment_threshold_pct": 14.712,
+     "rate_recruitment": 6.347,
+     "rate_derecruitment": 1.3719,
+     "rate_peak": 7.623
+    },
+    {
+     "unit": 120,
+     "delta_f": -0.064322,
+     "pairs": 79,
+     "threshold_pct": 11.4774,
+     "derecruitment_threshold_pct": 12.1447,
+     "rate_recruitment": 6.7016,
+     "rate_derecruitment": 2.1526,
+     "rate_peak": 10.4125
+    },
+    {
+     "unit": 122,
+     "delta_f": -0.711467,
+     "pairs": 77,
+     "threshold_pct": 10.7846,
+     "derecruitment_threshold_pct": 12.9042,
+     "rate_recruitment": -13.0423,
+     "rate_derecruitment": 3.3926,
+     "rate_peak": 10.1723
+    },
+    {
+     "unit": 132,
+     "delta_f": 0.119079,
+     "pairs": 74,
+     "threshold_pct": 11.8404,
+     "derecruitment_threshold_pct": 12.0474,
+     "rate_recruitment": -16.4806,
+     "rate_derecruitment": 1.0797,
+     "rate_peak": 9.8898
+    },
+    {
+     "unit": 133,
+     "delta_f": -0.35068,
+     "pairs": 13,
+     "threshold_pct": 18.2146,
+     "derecruitment_threshold_pct": 18.1823,
+     "rate_recruitment": -36.3814,
+     "rate_derecruitment": 1.234,
+     "rate_peak": 8.4685
+    },
+    {
+     "unit": 140,
+     "delta_f": -0.081219,
+     "pairs": 53,
+     "threshold_pct": 14.632,
+     "derecruitment_threshold_pct": 14.5816,
+     "rate_recruitment": 1.0006,
+     "rate_derecruitment": 2.077,
+     "rate_peak": 8.8357
+    }
+   ]
+  },
+  {
+   "seed": 4,
+   "torque_peak_pct": 19.8187,
+   "torque_peak_ms": 11372.0,
+   "torque_from_triangle_up_pct": [
+    -2.137,
+    -0.408
+   ],
+   "torque_from_triangle_down_pct": [
+    -1.266,
+    0.315
+   ],
+   "units_fired": 114,
+   "units_10_spikes": 106,
+   "units_delta_f": 76,
+   "delta_f_median": -0.1024,
+   "units": [
+    {
+     "unit": 1,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2077,
+     "derecruitment_threshold_pct": 0.7476,
+     "rate_recruitment": 9.8965,
+     "rate_derecruitment": 9.8191,
+     "rate_peak": 17.7461
+    },
+    {
+     "unit": 2,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0,
+     "derecruitment_threshold_pct": 0.2223,
+     "rate_recruitment": 12.3202,
+     "rate_derecruitment": 12.1308,
+     "rate_peak": 20.4164
+    },
+    {
+     "unit": 3,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0248,
+     "derecruitment_threshold_pct": 0.2158,
+     "rate_recruitment": 9.0932,
+     "rate_derecruitment": 8.3781,
+     "rate_peak": 18.3415
+    },
+    {
+     "unit": 4,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4555,
+     "derecruitment_threshold_pct": 0.5962,
+     "rate_recruitment": 9.0847,
+     "rate_derecruitment": 6.5257,
+     "rate_peak": 16.8563
+    },
+    {
+     "unit": 5,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.8977,
+     "derecruitment_threshold_pct": 2.6386,
+     "rate_recruitment": 6.8396,
+     "rate_derecruitment": 8.1789,
+     "rate_peak": 15.5881
+    },
+    {
+     "unit": 6,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2195,
+     "derecruitment_threshold_pct": 0.948,
+     "rate_recruitment": 9.7344,
+     "rate_derecruitment": 9.849,
+     "rate_peak": 18.0854
+    },
+    {
+     "unit": 7,
+     "delta_f": -0.219372,
+     "pairs": 1,
+     "threshold_pct": 1.3185,
+     "derecruitment_threshold_pct": 2.3791,
+     "rate_recruitment": 5.1233,
+     "rate_derecruitment": 6.5279,
+     "rate_peak": 15.011
+    },
+    {
+     "unit": 8,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.7865,
+     "derecruitment_threshold_pct": 1.8968,
+     "rate_recruitment": 7.3817,
+     "rate_derecruitment": 8.8638,
+     "rate_peak": 16.3345
+    },
+    {
+     "unit": 9,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2863,
+     "derecruitment_threshold_pct": 0.9469,
+     "rate_recruitment": 8.3042,
+     "rate_derecruitment": 8.9875,
+     "rate_peak": 17.3457
+    },
+    {
+     "unit": 10,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2693,
+     "derecruitment_threshold_pct": 0.6614,
+     "rate_recruitment": 7.9413,
+     "rate_derecruitment": 7.4328,
+     "rate_peak": 17.3465
+    },
+    {
+     "unit": 11,
+     "delta_f": 0.275723,
+     "pairs": 22,
+     "threshold_pct": 2.8747,
+     "derecruitment_threshold_pct": 3.1825,
+     "rate_recruitment": 4.0337,
+     "rate_derecruitment": 3.6123,
+     "rate_peak": 13.59
+    },
+    {
+     "unit": 12,
+     "delta_f": 0.832896,
+     "pairs": 63,
+     "threshold_pct": 8.6801,
+     "derecruitment_threshold_pct": 7.8829,
+     "rate_recruitment": 3.5978,
+     "rate_derecruitment": 1.7669,
+     "rate_peak": 10.0224
+    },
+    {
+     "unit": 13,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.3391,
+     "derecruitment_threshold_pct": 0.5965,
+     "rate_recruitment": 7.7706,
+     "rate_derecruitment": 6.6344,
+     "rate_peak": 17.011
+    },
+    {
+     "unit": 14,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.1706,
+     "derecruitment_threshold_pct": 0.704,
+     "rate_recruitment": 7.2205,
+     "rate_derecruitment": 8.1155,
+     "rate_peak": 17.5166
+    },
+    {
+     "unit": 15,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.404,
+     "derecruitment_threshold_pct": 1.309,
+     "rate_recruitment": 7.6758,
+     "rate_derecruitment": 8.7105,
+     "rate_peak": 17.0905
+    },
+    {
+     "unit": 16,
+     "delta_f": 0.266995,
+     "pairs": 1,
+     "threshold_pct": 1.3166,
+     "derecruitment_threshold_pct": 1.7614,
+     "rate_recruitment": 8.689,
+     "rate_derecruitment": 7.8365,
+     "rate_peak": 16.0962
+    },
+    {
+     "unit": 17,
+     "delta_f": -0.558346,
+     "pairs": 53,
+     "threshold_pct": 6.6238,
+     "derecruitment_threshold_pct": 7.8957,
+     "rate_recruitment": 2.8058,
+     "rate_derecruitment": 5.1485,
+     "rate_peak": 11.7403
+    },
+    {
+     "unit": 18,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0002,
+     "derecruitment_threshold_pct": 0.2475,
+     "rate_recruitment": 11.6547,
+     "rate_derecruitment": 10.7711,
+     "rate_peak": 19.9632
+    },
+    {
+     "unit": 19,
+     "delta_f": -0.596201,
+     "pairs": 27,
+     "threshold_pct": 3.2293,
+     "derecruitment_threshold_pct": 4.2819,
+     "rate_recruitment": 2.6881,
+     "rate_derecruitment": 3.7301,
+     "rate_peak": 13.566
+    },
+    {
+     "unit": 20,
+     "delta_f": -0.022436,
+     "pairs": 2,
+     "threshold_pct": 1.3812,
+     "derecruitment_threshold_pct": 2.4402,
+     "rate_recruitment": 6.8883,
+     "rate_derecruitment": 8.2974,
+     "rate_peak": 15.8022
+    },
+    {
+     "unit": 21,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.0066,
+     "derecruitment_threshold_pct": 1.0634,
+     "rate_recruitment": 7.6787,
+     "rate_derecruitment": 6.1267,
+     "rate_peak": 16.2299
+    },
+    {
+     "unit": 22,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0253,
+     "derecruitment_threshold_pct": 0.2152,
+     "rate_recruitment": 9.8025,
+     "rate_derecruitment": 8.3554,
+     "rate_peak": 18.9242
+    },
+    {
+     "unit": 23,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.3692,
+     "derecruitment_threshold_pct": 1.4882,
+     "rate_recruitment": 7.3685,
+     "rate_derecruitment": 8.8242,
+     "rate_peak": 17.0087
+    },
+    {
+     "unit": 24,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4512,
+     "derecruitment_threshold_pct": 1.1051,
+     "rate_recruitment": 8.1129,
+     "rate_derecruitment": 9.0763,
+     "rate_peak": 17.678
+    },
+    {
+     "unit": 25,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.7029,
+     "derecruitment_threshold_pct": 1.5293,
+     "rate_recruitment": 8.6641,
+     "rate_derecruitment": 7.2354,
+     "rate_peak": 16.8797
+    },
+    {
+     "unit": 26,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.6475,
+     "derecruitment_threshold_pct": 1.677,
+     "rate_recruitment": 9.4195,
+     "rate_derecruitment": 8.9166,
+     "rate_peak": 17.2124
+    },
+    {
+     "unit": 27,
+     "delta_f": -0.986428,
+     "pairs": 61,
+     "threshold_pct": 7.5149,
+     "derecruitment_threshold_pct": 9.1034,
+     "rate_recruitment": 2.2773,
+     "rate_derecruitment": 4.0495,
+     "rate_peak": 10.4275
+    },
+    {
+     "unit": 28,
+     "delta_f": 0.377536,
+     "pairs": 67,
+     "threshold_pct": 9.0706,
+     "derecruitment_threshold_pct": 9.0726,
+     "rate_recruitment": 1.9563,
+     "rate_derecruitment": 1.5807,
+     "rate_peak": 10.158
+    },
+    {
+     "unit": 29,
+     "delta_f": -0.162619,
+     "pairs": 55,
+     "threshold_pct": 6.6312,
+     "derecruitment_threshold_pct": 7.8184,
+     "rate_recruitment": 3.5238,
+     "rate_derecruitment": 2.9908,
+     "rate_peak": 11.6437
+    },
+    {
+     "unit": 30,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.0285,
+     "derecruitment_threshold_pct": 1.833,
+     "rate_recruitment": 7.3459,
+     "rate_derecruitment": 7.3294,
+     "rate_peak": 16.2573
+    },
+    {
+     "unit": 31,
+     "delta_f": -0.807824,
+     "pairs": 6,
+     "threshold_pct": 2.1934,
+     "derecruitment_threshold_pct": 3.2425,
+     "rate_recruitment": 2.939,
+     "rate_derecruitment": 4.9989,
+     "rate_peak": 14.5523
+    },
+    {
+     "unit": 32,
+     "delta_f": 0.185251,
+     "pairs": 4,
+     "threshold_pct": 1.6538,
+     "derecruitment_threshold_pct": 2.355,
+     "rate_recruitment": 4.2823,
+     "rate_derecruitment": 5.7964,
+     "rate_peak": 15.6114
+    },
+    {
+     "unit": 33,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.5613,
+     "derecruitment_threshold_pct": 1.3136,
+     "rate_recruitment": 6.1254,
+     "rate_derecruitment": 6.6146,
+     "rate_peak": 16.6478
+    },
+    {
+     "unit": 34,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2686,
+     "derecruitment_threshold_pct": 1.3075,
+     "rate_recruitment": 6.5122,
+     "rate_derecruitment": 8.3321,
+     "rate_peak": 17.3445
+    },
+    {
+     "unit": 35,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.9994,
+     "derecruitment_threshold_pct": 1.7934,
+     "rate_recruitment": 8.4618,
+     "rate_derecruitment": 7.5809,
+     "rate_peak": 16.7994
+    },
+    {
+     "unit": 36,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 1.171,
+     "derecruitment_threshold_pct": 2.9485,
+     "rate_recruitment": 6.1907,
+     "rate_derecruitment": 8.6222,
+     "rate_peak": 15.9326
+    },
+    {
+     "unit": 37,
+     "delta_f": -0.737699,
+     "pairs": 26,
+     "threshold_pct": 3.1104,
+     "derecruitment_threshold_pct": 4.2642,
+     "rate_recruitment": 5.4527,
+     "rate_derecruitment": 6.292,
+     "rate_peak": 14.7021
+    },
+    {
+     "unit": 38,
+     "delta_f": 0.631652,
+     "pairs": 40,
+     "threshold_pct": 3.8935,
+     "derecruitment_threshold_pct": 3.9307,
+     "rate_recruitment": 1.6353,
+     "rate_derecruitment": 1.5691,
+     "rate_peak": 13.853
+    },
+    {
+     "unit": 39,
+     "delta_f": -0.760437,
+     "pairs": 42,
+     "threshold_pct": 4.5099,
+     "derecruitment_threshold_pct": 5.5433,
+     "rate_recruitment": 4.7276,
+     "rate_derecruitment": 5.1121,
+     "rate_peak": 12.6693
+    },
+    {
+     "unit": 40,
+     "delta_f": 0.311599,
+     "pairs": 60,
+     "threshold_pct": 7.2193,
+     "derecruitment_threshold_pct": 7.8592,
+     "rate_recruitment": 1.7962,
+     "rate_derecruitment": 3.9179,
+     "rate_peak": 11.4995
+    },
+    {
+     "unit": 41,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0812,
+     "derecruitment_threshold_pct": 0.8074,
+     "rate_recruitment": 8.1158,
+     "rate_derecruitment": 9.7681,
+     "rate_peak": 19.0251
+    },
+    {
+     "unit": 42,
+     "delta_f": 0.09706,
+     "pairs": 5,
+     "threshold_pct": 1.8687,
+     "derecruitment_threshold_pct": 2.4304,
+     "rate_recruitment": 7.062,
+     "rate_derecruitment": 5.2539,
+     "rate_peak": 15.8478
+    },
+    {
+     "unit": 43,
+     "delta_f": 0.113714,
+     "pairs": 14,
+     "threshold_pct": 2.7887,
+     "derecruitment_threshold_pct": 2.8271,
+     "rate_recruitment": 4.516,
+     "rate_derecruitment": 6.1974,
+     "rate_peak": 15.2544
+    },
+    {
+     "unit": 44,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.5162,
+     "derecruitment_threshold_pct": 1.3073,
+     "rate_recruitment": 7.2908,
+     "rate_derecruitment": 7.6219,
+     "rate_peak": 17.378
+    },
+    {
+     "unit": 45,
+     "delta_f": 1.120436,
+     "pairs": 45,
+     "threshold_pct": 5.1698,
+     "derecruitment_threshold_pct": 4.4869,
+     "rate_recruitment": 1.9115,
+     "rate_derecruitment": 2.064,
+     "rate_peak": 13.2599
+    },
+    {
+     "unit": 46,
+     "delta_f": -1.000298,
+     "pairs": 6,
+     "threshold_pct": 2.1938,
+     "derecruitment_threshold_pct": 3.4485,
+     "rate_recruitment": 7.1631,
+     "rate_derecruitment": 6.9191,
+     "rate_peak": 15.7542
+    },
+    {
+     "unit": 47,
+     "delta_f": 0.941579,
+     "pairs": 42,
+     "threshold_pct": 4.7933,
+     "derecruitment_threshold_pct": 4.2727,
+     "rate_recruitment": 2.0516,
+     "rate_derecruitment": 1.0131,
+     "rate_peak": 13.0632
+    },
+    {
+     "unit": 48,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.7789,
+     "derecruitment_threshold_pct": 2.6529,
+     "rate_recruitment": 6.92,
+     "rate_derecruitment": 8.3526,
+     "rate_peak": 16.6755
+    },
+    {
+     "unit": 49,
+     "delta_f": -0.44829,
+     "pairs": 45,
+     "threshold_pct": 5.1929,
+     "derecruitment_threshold_pct": 6.3485,
+     "rate_recruitment": 4.3786,
+     "rate_derecruitment": 6.7071,
+     "rate_peak": 13.3941
+    },
+    {
+     "unit": 50,
+     "delta_f": 0.510532,
+     "pairs": 38,
+     "threshold_pct": 3.7818,
+     "derecruitment_threshold_pct": 3.9432,
+     "rate_recruitment": 4.5714,
+     "rate_derecruitment": 1.0167,
+     "rate_peak": 13.861
+    },
+    {
+     "unit": 51,
+     "delta_f": -0.15783,
+     "pairs": 8,
+     "threshold_pct": 2.291,
+     "derecruitment_threshold_pct": 2.8263,
+     "rate_recruitment": 4.1158,
+     "rate_derecruitment": 4.9995,
+     "rate_peak": 15.5518
+    },
+    {
+     "unit": 52,
+     "delta_f": 0.47828,
+     "pairs": 2,
+     "threshold_pct": 1.5233,
+     "derecruitment_threshold_pct": 1.8372,
+     "rate_recruitment": 6.4772,
+     "rate_derecruitment": 6.5977,
+     "rate_peak": 16.6495
+    },
+    {
+     "unit": 53,
+     "delta_f": -1.229654,
+     "pairs": 78,
+     "threshold_pct": 10.2106,
+     "derecruitment_threshold_pct": 13.5438,
+     "rate_recruitment": -52.1087,
+     "rate_derecruitment": 4.8804,
+     "rate_peak": 9.1615
+    },
+    {
+     "unit": 54,
+     "delta_f": -0.075556,
+     "pairs": 12,
+     "threshold_pct": 2.6093,
+     "derecruitment_threshold_pct": 2.9514,
+     "rate_recruitment": 5.1111,
+     "rate_derecruitment": 5.4639,
+     "rate_peak": 15.8797
+    },
+    {
+     "unit": 55,
+     "delta_f": -0.104225,
+     "pairs": 46,
+     "threshold_pct": 5.8219,
+     "derecruitment_threshold_pct": 6.3876,
+     "rate_recruitment": 3.4621,
+     "rate_derecruitment": 3.3819,
+     "rate_peak": 13.1415
+    },
+    {
+     "unit": 56,
+     "delta_f": -2.441866,
+     "pairs": 42,
+     "threshold_pct": 4.2867,
+     "derecruitment_threshold_pct": 8.0712,
+     "rate_recruitment": -7.0107,
+     "rate_derecruitment": 6.8618,
+     "rate_peak": 12.6086
+    },
+    {
+     "unit": 57,
+     "delta_f": 0.755315,
+     "pairs": 40,
+     "threshold_pct": 3.8941,
+     "derecruitment_threshold_pct": 3.9766,
+     "rate_recruitment": 5.3226,
+     "rate_derecruitment": 3.5971,
+     "rate_peak": 14.7503
+    },
+    {
+     "unit": 58,
+     "delta_f": -0.056552,
+     "pairs": 49,
+     "threshold_pct": 6.0135,
+     "derecruitment_threshold_pct": 6.4106,
+     "rate_recruitment": 3.6226,
+     "rate_derecruitment": 5.7066,
+     "rate_peak": 13.0032
+    },
+    {
+     "unit": 59,
+     "delta_f": 0.036832,
+     "pairs": 74,
+     "threshold_pct": 12.9492,
+     "derecruitment_threshold_pct": 13.6117,
+     "rate_recruitment": -10.2631,
+     "rate_derecruitment": 4.7408,
+     "rate_peak": 8.4787
+    },
+    {
+     "unit": 60,
+     "delta_f": 0.534665,
+     "pairs": 67,
+     "threshold_pct": 8.9538,
+     "derecruitment_threshold_pct": 8.8826,
+     "rate_recruitment": 3.2094,
+     "rate_derecruitment": 3.3707,
+     "rate_peak": 11.4181
+    },
+    {
+     "unit": 61,
+     "delta_f": 1.265684,
+     "pairs": 79,
+     "threshold_pct": 11.4312,
+     "derecruitment_threshold_pct": 10.1044,
+     "rate_recruitment": -2.137,
+     "rate_derecruitment": 5.315,
+     "rate_peak": 10.0885
+    },
+    {
+     "unit": 62,
+     "delta_f": -0.192932,
+     "pairs": 42,
+     "threshold_pct": 4.4399,
+     "derecruitment_threshold_pct": 4.8066,
+     "rate_recruitment": 5.1461,
+     "rate_derecruitment": 6.0629,
+     "rate_peak": 14.577
+    },
+    {
+     "unit": 63,
+     "delta_f": -0.100506,
+     "pairs": 2,
+     "threshold_pct": 1.38,
+     "derecruitment_threshold_pct": 2.43,
+     "rate_recruitment": 4.8293,
+     "rate_derecruitment": 4.6147,
+     "rate_peak": 16.396
+    },
+    {
+     "unit": 64,
+     "delta_f": 0.008639,
+     "pairs": 64,
+     "threshold_pct": 8.0188,
+     "derecruitment_threshold_pct": 8.6589,
+     "rate_recruitment": 0.0767,
+     "rate_derecruitment": 2.4165,
+     "rate_peak": 11.6456
+    },
+    {
+     "unit": 65,
+     "delta_f": 0.314216,
+     "pairs": 44,
+     "threshold_pct": 5.0628,
+     "derecruitment_threshold_pct": 4.7991,
+     "rate_recruitment": 5.371,
+     "rate_derecruitment": 5.3222,
+     "rate_peak": 14.244
+    },
+    {
+     "unit": 66,
+     "delta_f": 1.269278,
+     "pairs": 69,
+     "threshold_pct": 9.6599,
+     "derecruitment_threshold_pct": 8.6733,
+     "rate_recruitment": 3.075,
+     "rate_derecruitment": 0.9597,
+     "rate_peak": 10.0736
+    },
+    {
+     "unit": 67,
+     "delta_f": 0.008723,
+     "pairs": 12,
+     "threshold_pct": 2.4689,
+     "derecruitment_threshold_pct": 2.8397,
+     "rate_recruitment": 5.1456,
+     "rate_derecruitment": 2.8054,
+     "rate_peak": 15.7719
+    },
+    {
+     "unit": 68,
+     "delta_f": -0.951467,
+     "pairs": 2,
+     "threshold_pct": 1.3857,
+     "derecruitment_threshold_pct": 3.2379,
+     "rate_recruitment": 3.3705,
+     "rate_derecruitment": 6.518,
+     "rate_peak": 16.0001
+    },
+    {
+     "unit": 69,
+     "delta_f": -0.119971,
+     "pairs": 42,
+     "threshold_pct": 4.1357,
+     "derecruitment_threshold_pct": 4.4907,
+     "rate_recruitment": 5.3419,
+     "rate_derecruitment": 3.3893,
+     "rate_peak": 14.475
+    },
+    {
+     "unit": 70,
+     "delta_f": -2.074058,
+     "pairs": 6,
+     "threshold_pct": 1.9371,
+     "derecruitment_threshold_pct": 4.3146,
+     "rate_recruitment": -2.2529,
+     "rate_derecruitment": 4.9341,
+     "rate_peak": 15.1632
+    },
+    {
+     "unit": 71,
+     "delta_f": -0.286134,
+     "pairs": 72,
+     "threshold_pct": 11.78,
+     "derecruitment_threshold_pct": 13.4556,
+     "rate_recruitment": 8.4406,
+     "rate_derecruitment": 1.9046,
+     "rate_peak": 8.6611
+    },
+    {
+     "unit": 72,
+     "delta_f": -0.034334,
+     "pairs": 64,
+     "threshold_pct": 7.7889,
+     "derecruitment_threshold_pct": 8.7675,
+     "rate_recruitment": 4.6014,
+     "rate_derecruitment": 2.6072,
+     "rate_peak": 12.6752
+    },
+    {
+     "unit": 73,
+     "delta_f": 0.676151,
+     "pairs": 61,
+     "threshold_pct": 7.8699,
+     "derecruitment_threshold_pct": 7.8107,
+     "rate_recruitment": 3.8619,
+     "rate_derecruitment": 1.2661,
+     "rate_peak": 11.986
+    },
+    {
+     "unit": 74,
+     "delta_f": -0.353343,
+     "pairs": 82,
+     "threshold_pct": 11.6584,
+     "derecruitment_threshold_pct": 13.5768,
+     "rate_recruitment": -1.982,
+     "rate_derecruitment": 2.5266,
+     "rate_peak": 9.1784
+    },
+    {
+     "unit": 75,
+     "delta_f": -0.432936,
+     "pairs": 14,
+     "threshold_pct": 13.6213,
+     "derecruitment_threshold_pct": 13.4577,
+     "rate_recruitment": -119.0073,
+     "rate_derecruitment": 0.6559,
+     "rate_peak": 7.0727
+    },
+    {
+     "unit": 76,
+     "delta_f": -0.984018,
+     "pairs": 44,
+     "threshold_pct": 5.2096,
+     "derecruitment_threshold_pct": 6.4118,
+     "rate_recruitment": 3.4948,
+     "rate_derecruitment": 4.9502,
+     "rate_peak": 13.9633
+    },
+    {
+     "unit": 77,
+     "delta_f": -0.470864,
+     "pairs": 78,
+     "threshold_pct": 10.0825,
+     "derecruitment_threshold_pct": 11.9755,
+     "rate_recruitment": 5.906,
+     "rate_derecruitment": 6.0683,
+     "rate_peak": 11.1766
+    },
+    {
+     "unit": 78,
+     "delta_f": 0.774952,
+     "pairs": 38,
+     "threshold_pct": 3.5589,
+     "derecruitment_threshold_pct": 3.4454,
+     "rate_recruitment": 7.8651,
+     "rate_derecruitment": 2.1257,
+     "rate_peak": 15.204
+    },
+    {
+     "unit": 79,
+     "delta_f": -0.938065,
+     "pairs": 46,
+     "threshold_pct": 5.9421,
+     "derecruitment_threshold_pct": 7.8617,
+     "rate_recruitment": 4.849,
+     "rate_derecruitment": 4.662,
+     "rate_peak": 13.4179
+    },
+    {
+     "unit": 80,
+     "delta_f": -0.084353,
+     "pairs": 58,
+     "threshold_pct": 6.7312,
+     "derecruitment_threshold_pct": 7.8642,
+     "rate_recruitment": 3.3233,
+     "rate_derecruitment": 6.7012,
+     "rate_peak": 12.9645
+    },
+    {
+     "unit": 82,
+     "delta_f": -0.37203,
+     "pairs": 75,
+     "threshold_pct": 9.6743,
+     "derecruitment_threshold_pct": 10.3709,
+     "rate_recruitment": 1.0008,
+     "rate_derecruitment": 2.3299,
+     "rate_peak": 10.1602
+    },
+    {
+     "unit": 83,
+     "delta_f": -0.321965,
+     "pairs": 78,
+     "threshold_pct": 10.1527,
+     "derecruitment_threshold_pct": 12.0533,
+     "rate_recruitment": 0.1065,
+     "rate_derecruitment": 3.692,
+     "rate_peak": 10.0464
+    },
+    {
+     "unit": 84,
+     "delta_f": 0.970408,
+     "pairs": 81,
+     "threshold_pct": 11.4404,
+     "derecruitment_threshold_pct": 10.4874,
+     "rate_recruitment": 5.8975,
+     "rate_derecruitment": 3.4398,
+     "rate_peak": 11.003
+    },
+    {
+     "unit": 86,
+     "delta_f": -0.898424,
+     "pairs": 77,
+     "threshold_pct": 11.9501,
+     "derecruitment_threshold_pct": 15.0203,
+     "rate_recruitment": 3.8196,
+     "rate_derecruitment": 4.0421,
+     "rate_peak": 8.9487
+    },
+    {
+     "unit": 87,
+     "delta_f": -1.004879,
+     "pairs": 42,
+     "threshold_pct": 4.6609,
+     "derecruitment_threshold_pct": 6.2396,
+     "rate_recruitment": 2.2088,
+     "rate_derecruitment": 6.3932,
+     "rate_peak": 14.7014
+    },
+    {
+     "unit": 90,
+     "delta_f": -0.232751,
+     "pairs": 44,
+     "threshold_pct": 5.2267,
+     "derecruitment_threshold_pct": 5.5172,
+     "rate_recruitment": 0.2734,
+     "rate_derecruitment": 4.6625,
+     "rate_peak": 14.1719
+    },
+    {
+     "unit": 91,
+     "delta_f": -0.640257,
+     "pairs": 67,
+     "threshold_pct": 8.8104,
+     "derecruitment_threshold_pct": 10.6863,
+     "rate_recruitment": -11.0418,
+     "rate_derecruitment": 1.7121,
+     "rate_peak": 10.7958
+    },
+    {
+     "unit": 92,
+     "delta_f": -0.641565,
+     "pairs": 61,
+     "threshold_pct": 7.4273,
+     "derecruitment_threshold_pct": 9.019,
+     "rate_recruitment": 3.7241,
+     "rate_derecruitment": 6.5604,
+     "rate_peak": 12.3346
+    },
+    {
+     "unit": 93,
+     "delta_f": -1.380159,
+     "pairs": 64,
+     "threshold_pct": 8.0214,
+     "derecruitment_threshold_pct": 10.4779,
+     "rate_recruitment": -6.2172,
+     "rate_derecruitment": 2.5986,
+     "rate_peak": 10.8438
+    },
+    {
+     "unit": 94,
+     "delta_f": 1.639558,
+     "pairs": 74,
+     "threshold_pct": 12.8321,
+     "derecruitment_threshold_pct": 10.6206,
+     "rate_recruitment": 2.8405,
+     "rate_derecruitment": 0.8767,
+     "rate_peak": 10.4767
+    },
+    {
+     "unit": 95,
+     "delta_f": 0.151781,
+     "pairs": 74,
+     "threshold_pct": 12.8438,
+     "derecruitment_threshold_pct": 12.7354,
+     "rate_recruitment": -5.5098,
+     "rate_derecruitment": 1.3744,
+     "rate_peak": 7.5016
+    },
+    {
+     "unit": 97,
+     "delta_f": -1.330418,
+     "pairs": 65,
+     "threshold_pct": 8.6908,
+     "derecruitment_threshold_pct": 10.4319,
+     "rate_recruitment": -16.775,
+     "rate_derecruitment": 3.1158,
+     "rate_peak": 10.7337
+    },
+    {
+     "unit": 99,
+     "delta_f": 0.986497,
+     "pairs": 49,
+     "threshold_pct": 14.1506,
+     "derecruitment_threshold_pct": 13.731,
+     "rate_recruitment": 3.1789,
+     "rate_derecruitment": 4.225,
+     "rate_peak": 8.3845
+    },
+    {
+     "unit": 101,
+     "delta_f": 0.015825,
+     "pairs": 65,
+     "threshold_pct": 8.6497,
+     "derecruitment_threshold_pct": 8.8947,
+     "rate_recruitment": 0.0952,
+     "rate_derecruitment": 3.2071,
+     "rate_peak": 12.1845
+    },
+    {
+     "unit": 102,
+     "delta_f": 0.402436,
+     "pairs": 42,
+     "threshold_pct": 4.3808,
+     "derecruitment_threshold_pct": 4.3137,
+     "rate_recruitment": 5.9912,
+     "rate_derecruitment": 2.6738,
+     "rate_peak": 15.6178
+    },
+    {
+     "unit": 104,
+     "delta_f": -0.128227,
+     "pairs": 59,
+     "threshold_pct": 13.5469,
+     "derecruitment_threshold_pct": 14.3489,
+     "rate_recruitment": -0.2735,
+     "rate_derecruitment": 3.9296,
+     "rate_peak": 9.2675
+    },
+    {
+     "unit": 105,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 11.218,
+     "derecruitment_threshold_pct": 15.0944,
+     "rate_recruitment": 105.1645,
+     "rate_derecruitment": 2.4135,
+     "rate_peak": 105.1645
+    },
+    {
+     "unit": 107,
+     "delta_f": -0.025785,
+     "pairs": 15,
+     "threshold_pct": 13.7226,
+     "derecruitment_threshold_pct": 13.5702,
+     "rate_recruitment": -28.6245,
+     "rate_derecruitment": 2.3667,
+     "rate_peak": 7.6641
+    },
+    {
+     "unit": 113,
+     "delta_f": -0.594437,
+     "pairs": 4,
+     "threshold_pct": 15.5902,
+     "derecruitment_threshold_pct": 14.9855,
+     "rate_recruitment": -56.2739,
+     "rate_derecruitment": 1.3191,
+     "rate_peak": 7.42
+    },
+    {
+     "unit": 114,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 12.8028,
+     "derecruitment_threshold_pct": 16.9183,
+     "rate_recruitment": 221.3188,
+     "rate_derecruitment": 1.8243,
+     "rate_peak": 221.3188
+    },
+    {
+     "unit": 116,
+     "delta_f": -0.306814,
+     "pairs": 63,
+     "threshold_pct": 7.7101,
+     "derecruitment_threshold_pct": 8.6617,
+     "rate_recruitment": 1.2007,
+     "rate_derecruitment": 1.8925,
+     "rate_peak": 12.7783
+    },
+    {
+     "unit": 118,
+     "delta_f": 0.096006,
+     "pairs": 83,
+     "threshold_pct": 11.2733,
+     "derecruitment_threshold_pct": 12.016,
+     "rate_recruitment": -2.1911,
+     "rate_derecruitment": 2.561,
+     "rate_peak": 10.264
+    },
+    {
+     "unit": 120,
+     "delta_f": -0.078804,
+     "pairs": 81,
+     "threshold_pct": 10.6314,
+     "derecruitment_threshold_pct": 11.8774,
+     "rate_recruitment": -2.3233,
+     "rate_derecruitment": 1.0019,
+     "rate_peak": 10.3174
+    },
+    {
+     "unit": 121,
+     "delta_f": -1.308225,
+     "pairs": 29,
+     "threshold_pct": 14.9691,
+     "derecruitment_threshold_pct": 17.2497,
+     "rate_recruitment": 7.2337,
+     "rate_derecruitment": 4.8978,
+     "rate_peak": 8.0966
+    },
+    {
+     "unit": 129,
+     "delta_f": -0.548272,
+     "pairs": 43,
+     "threshold_pct": 14.1347,
+     "derecruitment_threshold_pct": 15.5187,
+     "rate_recruitment": 3.3608,
+     "rate_derecruitment": 2.824,
+     "rate_peak": 9.67
+    },
+    {
+     "unit": 158,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 16.6085,
+     "derecruitment_threshold_pct": 18.3767,
+     "rate_recruitment": 16.319,
+     "rate_derecruitment": 4.8599,
+     "rate_peak": 16.319
+    }
+   ]
+  },
+  {
+   "seed": 5,
+   "torque_peak_pct": 19.0673,
+   "torque_peak_ms": 11521.2,
+   "torque_from_triangle_up_pct": [
+    -1.55,
+    0.021
+   ],
+   "torque_from_triangle_down_pct": [
+    -1.249,
+    0.903
+   ],
+   "units_fired": 109,
+   "units_10_spikes": 105,
+   "units_delta_f": 79,
+   "delta_f_median": -0.2375,
+   "units": [
+    {
+     "unit": 1,
+     "delta_f": -0.837085,
+     "pairs": 4,
+     "threshold_pct": 1.3493,
+     "derecruitment_threshold_pct": 3.4902,
+     "rate_recruitment": 5.7399,
+     "rate_derecruitment": 5.2216,
+     "rate_peak": 14.5372
+    },
+    {
+     "unit": 2,
+     "delta_f": 0.724975,
+     "pairs": 4,
+     "threshold_pct": 1.3356,
+     "derecruitment_threshold_pct": 1.3063,
+     "rate_recruitment": 6.927,
+     "rate_derecruitment": 5.3938,
+     "rate_peak": 15.1063
+    },
+    {
+     "unit": 3,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4319,
+     "derecruitment_threshold_pct": 1.4423,
+     "rate_recruitment": 8.6559,
+     "rate_derecruitment": 9.6174,
+     "rate_peak": 16.7998
+    },
+    {
+     "unit": 4,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.491,
+     "derecruitment_threshold_pct": 1.3739,
+     "rate_recruitment": 9.2369,
+     "rate_derecruitment": 7.5689,
+     "rate_peak": 16.33
+    },
+    {
+     "unit": 5,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.6406,
+     "derecruitment_threshold_pct": 1.2469,
+     "rate_recruitment": 7.7224,
+     "rate_derecruitment": 6.9485,
+     "rate_peak": 15.9236
+    },
+    {
+     "unit": 6,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.164,
+     "derecruitment_threshold_pct": 0.7409,
+     "rate_recruitment": 6.6989,
+     "rate_derecruitment": 7.8843,
+     "rate_peak": 16.698
+    },
+    {
+     "unit": 7,
+     "delta_f": -0.203198,
+     "pairs": 7,
+     "threshold_pct": 1.8255,
+     "derecruitment_threshold_pct": 3.0696,
+     "rate_recruitment": 3.7424,
+     "rate_derecruitment": 4.9641,
+     "rate_peak": 14.3633
+    },
+    {
+     "unit": 8,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0,
+     "derecruitment_threshold_pct": 0.2866,
+     "rate_recruitment": 9.9714,
+     "rate_derecruitment": 10.5549,
+     "rate_peak": 19.0132
+    },
+    {
+     "unit": 9,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0279,
+     "derecruitment_threshold_pct": 0.429,
+     "rate_recruitment": 8.131,
+     "rate_derecruitment": 9.0893,
+     "rate_peak": 18.2634
+    },
+    {
+     "unit": 10,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.3511,
+     "derecruitment_threshold_pct": 0.923,
+     "rate_recruitment": 8.1747,
+     "rate_derecruitment": 7.5925,
+     "rate_peak": 16.523
+    },
+    {
+     "unit": 11,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0072,
+     "derecruitment_threshold_pct": 0.2034,
+     "rate_recruitment": 9.5401,
+     "rate_derecruitment": 9.3964,
+     "rate_peak": 19.0425
+    },
+    {
+     "unit": 12,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.1309,
+     "derecruitment_threshold_pct": 0.6075,
+     "rate_recruitment": 8.223,
+     "rate_derecruitment": 7.1082,
+     "rate_peak": 17.3098
+    },
+    {
+     "unit": 13,
+     "delta_f": 0.264391,
+     "pairs": 2,
+     "threshold_pct": 1.1196,
+     "derecruitment_threshold_pct": 2.2478,
+     "rate_recruitment": 7.4869,
+     "rate_derecruitment": 7.0917,
+     "rate_peak": 15.6253
+    },
+    {
+     "unit": 14,
+     "delta_f": -0.045245,
+     "pairs": 4,
+     "threshold_pct": 1.3239,
+     "derecruitment_threshold_pct": 2.5108,
+     "rate_recruitment": 8.1208,
+     "rate_derecruitment": 8.2156,
+     "rate_peak": 15.9423
+    },
+    {
+     "unit": 15,
+     "delta_f": -0.420367,
+     "pairs": 5,
+     "threshold_pct": 1.6551,
+     "derecruitment_threshold_pct": 3.0698,
+     "rate_recruitment": 4.6126,
+     "rate_derecruitment": 6.406,
+     "rate_peak": 14.6487
+    },
+    {
+     "unit": 16,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.1703,
+     "derecruitment_threshold_pct": 0.5464,
+     "rate_recruitment": 9.8933,
+     "rate_derecruitment": 9.1673,
+     "rate_peak": 18.1124
+    },
+    {
+     "unit": 17,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0876,
+     "derecruitment_threshold_pct": 0.6022,
+     "rate_recruitment": 7.7606,
+     "rate_derecruitment": 8.8028,
+     "rate_peak": 17.6076
+    },
+    {
+     "unit": 18,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.0329,
+     "derecruitment_threshold_pct": 0.7486,
+     "rate_recruitment": 6.7217,
+     "rate_derecruitment": 8.5741,
+     "rate_peak": 17.32
+    },
+    {
+     "unit": 19,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.1316,
+     "derecruitment_threshold_pct": 0.4189,
+     "rate_recruitment": 8.6116,
+     "rate_derecruitment": 7.6556,
+     "rate_peak": 17.6699
+    },
+    {
+     "unit": 20,
+     "delta_f": 0.73169,
+     "pairs": 38,
+     "threshold_pct": 4.3578,
+     "derecruitment_threshold_pct": 4.4602,
+     "rate_recruitment": 2.1505,
+     "rate_derecruitment": 2.5077,
+     "rate_peak": 13.3725
+    },
+    {
+     "unit": 21,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.3893,
+     "derecruitment_threshold_pct": 0.8104,
+     "rate_recruitment": 8.0205,
+     "rate_derecruitment": 7.4946,
+     "rate_peak": 16.7592
+    },
+    {
+     "unit": 22,
+     "delta_f": 0.108261,
+     "pairs": 5,
+     "threshold_pct": 1.5432,
+     "derecruitment_threshold_pct": 2.5086,
+     "rate_recruitment": 6.3937,
+     "rate_derecruitment": 5.8459,
+     "rate_peak": 15.0608
+    },
+    {
+     "unit": 23,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2781,
+     "derecruitment_threshold_pct": 0.6196,
+     "rate_recruitment": 9.0935,
+     "rate_derecruitment": 7.717,
+     "rate_peak": 17.5314
+    },
+    {
+     "unit": 24,
+     "delta_f": -0.794621,
+     "pairs": 9,
+     "threshold_pct": 2.6966,
+     "derecruitment_threshold_pct": 4.4053,
+     "rate_recruitment": 5.8658,
+     "rate_derecruitment": 4.7386,
+     "rate_peak": 14.2445
+    },
+    {
+     "unit": 25,
+     "delta_f": -0.638965,
+     "pairs": 9,
+     "threshold_pct": 2.7078,
+     "derecruitment_threshold_pct": 4.1878,
+     "rate_recruitment": 6.0926,
+     "rate_derecruitment": 5.034,
+     "rate_peak": 14.6449
+    },
+    {
+     "unit": 26,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.8387,
+     "derecruitment_threshold_pct": 1.1936,
+     "rate_recruitment": 7.1253,
+     "rate_derecruitment": 6.0793,
+     "rate_peak": 16.0965
+    },
+    {
+     "unit": 27,
+     "delta_f": -0.237459,
+     "pairs": 37,
+     "threshold_pct": 4.287,
+     "derecruitment_threshold_pct": 5.1011,
+     "rate_recruitment": 5.5567,
+     "rate_derecruitment": 3.3967,
+     "rate_peak": 13.6373
+    },
+    {
+     "unit": 28,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.5215,
+     "derecruitment_threshold_pct": 0.917,
+     "rate_recruitment": 8.4774,
+     "rate_derecruitment": 7.2727,
+     "rate_peak": 16.6429
+    },
+    {
+     "unit": 29,
+     "delta_f": 0.168563,
+     "pairs": 49,
+     "threshold_pct": 5.1138,
+     "derecruitment_threshold_pct": 5.7085,
+     "rate_recruitment": 4.7746,
+     "rate_derecruitment": 4.4791,
+     "rate_peak": 13.1594
+    },
+    {
+     "unit": 30,
+     "delta_f": 1.184445,
+     "pairs": 20,
+     "threshold_pct": 3.6119,
+     "derecruitment_threshold_pct": 3.0681,
+     "rate_recruitment": 5.7974,
+     "rate_derecruitment": 1.3502,
+     "rate_peak": 14.2971
+    },
+    {
+     "unit": 31,
+     "delta_f": -0.762131,
+     "pairs": 4,
+     "threshold_pct": 1.3491,
+     "derecruitment_threshold_pct": 3.2864,
+     "rate_recruitment": 4.4104,
+     "rate_derecruitment": 8.3692,
+     "rate_peak": 15.7451
+    },
+    {
+     "unit": 32,
+     "delta_f": -0.725426,
+     "pairs": 11,
+     "threshold_pct": 3.0234,
+     "derecruitment_threshold_pct": 4.4415,
+     "rate_recruitment": 4.0093,
+     "rate_derecruitment": 6.9849,
+     "rate_peak": 14.8917
+    },
+    {
+     "unit": 33,
+     "delta_f": -0.163274,
+     "pairs": 5,
+     "threshold_pct": 1.5432,
+     "derecruitment_threshold_pct": 2.7234,
+     "rate_recruitment": 5.2821,
+     "rate_derecruitment": 5.9305,
+     "rate_peak": 15.406
+    },
+    {
+     "unit": 34,
+     "delta_f": -0.994551,
+     "pairs": 5,
+     "threshold_pct": 1.6375,
+     "derecruitment_threshold_pct": 3.6384,
+     "rate_recruitment": 2.7948,
+     "rate_derecruitment": 5.4739,
+     "rate_peak": 14.9156
+    },
+    {
+     "unit": 35,
+     "delta_f": -1.022742,
+     "pairs": 9,
+     "threshold_pct": 2.7152,
+     "derecruitment_threshold_pct": 4.4736,
+     "rate_recruitment": 4.7128,
+     "rate_derecruitment": 3.9617,
+     "rate_peak": 14.411
+    },
+    {
+     "unit": 36,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.2657,
+     "derecruitment_threshold_pct": 1.7325,
+     "rate_recruitment": 6.8099,
+     "rate_derecruitment": 7.4479,
+     "rate_peak": 16.9249
+    },
+    {
+     "unit": 37,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.4797,
+     "derecruitment_threshold_pct": 2.5102,
+     "rate_recruitment": 6.9074,
+     "rate_derecruitment": 8.7966,
+     "rate_peak": 16.6338
+    },
+    {
+     "unit": 38,
+     "delta_f": 0.537153,
+     "pairs": 9,
+     "threshold_pct": 2.0192,
+     "derecruitment_threshold_pct": 2.4765,
+     "rate_recruitment": 3.9466,
+     "rate_derecruitment": 3.4634,
+     "rate_peak": 14.9177
+    },
+    {
+     "unit": 39,
+     "delta_f": -0.58958,
+     "pairs": 80,
+     "threshold_pct": 11.3976,
+     "derecruitment_threshold_pct": 12.3178,
+     "rate_recruitment": 4.0412,
+     "rate_derecruitment": 2.6219,
+     "rate_peak": 9.9596
+    },
+    {
+     "unit": 40,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.827,
+     "derecruitment_threshold_pct": 1.7917,
+     "rate_recruitment": 8.779,
+     "rate_derecruitment": 6.401,
+     "rate_peak": 16.8853
+    },
+    {
+     "unit": 41,
+     "delta_f": 2.025786,
+     "pairs": 57,
+     "threshold_pct": 7.7233,
+     "derecruitment_threshold_pct": 5.6763,
+     "rate_recruitment": 7.4328,
+     "rate_derecruitment": 2.5146,
+     "rate_peak": 12.9485
+    },
+    {
+     "unit": 42,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.5101,
+     "derecruitment_threshold_pct": 1.7391,
+     "rate_recruitment": 7.7987,
+     "rate_derecruitment": 6.4029,
+     "rate_peak": 16.8331
+    },
+    {
+     "unit": 43,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.7149,
+     "derecruitment_threshold_pct": 1.8357,
+     "rate_recruitment": 6.8652,
+     "rate_derecruitment": 6.9329,
+     "rate_peak": 16.7024
+    },
+    {
+     "unit": 44,
+     "delta_f": -0.206802,
+     "pairs": 5,
+     "threshold_pct": 1.8164,
+     "derecruitment_threshold_pct": 3.0677,
+     "rate_recruitment": 4.1641,
+     "rate_derecruitment": 4.1339,
+     "rate_peak": 15.4463
+    },
+    {
+     "unit": 45,
+     "delta_f": -0.957277,
+     "pairs": 13,
+     "threshold_pct": 3.3209,
+     "derecruitment_threshold_pct": 4.5778,
+     "rate_recruitment": 2.9019,
+     "rate_derecruitment": 6.0329,
+     "rate_peak": 14.814
+    },
+    {
+     "unit": 46,
+     "delta_f": 1.134795,
+     "pairs": 54,
+     "threshold_pct": 6.4994,
+     "derecruitment_threshold_pct": 5.7248,
+     "rate_recruitment": 5.9085,
+     "rate_derecruitment": 4.4213,
+     "rate_peak": 13.4658
+    },
+    {
+     "unit": 47,
+     "delta_f": 0.284292,
+     "pairs": 51,
+     "threshold_pct": 5.31,
+     "derecruitment_threshold_pct": 5.9271,
+     "rate_recruitment": 5.1981,
+     "rate_derecruitment": 4.2832,
+     "rate_peak": 13.6662
+    },
+    {
+     "unit": 48,
+     "delta_f": 0.012155,
+     "pairs": 2,
+     "threshold_pct": 1.1251,
+     "derecruitment_threshold_pct": 2.4759,
+     "rate_recruitment": 4.9948,
+     "rate_derecruitment": 6.2324,
+     "rate_peak": 16.0708
+    },
+    {
+     "unit": 49,
+     "delta_f": -0.501893,
+     "pairs": 35,
+     "threshold_pct": 4.1975,
+     "derecruitment_threshold_pct": 5.2639,
+     "rate_recruitment": 6.304,
+     "rate_derecruitment": 4.537,
+     "rate_peak": 14.0046
+    },
+    {
+     "unit": 50,
+     "delta_f": -0.392425,
+     "pairs": 52,
+     "threshold_pct": 6.4493,
+     "derecruitment_threshold_pct": 7.2286,
+     "rate_recruitment": 3.8462,
+     "rate_derecruitment": 4.1715,
+     "rate_peak": 13.0425
+    },
+    {
+     "unit": 51,
+     "delta_f": -0.858304,
+     "pairs": 52,
+     "threshold_pct": 5.3304,
+     "derecruitment_threshold_pct": 7.4895,
+     "rate_recruitment": 4.3342,
+     "rate_derecruitment": 4.7215,
+     "rate_peak": 12.7787
+    },
+    {
+     "unit": 52,
+     "delta_f": -0.277719,
+     "pairs": 68,
+     "threshold_pct": 8.6932,
+     "derecruitment_threshold_pct": 9.3047,
+     "rate_recruitment": 3.597,
+     "rate_derecruitment": 2.7567,
+     "rate_peak": 11.421
+    },
+    {
+     "unit": 53,
+     "delta_f": -0.291543,
+     "pairs": 52,
+     "threshold_pct": 6.4331,
+     "derecruitment_threshold_pct": 7.2918,
+     "rate_recruitment": 5.5775,
+     "rate_derecruitment": 5.6875,
+     "rate_peak": 13.3223
+    },
+    {
+     "unit": 54,
+     "delta_f": -1.083264,
+     "pairs": 9,
+     "threshold_pct": 2.0087,
+     "derecruitment_threshold_pct": 4.4424,
+     "rate_recruitment": 4.4576,
+     "rate_derecruitment": 5.0911,
+     "rate_peak": 15.2872
+    },
+    {
+     "unit": 55,
+     "delta_f": 0.850401,
+     "pairs": 73,
+     "threshold_pct": 9.9175,
+     "derecruitment_threshold_pct": 9.4033,
+     "rate_recruitment": 3.9797,
+     "rate_derecruitment": 1.6275,
+     "rate_peak": 11.4563
+    },
+    {
+     "unit": 56,
+     "delta_f": -0.229274,
+     "pairs": 11,
+     "threshold_pct": 2.8476,
+     "derecruitment_threshold_pct": 3.621,
+     "rate_recruitment": 4.3206,
+     "rate_derecruitment": 6.1817,
+     "rate_peak": 15.5009
+    },
+    {
+     "unit": 57,
+     "delta_f": 0.98016,
+     "pairs": 1,
+     "threshold_pct": 16.7648,
+     "derecruitment_threshold_pct": 15.6944,
+     "rate_recruitment": -14.688,
+     "rate_derecruitment": 1.2979,
+     "rate_peak": 7.3877
+    },
+    {
+     "unit": 58,
+     "delta_f": 0.917837,
+     "pairs": 49,
+     "threshold_pct": 4.8891,
+     "derecruitment_threshold_pct": 4.8408,
+     "rate_recruitment": 6.055,
+     "rate_derecruitment": 3.0881,
+     "rate_peak": 14.305
+    },
+    {
+     "unit": 59,
+     "delta_f": -0.310983,
+     "pairs": 4,
+     "threshold_pct": 1.3288,
+     "derecruitment_threshold_pct": 2.7217,
+     "rate_recruitment": 6.0526,
+     "rate_derecruitment": 7.4733,
+     "rate_peak": 16.7436
+    },
+    {
+     "unit": 60,
+     "delta_f": -0.119328,
+     "pairs": 8,
+     "threshold_pct": 1.8444,
+     "derecruitment_threshold_pct": 3.0693,
+     "rate_recruitment": 6.7866,
+     "rate_derecruitment": 6.6616,
+     "rate_peak": 16.2266
+    },
+    {
+     "unit": 61,
+     "delta_f": -1.621312,
+     "pairs": 74,
+     "threshold_pct": 9.8455,
+     "derecruitment_threshold_pct": 14.0214,
+     "rate_recruitment": 7.3403,
+     "rate_derecruitment": 4.7884,
+     "rate_peak": 10.0983
+    },
+    {
+     "unit": 62,
+     "delta_f": -0.327469,
+     "pairs": 49,
+     "threshold_pct": 5.0835,
+     "derecruitment_threshold_pct": 6.5537,
+     "rate_recruitment": 3.2974,
+     "rate_derecruitment": 6.0606,
+     "rate_peak": 14.4717
+    },
+    {
+     "unit": 63,
+     "delta_f": -0.360898,
+     "pairs": 51,
+     "threshold_pct": 5.2831,
+     "derecruitment_threshold_pct": 6.9441,
+     "rate_recruitment": 3.2912,
+     "rate_derecruitment": 3.7977,
+     "rate_peak": 13.7401
+    },
+    {
+     "unit": 64,
+     "delta_f": -0.293406,
+     "pairs": 52,
+     "threshold_pct": 5.6584,
+     "derecruitment_threshold_pct": 6.9119,
+     "rate_recruitment": 3.4692,
+     "rate_derecruitment": 2.5346,
+     "rate_peak": 13.146
+    },
+    {
+     "unit": 65,
+     "delta_f": -0.596137,
+     "pairs": 52,
+     "threshold_pct": 5.6197,
+     "derecruitment_threshold_pct": 7.2744,
+     "rate_recruitment": 3.0791,
+     "rate_derecruitment": 5.1884,
+     "rate_peak": 13.5274
+    },
+    {
+     "unit": 66,
+     "delta_f": 1.317599,
+     "pairs": 36,
+     "threshold_pct": 15.8671,
+     "derecruitment_threshold_pct": 14.6994,
+     "rate_recruitment": 2.8306,
+     "rate_derecruitment": 2.5292,
+     "rate_peak": 5.9196
+    },
+    {
+     "unit": 67,
+     "delta_f": -0.441688,
+     "pairs": 9,
+     "threshold_pct": 2.2759,
+     "derecruitment_threshold_pct": 3.5703,
+     "rate_recruitment": 6.9668,
+     "rate_derecruitment": 5.9023,
+     "rate_peak": 16.3851
+    },
+    {
+     "unit": 68,
+     "delta_f": -0.815383,
+     "pairs": 21,
+     "threshold_pct": 3.6704,
+     "derecruitment_threshold_pct": 5.1031,
+     "rate_recruitment": 1.291,
+     "rate_derecruitment": 3.925,
+     "rate_peak": 14.3973
+    },
+    {
+     "unit": 69,
+     "delta_f": 0.590792,
+     "pairs": 9,
+     "threshold_pct": 2.2043,
+     "derecruitment_threshold_pct": 2.4784,
+     "rate_recruitment": 7.3428,
+     "rate_derecruitment": 4.1911,
+     "rate_peak": 16.3551
+    },
+    {
+     "unit": 70,
+     "delta_f": -0.375843,
+     "pairs": 79,
+     "threshold_pct": 10.9861,
+     "derecruitment_threshold_pct": 12.2598,
+     "rate_recruitment": -5.7467,
+     "rate_derecruitment": 7.1143,
+     "rate_peak": 10.6118
+    },
+    {
+     "unit": 71,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 14.3324,
+     "derecruitment_threshold_pct": 15.6326,
+     "rate_recruitment": 12.6041,
+     "rate_derecruitment": 1.4418,
+     "rate_peak": 12.6041
+    },
+    {
+     "unit": 72,
+     "delta_f": -0.080609,
+     "pairs": 79,
+     "threshold_pct": 11.1917,
+     "derecruitment_threshold_pct": 11.5047,
+     "rate_recruitment": 0.6732,
+     "rate_derecruitment": 1.4624,
+     "rate_peak": 10.4636
+    },
+    {
+     "unit": 73,
+     "delta_f": -0.590526,
+     "pairs": 55,
+     "threshold_pct": 6.6061,
+     "derecruitment_threshold_pct": 8.4057,
+     "rate_recruitment": 6.655,
+     "rate_derecruitment": 4.8327,
+     "rate_peak": 13.4885
+    },
+    {
+     "unit": 74,
+     "delta_f": 0.913656,
+     "pairs": 74,
+     "threshold_pct": 10.4148,
+     "derecruitment_threshold_pct": 9.7197,
+     "rate_recruitment": 2.7829,
+     "rate_derecruitment": 4.2427,
+     "rate_peak": 11.5847
+    },
+    {
+     "unit": 75,
+     "delta_f": -0.009525,
+     "pairs": 13,
+     "threshold_pct": 3.273,
+     "derecruitment_threshold_pct": 3.5502,
+     "rate_recruitment": 3.7193,
+     "rate_derecruitment": 3.9521,
+     "rate_peak": 15.9375
+    },
+    {
+     "unit": 76,
+     "delta_f": 0.079487,
+     "pairs": 5,
+     "threshold_pct": 1.5438,
+     "derecruitment_threshold_pct": 2.4903,
+     "rate_recruitment": 7.7855,
+     "rate_derecruitment": 5.1592,
+     "rate_peak": 16.8144
+    },
+    {
+     "unit": 77,
+     "delta_f": 0.632474,
+     "pairs": 69,
+     "threshold_pct": 9.2671,
+     "derecruitment_threshold_pct": 8.4053,
+     "rate_recruitment": 3.1732,
+     "rate_derecruitment": 0.3132,
+     "rate_peak": 11.4646
+    },
+    {
+     "unit": 78,
+     "delta_f": -0.459025,
+     "pairs": 73,
+     "threshold_pct": 9.4884,
+     "derecruitment_threshold_pct": 10.7364,
+     "rate_recruitment": -0.9608,
+     "rate_derecruitment": 3.1666,
+     "rate_peak": 12.0542
+    },
+    {
+     "unit": 79,
+     "delta_f": -2.760553,
+     "pairs": 68,
+     "threshold_pct": 8.9348,
+     "derecruitment_threshold_pct": 14.3181,
+     "rate_recruitment": -85.3738,
+     "rate_derecruitment": 7.195,
+     "rate_peak": 10.788
+    },
+    {
+     "unit": 80,
+     "delta_f": -0.630631,
+     "pairs": 57,
+     "threshold_pct": 8.0792,
+     "derecruitment_threshold_pct": 8.4343,
+     "rate_recruitment": 1.3944,
+     "rate_derecruitment": 4.4084,
+     "rate_peak": 12.4985
+    },
+    {
+     "unit": 81,
+     "delta_f": 0.217661,
+     "pairs": 47,
+     "threshold_pct": 4.6853,
+     "derecruitment_threshold_pct": 5.1042,
+     "rate_recruitment": 6.2691,
+     "rate_derecruitment": 5.6938,
+     "rate_peak": 15.1823
+    },
+    {
+     "unit": 82,
+     "delta_f": 1.012352,
+     "pairs": 82,
+     "threshold_pct": 11.2542,
+     "derecruitment_threshold_pct": 10.7406,
+     "rate_recruitment": 6.6647,
+     "rate_derecruitment": 1.8381,
+     "rate_peak": 10.9083
+    },
+    {
+     "unit": 83,
+     "delta_f": -0.654607,
+     "pairs": 52,
+     "threshold_pct": 6.1327,
+     "derecruitment_threshold_pct": 7.5988,
+     "rate_recruitment": 5.9325,
+     "rate_derecruitment": 7.6005,
+     "rate_peak": 14.2169
+    },
+    {
+     "unit": 84,
+     "delta_f": -0.111281,
+     "pairs": 52,
+     "threshold_pct": 6.1661,
+     "derecruitment_threshold_pct": 6.9097,
+     "rate_recruitment": 4.077,
+     "rate_derecruitment": 3.937,
+     "rate_peak": 13.9798
+    },
+    {
+     "unit": 85,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 15.4342,
+     "derecruitment_threshold_pct": 17.4389,
+     "rate_recruitment": 52.8839,
+     "rate_derecruitment": 2.5104,
+     "rate_peak": 52.8839
+    },
+    {
+     "unit": 86,
+     "delta_f": -0.885383,
+     "pairs": 68,
+     "threshold_pct": 8.2386,
+     "derecruitment_threshold_pct": 9.9968,
+     "rate_recruitment": 5.8995,
+     "rate_derecruitment": 1.4264,
+     "rate_peak": 12.6612
+    },
+    {
+     "unit": 87,
+     "delta_f": -0.609412,
+     "pairs": 57,
+     "threshold_pct": 7.5468,
+     "derecruitment_threshold_pct": 8.2728,
+     "rate_recruitment": 1.9218,
+     "rate_derecruitment": 2.8126,
+     "rate_peak": 12.8694
+    },
+    {
+     "unit": 90,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 0.8652,
+     "derecruitment_threshold_pct": 2.6823,
+     "rate_recruitment": 3.793,
+     "rate_derecruitment": 6.8936,
+     "rate_peak": 17.3863
+    },
+    {
+     "unit": 92,
+     "delta_f": 0.866149,
+     "pairs": 80,
+     "threshold_pct": 10.6402,
+     "derecruitment_threshold_pct": 10.8821,
+     "rate_recruitment": 0.9675,
+     "rate_derecruitment": 1.6144,
+     "rate_peak": 10.3667
+    },
+    {
+     "unit": 93,
+     "delta_f": -1.432191,
+     "pairs": 23,
+     "threshold_pct": 4.0367,
+     "derecruitment_threshold_pct": 5.9879,
+     "rate_recruitment": -0.8629,
+     "rate_derecruitment": 5.0919,
+     "rate_peak": 14.968
+    },
+    {
+     "unit": 94,
+     "delta_f": 1.185192,
+     "pairs": 82,
+     "threshold_pct": 11.5266,
+     "derecruitment_threshold_pct": 10.9312,
+     "rate_recruitment": 7.1024,
+     "rate_derecruitment": 0.3264,
+     "rate_peak": 10.4078
+    },
+    {
+     "unit": 96,
+     "delta_f": -0.399485,
+     "pairs": 68,
+     "threshold_pct": 9.0247,
+     "derecruitment_threshold_pct": 9.667,
+     "rate_recruitment": 1.029,
+     "rate_derecruitment": 2.7221,
+     "rate_peak": 12.4174
+    },
+    {
+     "unit": 98,
+     "delta_f": 1.853899,
+     "pairs": 28,
+     "threshold_pct": 16.0251,
+     "derecruitment_threshold_pct": 15.2245,
+     "rate_recruitment": 7.1387,
+     "rate_derecruitment": 1.381,
+     "rate_peak": 8.3532
+    },
+    {
+     "unit": 99,
+     "delta_f": 0.143236,
+     "pairs": 73,
+     "threshold_pct": 13.9443,
+     "derecruitment_threshold_pct": 14.3667,
+     "rate_recruitment": -6.7128,
+     "rate_derecruitment": 4.8502,
+     "rate_peak": 6.9315
+    },
+    {
+     "unit": 101,
+     "delta_f": -0.653319,
+     "pairs": 86,
+     "threshold_pct": 11.9787,
+     "derecruitment_threshold_pct": 14.258,
+     "rate_recruitment": 6.4491,
+     "rate_derecruitment": 4.8304,
+     "rate_peak": 9.8384
+    },
+    {
+     "unit": 104,
+     "delta_f": 0.117063,
+     "pairs": 77,
+     "threshold_pct": 10.2013,
+     "derecruitment_threshold_pct": 10.9215,
+     "rate_recruitment": 1.8111,
+     "rate_derecruitment": 2.7888,
+     "rate_peak": 12.0656
+    },
+    {
+     "unit": 107,
+     "delta_f": -1.43401,
+     "pairs": 72,
+     "threshold_pct": 8.9992,
+     "derecruitment_threshold_pct": 12.0528,
+     "rate_recruitment": 6.506,
+     "rate_derecruitment": 6.7785,
+     "rate_peak": 12.2585
+    },
+    {
+     "unit": 108,
+     "delta_f": -0.161861,
+     "pairs": 77,
+     "threshold_pct": 10.1819,
+     "derecruitment_threshold_pct": 10.8509,
+     "rate_recruitment": 0.8237,
+     "rate_derecruitment": 0.8152,
+     "rate_peak": 11.4691
+    },
+    {
+     "unit": 110,
+     "delta_f": 0.623364,
+     "pairs": 49,
+     "threshold_pct": 14.8485,
+     "derecruitment_threshold_pct": 15.2245,
+     "rate_recruitment": 6.1126,
+     "rate_derecruitment": 5.2449,
+     "rate_peak": 9.4887
+    },
+    {
+     "unit": 112,
+     "delta_f": -1.191136,
+     "pairs": 68,
+     "threshold_pct": 8.3679,
+     "derecruitment_threshold_pct": 10.7333,
+     "rate_recruitment": -14.5041,
+     "rate_derecruitment": 6.6075,
+     "rate_peak": 13.2054
+    },
+    {
+     "unit": 116,
+     "delta_f": -1.854452,
+     "pairs": 56,
+     "threshold_pct": 7.4182,
+     "derecruitment_threshold_pct": 10.2189,
+     "rate_recruitment": -8.6937,
+     "rate_derecruitment": 5.5274,
+     "rate_peak": 13.2413
+    },
+    {
+     "unit": 117,
+     "delta_f": -1.181971,
+     "pairs": 84,
+     "threshold_pct": 14.0714,
+     "derecruitment_threshold_pct": 17.4393,
+     "rate_recruitment": -52.8087,
+     "rate_derecruitment": 5.8387,
+     "rate_peak": 8.0285
+    },
+    {
+     "unit": 121,
+     "delta_f": -0.188144,
+     "pairs": 84,
+     "threshold_pct": 14.6534,
+     "derecruitment_threshold_pct": 15.3546,
+     "rate_recruitment": 4.3612,
+     "rate_derecruitment": 3.0642,
+     "rate_peak": 10.2478
+    },
+    {
+     "unit": 124,
+     "delta_f": null,
+     "pairs": 0,
+     "threshold_pct": 16.2242,
+     "derecruitment_threshold_pct": 15.7714,
+     "rate_recruitment": 226.3387,
+     "rate_derecruitment": 0.8849,
+     "rate_peak": 226.3387
+    },
+    {
+     "unit": 133,
+     "delta_f": 0.022925,
+     "pairs": 84,
+     "threshold_pct": 12.4701,
+     "derecruitment_threshold_pct": 13.7211,
+     "rate_recruitment": 4.5935,
+     "rate_derecruitment": 5.4918,
+     "rate_peak": 10.8458
+    }
+   ]
+  }
+ ]
+}

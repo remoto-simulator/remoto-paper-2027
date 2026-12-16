@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9VDFMMHXDCV95XWBMQ8XAFP",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Triangular contraction of the tibialis anterior",
+  "scenarioSha256" : "6352160a399a09f21af4bf3f294295b6da4fdcb3e00f04f9a45a6d2fda043911",
+  "seed" : 5,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-14T23:16:25.361460800Z",
+  "startedAt" : "2026-12-14T23:16:25.361460800Z",
+  "finishedAt" : "2026-12-14T23:17:54.939348800Z",
+  "error" : null,
+  "pinned" : false
+}
