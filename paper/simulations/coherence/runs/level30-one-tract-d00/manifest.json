@@ -1,0 +1,15 @@
+{
+  "runId" : "01M9VGVQWXG2CYCS7XRHQ9EYTM",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "Force variability - 30% MVC command of 2013",
+  "scenarioSha256" : "f827cf940cffd1d336a05dec5837f9d31e78ab8f700c10b17d5ca33b763a291a",
+  "seed" : 1,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1-gam1-ap1-trc1-gnp1-rate1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-15T00:15:27.687813300Z",
+  "startedAt" : "2026-12-15T00:15:27.687813300Z",
+  "finishedAt" : "2026-12-15T00:18:01.473488Z",
+  "error" : null,
+  "pinned" : false
+}

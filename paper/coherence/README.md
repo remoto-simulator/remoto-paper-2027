@@ -19,14 +19,19 @@ and the coherence table. Everything here was measured on 2026-12-14. The study i
 | `results_coherence_seeds.csv` | One row per run of the five conditions with four seeds |
 | `results_coherence.csv` | One row per condition (the people and the nine runs of seed 1), with more columns than the table: coherence with all the units, rates, coefficients of variation, number of cases, engine, seed and hash of each run |
 | `fig_coherence.js` | Generates `Fig7` (SVG and HTML) from `coherence.json`, with the library `../scripts/svg.js` of the other figures; with `coherence_seeds.json` as a third argument, panels e and f give the mean across the seeds and panel e also shows each seed |
+| `levels_data.py` | Measures the people by level of force (the raw files of Hug et al. at 10, 30 and 50% MVC in isometric plantar flexion, 17 subjects) and the 12 `level*` runs (the published scenario with the 2013 command of the level, seeds 1 to 4) with the same measure, and writes `coherence_levels.json` |
+| `coherence_levels.json` | The output of `levels_data.py`: `human` (each contraction: window, force, units, coherence within and between muscles, spectrum from 0 to 60 Hz), `human_summary` (medians by level), `model` (each run) and `model_summary` (the mean and range of the four seeds) |
+| `levels_tables.py` | Writes, from `coherence_levels.json`, `results_coherence_levels.csv` (by level and muscle), `results_coherence_levels_between.csv` (by level and pair of muscles) and a LaTeX table (standard library only) |
+| `results_coherence_levels.csv`, `results_coherence_levels_between.csv` | The outputs of `levels_tables.py` |
 
 The figure is 174 x 120.5 mm (116 mm without the seeds), like the other double-width figures of the paper. In the paper it is
 drawn into `paper/figures`, which is not part of this repository: regenerate it into a folder of
 your choice (see below). The manuscript text, its bibliography and the LaTeX table that `tables.py`
 writes (`table_coherence.tex`) are not part of this repository.
 
-The 24 runs (the nine conditions with seed 1, and five of them also with seeds 2, 3 and 4; scenarios, manifests, hashes of all the outputs and the outputs that the analysis
-reads) are in `../simulations/coherence/`, with the `README.md` there.
+The 36 runs (the nine conditions with seed 1, five of them also with seeds 2, 3 and 4, and the
+three levels of force with seeds 1 to 4; scenarios, manifests, hashes of all the outputs and the
+outputs that the analysis reads) are in `../simulations/coherence/`, with the `README.md` there.
 
 ## What the material shows
 
@@ -62,6 +67,29 @@ seed 1.
   0.04; those of the people, at 8 to 10/s with 0.14 to 0.21. This difference was not tested as a
   cause.
 
+### By level of force (measured on 2026-12-14)
+
+The raw files of Hug et al. (2021) at 10, 30 and 50% MVC in isometric plantar flexion, 17 subjects,
+three contractions per file, with `fsamp` 2048 Hz in every file. People: per contraction, the 10 s
+centred on the plateau (the force low-passed at 1 Hz above rest plus half its height for 10 s or
+more); the units that discharge in each of those ten seconds; the force low-passed at 25 Hz and
+detrended, its SD in % MVC taking the mean of the window above rest as the level of the file (the
+force is not calibrated); each subject the mean of its contractions, then the median over subjects.
+Model: the published scenario without modulation and with the 2013 gamma command of the level,
+seeds 1 to 4, from 6 to 16 s; the mean of the seeds.
+
+- The torque SD of the model, with no slow input, is within the spread of the people at 10 and 30%
+  (0.16 and 0.31% MVC, against medians of 0.15 [0.13, 0.17] and 0.37 [0.30, 0.43]) and below it at
+  50% (0.37 against 0.62 [0.48, 0.70]). The 2013 command gives more torque than the level at all
+  three (13.6, 35.3 and 59.3% MVC).
+- The coherence from 1 to 5 Hz at the people's group sizes is 0.29 to 0.65 in the people at every
+  level, and 0.10 to 0.16 in the model, at chance. With all its units the model gives 0.32 to 0.86.
+- Between muscles, with half the units of the smaller muscle per group (medians of 1 to 3), the
+  people are at 0.14 to 0.21 (0.12 in the two pairs of one subject at 10%), below both within values in 149 of 176 contractions; the model is at
+  chance both between and within (0.10 to 0.12).
+- The units of the model discharge at 14, 18 and 21/s with a coefficient of variation of 0.06 to
+  0.04, against 7 to 13/s and 0.10 to 0.18.
+
 ## How to rerun
 
 The full commands, from the runs to the numbers, are in `../simulations/coherence/README.md`. In
@@ -83,17 +111,20 @@ short:
 4. `node paper/coherence/fig_coherence.js paper/coherence/coherence.json out paper/coherence/coherence_seeds.json` and
    `node paper/scripts/pdf.js out`, where `out` is any folder of your choice. `pdf.js` prints every
    `Fig*.html` in the folder.
+5. By level of force: the three `Raw_*.zip` of the same figshare record (20.1 GB), each extracted
+   to a folder with its own name; then `levels_data.py <folder with the Raw_* folders>
+   coherence_levels.json ../simulations/coherence/runs` (about 40 s) and `levels_tables.py`.
 
 ## Caveats
 
 - **The sampling frequency of the data of Hug et al.** is not in the coherence files; the analysis
-  assumes 2048 Hz. It changes the scale of the frequencies and of the rates, and with it the 1 to
-  5 Hz band of the people; it does not change the coefficient of variation of the intervals. The
-  files go from S1 to S18, without S2.
-- **The condition is not the same**: the people perform a standing heel raise, and the model an
-  isometric plantar flexion with the 40% command of Watanabe et al. (2013), which gives 47% of the
-  MVC. A comparison by force level needs the raw recordings of Hug et al. (20 GB), which were not
-  downloaded.
+  assumes 2048 Hz, the `fsamp` read in each of the 122 raw files of the three levels of force (17
+  subjects). The coherence files go from S1 to S18, without S2.
+- **The condition is not the same** in the comparison above: the people perform a standing heel
+  raise, and the model an isometric plantar flexion with the 40% command of Watanabe et al. (2013),
+  which gives 47% of the MVC. The comparison by level of force puts the coherence and the force in
+  one task and one set of people; there the force of the people is not calibrated, and the command
+  of each level gives more torque than the level named.
 - **Four seeds at most**, and only in the five main conditions; 1 and 10%, the split tract without
   modulation and the control with the same signal are one run each (seed 1). The spread across the
   four seeds changes none of the conclusions above.

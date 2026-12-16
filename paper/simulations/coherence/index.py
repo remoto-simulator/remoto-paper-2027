@@ -14,14 +14,17 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
-# what each run is, read from its name: <form>-d<depth>[-s<seed>]
+# what each run is, read from its name: [level<LL>-]<form>-d<depth>[-s<seed>]; without a level, the
+# command is the published one (140 spikes/s, order 4: the 40% MVC command of 2013)
 FORMS = {
     "one-tract": ("one tract", "common"),
     "per-muscle-split": ("one tract per muscle", "none"),
     "per-muscle-own": ("one tract per muscle", "own"),
     "per-muscle-same": ("one tract per muscle", "same"),
 }
-NAME = re.compile(r"^(?P<form>[a-z-]+)-d(?P<depth>\d\d)(?:-s(?P<seed>\d+))?$")
+NAME = re.compile(r"^(?:level(?P<level>\d\d)-)?(?P<form>[a-z-]+)-d(?P<depth>\d\d)(?:-s(?P<seed>\d+))?$")
+# the gamma commands of 2013 of the levels (COMMANDS_2013 of python/examples/force_variability.py)
+LEVELS = {"10": "95 spikes/s, order 7", "30": "125 spikes/s, order 4", "50": "155 spikes/s, order 4"}
 
 
 def describe(name):
@@ -33,7 +36,12 @@ def describe(name):
     if depth == 0:
         slow = "none"
     seed = int(m["seed"] or 1)
-    if m["seed"]:
+    if m["level"]:
+        if m["level"] not in LEVELS or m["form"] != "one-tract" or depth != 0:
+            raise SystemExit(f"{name}: not a run name of this study")
+        command = f"one tract, {m['level']}% MVC command of 2013 ({LEVELS[m['level']]})"
+        made = f"niveis.py, level {m['level']}, seed {seed}"
+    elif m["seed"]:
         made = f"sementes.py, seed {seed}"
     elif m["form"] == "one-tract":
         made = "public scenario projectfr-force-variability, unchanged" if depth == 0 else f"sentido.py, depth {depth / 100:.2f}"

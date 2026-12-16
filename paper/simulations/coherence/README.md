@@ -8,8 +8,9 @@ The runs of Section 3.10.2 of the paper, "Common input to the motor units", of F
 coherence table. All of them start from the public ReMoto scenario
 `scenarios/projectfr-force-variability.json` (the one of Section 3.10.1, "Force variability across
 contraction levels", with the command for 40% of the MVC): 16 s, time step 0.05 ms, analysed from
-6 to 16 s. There are 24 runs: the nine conditions with seed 1, and five of them also with seeds 2,
-3 and 4. Run on 2026-12-14 on the laptop used for the paper (i5-10210U, 20 GB), with `-Xmx8g`, 10.2
+6 to 16 s. There are 36 runs: the nine conditions with seed 1, and five of them also with seeds 2,
+3 and 4; and, for the comparison by level of isometric force, the 12 `level*` runs described
+below. The first 24 were run on 2026-12-14 on the laptop used for the paper (i5-10210U, 20 GB), with `-Xmx8g`, 10.2
 to 19.1 min each, except `one-tract-d00-s2` (41 min), which ran while other simulations used the
 laptop; the outputs do not depend on that, only the run time does. The study is ReMoto issue #95
 (https://github.com/remoto-simulator/remoto/issues/95).
@@ -24,6 +25,7 @@ laptop; the outputs do not depend on that, only the run time does. The study is 
 | `per-muscle-own-d02`, `-d05` | The three tracts, each one with its own slow signal, independent of one another | each muscle's own | 2 and 5% |
 | `per-muscle-same-d05` | The three tracts with the same slow signal | common, through three tracts | 5% |
 | `one-tract-d00-sK`, `-d02-sK`, `-d05-sK`, `per-muscle-own-d02-sK`, `-d05-sK` (K = 2, 3, 4) | The five main conditions again, with another seed | as above | 0, 2 and 5% |
+| `level10-one-tract-d00`, `level30-…`, `level50-…`, and the same with `-sK` (K = 2, 3, 4) | The single tract as published, with the gamma command of the 2013 study for the level: 10% at 95/s of order 7, 30% at 125/s and 50% at 155/s, of order 4 (`COMMANDS_2013` of `python/examples/force_variability.py` of ReMoto) | none | 0 |
 
 **Slow signal.** Gaussian noise filtered below 5 Hz (4th-order Butterworth, forward and backward),
 with standard deviation 1, one point every 10 ms; the rate of the tract is 140*(1 + d*s(t)), and d,
@@ -54,6 +56,17 @@ https://github.com/remoto-simulator/remoto/releases/tag/v4.5.0). The `made_with`
 for seeds 2 to 4); they are
 kept with the authors' working records and are not archived here, but the scenarios they generated
 are in `scenarios/`, one per run and named after it.
+
+**By level of force.** The published scenario, without modulation, with only the rate and the gamma
+order of `CM_ext` changed to those of the level (`set_descending_command` of `pyremoto`) and the
+seed. Run on 2026-12-14 and 15 (UTC) on a desktop (Ryzen 5 7500X3D, Windows 11), one at a time, with
+`-Xmx8g` and a `remoto-cli.jar` built from ReMoto commit `fcb589e3` (4.6.0-SNAPSHOT, the same
+engine as 4.5.0), 2.4 to 4.1 min each. The `made_with` column of `runs.csv` names `niveis.py`,
+kept with the authors' working records; the scenarios are in `scenarios/`.
+
+**A correction of `runs.csv`.** In the first version of `runs.csv`, nine runs of seed 1 had the
+SHA-256 of a copy of their scenario file with CRLF line ends, while the files stored are LF. The
+current `runs.csv` gives the SHA-256 of the stored bytes; nothing else in those rows changed.
 
 ## What is stored
 
@@ -96,8 +109,9 @@ node paper/scripts/hash-run.js <rerun folder>\per-muscle-own-d02 paper/simulatio
 ```
 
 Checked on 2026-12-14 with this run: rerun from the scenario stored in `scenarios/`, on the same
-laptop and with the same jar, it gave all 125 outputs identical (`identical: 125 outputs`). The
-other 23 runs were not rerun. A fresh clone of the authors' working repository with
+laptop and with the same jar, it gave all 125 outputs identical (`identical: 125 outputs`). And on
+2026-12-15 with `level10-one-tract-d00`, on the desktop with its jar: `identical: 121 outputs`. The
+other 34 runs were not rerun. A fresh clone of the authors' working repository with
 `core.autocrlf=true` passed `index.py`: the `.gitattributes` in `paper/simulations/`, included
 here, keeps the files byte for byte.
 
@@ -129,3 +143,19 @@ across the seeds. `fig_coherence.js` writes Fig. 7 to the folder given as its la
 folder will do); in the paper the figure is drawn into `paper/figures`, which is not part of this
 repository. The human data (Hug et al. 2021) are not redistributed here; `paper/coherence/README.md`
 says how to download them.
+
+## By level of force
+
+The people are the raw files of Hug et al. (2021): the three `Raw_*.zip` of figshare 12126627
+(https://doi.org/10.6084/m9.figshare.12126627, 20.1 GB, CC BY 4.0), each extracted to a folder with
+its own name, of which only the files of the isometric plantar flexions at 10, 30 and 50% MVC
+(`S<n>/<code>_<10|30|50>_<muscle>.mat`) are read; the record of the dataset is
+`datasets/hug2021jap.md` of the public ReMoto repository. Then:
+
+```powershell
+python -P paper/coherence/levels_data.py <Hug raw folder> paper/coherence/coherence_levels.json paper/simulations/coherence/runs
+```
+
+```powershell
+python -I paper/coherence/levels_tables.py
+```
