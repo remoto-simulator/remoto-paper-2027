@@ -1,0 +1,8 @@
+rotulo,programa,condicao,inicio,parede_s,cpu_usuario_s,cpu_sistema_s,pico_kB,carga_antes,carga_depois,exit,laco
+01-myogen,myogen-0.13.0,exemplo 03 como vem (15 s; passo 0.1 ms),14:08:25,136.65,135.72,1.96,955548,3.67,1.33,0,laço 00:49 | Mean firing rate: 16.8 ± 4.9 pps Population: Mean firing rate = 16.96 Hz, CV = 0.18 
+02-remoto-t1,remoto-4.8.0,pool de 100 (15 s; passo 0.05 ms) threads=1,14:10:41,157.00,168.60,6.40,623148,1.33,1.28,0,16722 disparos
+03-remoto-t4,remoto-4.8.0,pool de 100 (15 s; passo 0.05 ms) threads=4,14:13:18,213.17,225.45,99.96,642516,1.28,1.52,0,16722 disparos
+04-myogen,myogen-0.13.0,exemplo 03 como vem (15 s; passo 0.1 ms),14:16:52,209.75,208.76,2.91,956532,1.52,1.01,0,laço 01:25 | Mean firing rate: 16.8 ± 4.9 pps Population: Mean firing rate = 16.96 Hz, CV = 0.18 
+05-remoto-t4,remoto-4.8.0,pool de 100 (15 s; passo 0.05 ms) threads=4,14:20:21,217.94,235.41,106.37,630356,1.01,1.39,0,16722 disparos
+06-remoto-t1,remoto-4.8.0,pool de 100 (15 s; passo 0.05 ms) threads=1,14:23:59,167.20,183.67,6.70,741760,1.39,1.06,0,16722 disparos
+07-myogen,myogen-0.13.0,exemplo 03 como vem (15 s; passo 0.1 ms),14:26:47,178.06,177.97,2.07,955628,1.06,1.00,0,laço 01:13 | Mean firing rate: 16.8 ± 4.9 pps Population: Mean firing rate = 16.96 Hz, CV = 0.18 

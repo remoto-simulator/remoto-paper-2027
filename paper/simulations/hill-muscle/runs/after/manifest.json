@@ -1,0 +1,15 @@
+{
+  "runId" : "01MAF8S4YS7Y9K8H07F1WQEEH1",
+  "ownerId" : "cli",
+  "scenarioId" : null,
+  "scenarioName" : "aidp-force-task-s0-mvc",
+  "scenarioSha256" : "3af4f43b6716c53b580451dde30f667dd17592df4ce6247276b37d56e120fc79",
+  "seed" : 1,
+  "engineVersion" : "remoto-legacy-2b5-rng1-syn2-int1-strict1-nrv1-hill1",
+  "status" : "DONE",
+  "createdAt" : "2026-12-22T16:19:03.873704300Z",
+  "startedAt" : "2026-12-22T16:19:03.873704300Z",
+  "finishedAt" : "2026-12-22T16:26:00.434681700Z",
+  "error" : null,
+  "pinned" : false
+}

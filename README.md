@@ -2,7 +2,8 @@
 
 This repository holds the simulations behind two papers on ReMoto 4, together with the scripts
 that turn them into the numbers, tables and figures of the papers: a software paper on the simulator
-and how it was tested (for PLOS Computational Biology) and a paper that compares the model with open
+and how it was tested (first written for PLOS Computational Biology and, since 2026-12-22, adapted
+for Neuroinformatics) and a paper that compares the model with open
 human data and calibrates it (for the Journal of Computational Neuroscience). Both are in
 preparation. ReMoto, the simulator, is at https://github.com/remoto-simulator/remoto.
 
@@ -23,6 +24,11 @@ two papers" maps.
 | `paper/simulations/m-wave/` | Software paper, Section 3.6, and JCNS paper, Section 3.1.4: the H reflex and the M wave of the public scenario, among the inherited behaviors | the runs and the measurements |
 | `paper/coherence/` | JCNS paper, Section 3.1.2 | the analysis that turns the coherence runs and the human data into the numbers, the table and Fig. 7 |
 | `paper/scripts/` | Software paper, Figs. 3 and 4, and the checks of Section 3.1 | the figure scripts, the hashing tool and the reference hashes |
+| `paper/simulations/corticomuscular/` | JCNS paper, Section `sec:cmc`: the descending command against corticomuscular coherence and pyramidal tract neurons (issue 101) | 46 runs, the measures of the people and of the pyramidal tract neurons, and the report |
+| `paper/simulations/hill-muscle/` | Software paper as adapted on 2026-12-22, Fig. 5: the Hill-type muscle before and after its correction | 2 runs |
+| `paper/simulations/coincident-h-reflex/` | Software paper as adapted on 2026-12-22, Fig. 6: the recruitment curve of the H reflex before and after the correction of coincident synaptic events | 40 sweeps |
+| `paper/simulations/engine-4.8.0/` | Software paper as adapted on 2026-12-22, Fig. 7: the integration step and the seeds with release 4.8.0, and the checks of the earlier results with that release | the measures and the output of each batch |
+| `paper/simulations/timing/` | Software paper as adapted on 2026-12-22, Fig. 9: computing times against the version of ReMoto in Fortran and against MyoGen | 22 runs and the scripts of the measurement |
 
 `paper/simulations/README.md` describes the common layout of a study folder, and each folder has
 a README of its own.
@@ -30,6 +36,26 @@ a README of its own.
 Still to come: the runs and the analysis of Section 3.10.3 (the H reflex and the M wave across
 pulse widths, compared with the data of Krenn et al., 2026), and the coherence runs with further
 seeds.
+
+## The software paper as adapted on 2026-12-22
+
+On 2026-12-22 the software paper was adapted for Neuroinformatics and came to describe release
+4.8.0 of ReMoto. Its figures and tables read these folders:
+
+| In the paper | Script | Data |
+|---|---|---|
+| Figs. 1 and 2, architecture and parallel update | `paper/scripts/figs.js` (`Fig3`, `Fig4`) | diagrams, no data |
+| Figs. 3 and 4 and Table 1, the default scenario and the synapses of 2016 | `figs.js` (`Fig5`, `Fig6`), `stats.js` | `paper/simulations/default-scenario/` |
+| Fig. 5, the Hill-type muscle | `paper/scripts/figs-ni.js hill` | `paper/simulations/hill-muscle/` |
+| Fig. 6, coincident events on the H reflex | `figs-ni.js hreflex` | `paper/simulations/coincident-h-reflex/` |
+| Fig. 7, the integration step and the seeds | `figs-ni.js step` | `paper/simulations/engine-4.8.0/` |
+| Fig. 8, force variability | `figs-ni.js forcevar` | `paper/simulations/variability/` |
+| Fig. 9 and the table of computing times of the supplement | `figs-ni.js timing`, `timing-tex.py` | `paper/simulations/timing/` |
+
+Table 2 (the four defects and since when each was in the code) and Table 3 (the scope of ReMoto
+and of other packages) were made by hand from the public sources that the paper cites. The section
+and figure numbers of the table of contents above, and of the mapping at the end of this README,
+are those of the draft of 2026-12-14.
 
 ## What a run records
 
@@ -59,6 +85,14 @@ sources:
 - Krenn M, Gordineer E, Stokic D (2026). Dataset. figshare,
   https://doi.org/10.6084/m9.figshare.31946604, CC BY 4.0. The article is
   https://doi.org/10.1152/jn.00147.2026.
+- Zicher B, McGeady C, Farina D, Murks N, Divjak M (2025). EEG + high-density surface EMG
+  recordings of right tibialis anterior muscle during isometric ankle dorsiflexion (HybridNeuro
+  project). Digital Library of the University of Maribor, version 1.0.0,
+  https://dk.um.si/IzpisGradiva.php?lang=eng&id=96397 (handle 20.500.12556/DKUM-96397), CC BY 4.0.
+- Turner R, Pasquereau B, DeLong MR (2026). Pyramidal tract and corticostriatal neuron recordings
+  in MPTP-treated macaque performing visuomotor tasks. DANDI Archive, dataset 001636, version
+  0.261124.1906, https://doi.org/10.48324/dandi.001636/0.261124.1906, CC BY 4.0 (recordings of
+  monkeys).
 
 The measurements derived from them that are stored here, such as the coherence of the human motor
 units in `paper/coherence/coherence.json`, are shared under the same license, with attribution to

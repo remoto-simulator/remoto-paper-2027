@@ -1,0 +1,16 @@
+rotulo,programa,condicao,inicio,parede_s,cpu_usuario_s,cpu_sistema_s,pico_kB,carga_antes,carga_depois,exit
+01-remoto-t4-p1,remoto-4.8.0,threads=4 parallel=1,13:37:59,159.38,334.00,34.95,1231828,3.82,3.12,0
+02-remoto-t1-p1,remoto-4.8.0,threads=1 parallel=1,13:40:38,277.61,370.16,18.72,822752,3.12,2.68,0
+03-fortran-mklpadrao,projectFR-695f370,mkl_threads=padrao,13:45:16,515.67,1411.55,81.07,134656,2.68,2.90,2
+04-remoto-t4-p1,remoto-4.8.0,threads=4 parallel=1,13:53:52,96.27,227.07,18.49,1116696,2.90,2.33,0
+05-remoto-t1-p1,remoto-4.8.0,threads=1 parallel=1,13:55:28,123.59,168.63,2.90,776516,2.33,1.61,0
+06-fortran-mkl1,projectFR-695f370,mkl_threads=1,13:57:32,342.10,341.29,0.20,134528,1.61,1.00,2
+07-remoto-t4-p1,remoto-4.8.0,threads=4 parallel=1,14:03:14,92.23,217.42,17.15,915264,1.00,2.23,0
+08-remoto-t1-p1,remoto-4.8.0,threads=1 parallel=1,14:04:46,129.65,174.30,4.35,860888,2.23,1.84,0
+09-remoto-t1-p4,remoto-4.8.0,threads=1 parallel=4,14:06:56,84.37,393.97,20.00,1960472,1.84,4.00,0
+10-fortran-mklpadrao,projectFR-695f370,mkl_threads=padrao,14:34:12,685.33,1978.99,116.79,134656,3.46,3.31,2
+11-remoto-t4-p1,remoto-4.8.0,threads=4 parallel=1,14:45:38,167.57,335.09,42.23,1258404,3.31,2.72,0
+12-fortran-mkl1,projectFR-695f370,mkl_threads=1,14:48:25,945.91,943.25,1.14,134784,2.72,1.00,2
+13-remoto-t1-p1,remoto-4.8.0,threads=1 parallel=1,15:04:11,470.34,601.61,37.48,1029956,1.00,1.05,0
+14-fortran-mklpadrao,projectFR-695f370,mkl_threads=padrao,15:12:02,2184.59,6320.88,427.68,134656,1.05,3.01,2
+15-remoto-t4-p1,remoto-4.8.0,threads=4 parallel=1,15:48:27,381.11,627.89,92.32,931680,3.01,2.30,0

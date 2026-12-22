@@ -1,0 +1,23 @@
+case,run,program,condition,start,simulations,simulated_s,wall_s,cpu_user_s,cpu_system_s,peak_rss_MB,load_before,load_after,exit_code,wall_per_simulation_s,wall_per_simulated_s,loop_s,windows_cpu_percent,note
+hm,01-remoto-t4-p1,ReMoto 4.8.0,4 threads; 1 run at a time,13:37:59,33,1.65,159.38,334.00,34.95,1203,3.82,3.12,0,4.83,96.6,,,
+hm,02-remoto-t1-p1,ReMoto 4.8.0,1 thread; 1 run at a time,13:40:38,33,1.65,277.61,370.16,18.72,803,3.12,2.68,0,8.41,168.2,,,
+hm,03-fortran-mklpadrao,ReMoto in Fortran (projectFR 695f370),MKL threads: default,13:45:16,35,1.75,515.67,1411.55,81.07,132,2.68,2.90,2,14.73,294.7,,,exit code 2 after the last simulation: gnuplot is not installed
+hm,04-remoto-t4-p1,ReMoto 4.8.0,4 threads; 1 run at a time,13:53:52,33,1.65,96.27,227.07,18.49,1091,2.90,2.33,0,2.92,58.3,,,
+hm,05-remoto-t1-p1,ReMoto 4.8.0,1 thread; 1 run at a time,13:55:28,33,1.65,123.59,168.63,2.90,758,2.33,1.61,0,3.75,74.9,,,
+hm,06-fortran-mkl1,ReMoto in Fortran (projectFR 695f370),MKL threads: 1,13:57:32,35,1.75,342.10,341.29,0.20,131,1.61,1.00,2,9.77,195.5,,67,exit code 2 after the last simulation: gnuplot is not installed
+hm,07-remoto-t4-p1,ReMoto 4.8.0,4 threads; 1 run at a time,14:03:14,33,1.65,92.23,217.42,17.15,894,1.00,2.23,0,2.79,55.9,,76,
+hm,08-remoto-t1-p1,ReMoto 4.8.0,1 thread; 1 run at a time,14:04:46,33,1.65,129.65,174.30,4.35,841,2.23,1.84,0,3.93,78.6,,67,
+hm,09-remoto-t1-p4,ReMoto 4.8.0,1 thread; 4 runs at a time,14:06:56,33,1.65,84.37,393.97,20.00,1915,1.84,4.00,0,2.56,51.1,,94,
+hm,10-fortran-mklpadrao,ReMoto in Fortran (projectFR 695f370),MKL threads: default,14:34:12,35,1.75,685.33,1978.99,116.79,132,3.46,3.31,2,19.58,391.6,,89,exit code 2 after the last simulation: gnuplot is not installed
+hm,11-remoto-t4-p1,ReMoto 4.8.0,4 threads; 1 run at a time,14:45:38,33,1.65,167.57,335.09,42.23,1229,3.31,2.72,0,5.08,101.6,,97,
+hm,12-fortran-mkl1,ReMoto in Fortran (projectFR 695f370),MKL threads: 1,14:48:25,35,1.75,945.91,943.25,1.14,132,2.72,1.00,2,27.03,540.5,,96,exit code 2 after the last simulation: gnuplot is not installed
+hm,13-remoto-t1-p1,ReMoto 4.8.0,1 thread; 1 run at a time,15:04:11,33,1.65,470.34,601.61,37.48,1006,1.00,1.05,0,14.25,285.1,,100,
+hm,14-fortran-mklpadrao,ReMoto in Fortran (projectFR 695f370),MKL threads: default,15:12:02,35,1.75,2184.59,6320.88,427.68,132,1.05,3.01,2,62.42,1248.3,,100,exit code 2 after the last simulation: gnuplot is not installed
+hm,15-remoto-t4-p1,ReMoto 4.8.0,4 threads; 1 run at a time,15:48:27,33,1.65,381.11,627.89,92.32,910,3.01,2.30,0,11.55,231.0,,100,
+pool,01-myogen,MyoGen 0.13.0 (NEURON 8.2.7),example 03 as shipped; step 0.1 ms,14:08:25,1,15.00,136.65,135.72,1.96,933,3.67,1.33,0,136.65,9.1,49,59,81 of 100 motoneurons active; 16.8 spikes/s on average over the active ones
+pool,02-remoto-t1,ReMoto 4.8.0,1 thread; step 0.05 ms,14:10:41,1,15.00,157.00,168.60,6.40,609,1.33,1.28,0,157.00,10.5,,65,16722 motoneuron spikes (11.1 spikes/s per motoneuron of the pool)
+pool,03-remoto-t4,ReMoto 4.8.0,4 threads; step 0.05 ms,14:13:18,1,15.00,213.17,225.45,99.96,627,1.28,1.52,0,213.17,14.2,,77,16722 motoneuron spikes (11.1 spikes/s per motoneuron of the pool)
+pool,04-myogen,MyoGen 0.13.0 (NEURON 8.2.7),example 03 as shipped; step 0.1 ms,14:16:52,1,15.00,209.75,208.76,2.91,934,1.52,1.01,0,209.75,14.0,85,71,81 of 100 motoneurons active; 16.8 spikes/s on average over the active ones
+pool,05-remoto-t4,ReMoto 4.8.0,4 threads; step 0.05 ms,14:20:21,1,15.00,217.94,235.41,106.37,616,1.01,1.39,0,217.94,14.5,,80,16722 motoneuron spikes (11.1 spikes/s per motoneuron of the pool)
+pool,06-remoto-t1,ReMoto 4.8.0,1 thread; step 0.05 ms,14:23:59,1,15.00,167.20,183.67,6.70,724,1.39,1.06,0,167.20,11.1,,70,16722 motoneuron spikes (11.1 spikes/s per motoneuron of the pool)
+pool,07-myogen,MyoGen 0.13.0 (NEURON 8.2.7),example 03 as shipped; step 0.1 ms,14:26:47,1,15.00,178.06,177.97,2.07,933,1.06,1.00,0,178.06,11.9,73,66,81 of 100 motoneurons active; 16.8 spikes/s on average over the active ones

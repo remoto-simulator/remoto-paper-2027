@@ -1,0 +1,27 @@
+cenário convergencia-realizacao-fixa.json, 1000 ms simulados, seed 17
+janela de medição: 0 a 1000 ms (dada em --window-ms)
+tolerância: 1% entre dois passos consecutivos
+
+passo 0.05        90,6 s de parede
+passo 0.025      129,1 s de parede
+passo 0.0125     479,5 s de parede
+passo 0.00625   1419,9 s de parede
+passo 0.003125   502,0 s de parede
+
+0.05 -> 0.025
+  núcleo força (grosso)   força (fino)   variação     disparos
+  SOL           203,591        203,423   +0,0827% 3338 -> 3328
+
+0.025 -> 0.0125
+  núcleo força (grosso)   força (fino)   variação     disparos
+  SOL           203,423        203,344   +0,0387% 3328 -> 3326
+
+0.0125 -> 0.00625
+  núcleo força (grosso)   força (fino)   variação     disparos
+  SOL           203,344        203,309   +0,0175% 3326 -> 3323
+
+0.00625 -> 0.003125
+  núcleo força (grosso)   força (fino)   variação     disparos
+  SOL           203,309        203,291  +0,00878% 3323 -> 3321
+
+ESTÁVEL: nenhuma medida variou além da tolerância ao refinar o passo.

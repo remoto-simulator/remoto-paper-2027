@@ -19,6 +19,8 @@ paper were made.
 | File | What it does |
 |---|---|
 | `figs.js` (with `svg.js` and `lib.js`) | Generates `Fig3` to `Fig6` in SVG and HTML from the runs |
+| `figs-ni.js` (with `svg.js`) | Generates the other figures of the software paper as adapted on 2026-12-22 (`Fig-hill`, `Fig-hreflex`, `Fig-step`, `Fig-forcevar`, `Fig-timing`) from the data kept in this repository, and prints the numbers that the text cites (Section 3) |
+| `timing-tex.py` | Writes the rows of the table of computing times of the supplement from `paper/simulations/timing/timings.csv` |
 | `pdf.js` | Prints each `Fig*.html` to a vector PDF |
 | `stats.js` | Computes the numbers of Section 3.2 and Table 4 for one run |
 | `hash-run.js` | SHA-256 of each output of a run (decompressed CSV); compares them with a file of hashes |
@@ -109,3 +111,38 @@ node paper\scripts\stats.js <runs folder>\s17-full
 The outputs kept in `paper/simulations/default-scenario/runs/s17-full` and `.../s17-frozen` are the
 ones that `figs.js` and `stats.js` read, so these commands also run on that folder, without new
 simulations: `paper\simulations\default-scenario\runs` as `<runs folder>`.
+
+## 3. The other figures of the software paper
+
+The software paper was adapted on 2026-12-22 and describes release 4.8.0 of ReMoto. Its Figs. 1 to
+4 are those of Section 2 (`Fig3` to `Fig6` of `figs.js`). Figs. 5 to 9 are made by `figs-ni.js`,
+which reads only data kept in this repository, so no simulation is needed. From the root of this
+repository:
+
+```powershell
+node paper\scripts\figs-ni.js <figures folder>
+```
+
+```powershell
+node paper\scripts\pdf.js <figures folder>
+```
+
+| Figure of the paper | Name | Data |
+|---|---|---|
+| Fig. 5, the Hill-type muscle before and after its correction | `hill` | `paper/simulations/hill-muscle/` |
+| Fig. 6, the recruitment curve of the H reflex before and after the correction of coincident events | `hreflex` | `paper/simulations/coincident-h-reflex/` |
+| Fig. 7, the integration step and the seeds with release 4.8.0 | `step` | `paper/simulations/engine-4.8.0/` |
+| Fig. 8, force variability | `forcevar` | `paper/simulations/variability/results/complement/records` and `results/cal30/records` |
+| Fig. 9, computing times | `timing` | `paper/simulations/timing/timings.csv` |
+
+A name after the folder makes only that figure (`node paper\scripts\figs-ni.js <figures folder> step`).
+The script prints, for each figure, numbers that the text of the paper gives: the paired
+differences and their confidence intervals, the order of convergence, the dispersion between seeds
+and the ratios between computing times. The README of each data folder says how its runs were made
+and where the other numbers of its section come from (for the H reflex, `analyze.py` of its folder).
+
+The table of computing times of the supplement comes from the same file as Fig. 9:
+
+```powershell
+python -I paper\scripts\timing-tex.py paper\simulations\timing\timings.csv
+```

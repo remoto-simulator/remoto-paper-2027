@@ -18,7 +18,7 @@ const candidates = [
 const exe = candidates.find(p => fs.existsSync(p));
 if (!exe) { console.error('No Chrome or Edge found; set CHROME to the executable.'); process.exit(1); }
 
-const pages = fs.readdirSync(dir).filter(f => /^Fig\d+\.html$/.test(f)).sort();
+const pages = fs.readdirSync(dir).filter(f => /^Fig[\w-]+\.html$/.test(f)).sort();
 if (!pages.length) { console.error('No Fig*.html in ' + dir + '; run figs.js first.'); process.exit(1); }
 
 // A throw-away profile, so the browser never touches the user's own profile.

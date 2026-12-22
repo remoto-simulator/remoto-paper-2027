@@ -1,0 +1,37 @@
+cenário convergencia-realizacao-fixa.json, 1000 ms simulados, seed 22
+janela de medição: 0 a 1000 ms (dada em --window-ms)
+tolerância: 1% entre dois passos consecutivos
+
+passo 0.05        24,4 s de parede
+passo 0.025       40,2 s de parede
+passo 0.0125      69,7 s de parede
+passo 0.00625    135,1 s de parede
+passo 0.003125   233,5 s de parede
+
+0.05 -> 0.025
+  núcleo força (grosso)   força (fino)   variação     disparos
+  SOL           212,512        212,355   +0,0736% 3421 -> 3417
+
+0.025 -> 0.0125
+  núcleo força (grosso)   força (fino)   variação     disparos
+  SOL           212,355        212,295   +0,0285% 3417 -> 3412
+
+0.0125 -> 0.00625
+  núcleo força (grosso)   força (fino)   variação     disparos
+  SOL           212,295        212,269   +0,0124% 3412 -> 3408
+
+0.00625 -> 0.003125
+  núcleo força (grosso)   força (fino)   variação     disparos
+  SOL           212,269        212,245   +0,0111% 3408 -> 3408
+
+SENSÍVEL AO PASSO:
+  - SOL: o primeiro disparo anda 0,01875 ms de 0.0125 para 0.00625, mais que um passo
+
+O resultado deste cenário varia com o passo ALÉM do que a troca de semente
+já explica. Antes de publicar, declare o passo usado e trate como incerto o
+que varia com ele. Disparo que aparece ou desaparece costuma ser cruzamento
+de limiar bem na fronteira do passo, e não imprecisão da integração.
+
+ATENÇÃO: --seeds 1 desligou o piso de ruído. Refinar o passo dobra os
+sorteios dos geradores estocásticos e TROCA a realização, então parte do
+que está acima pode ser sorteio e não discretização. Rode sem --seeds 1.
