@@ -200,11 +200,12 @@ FIGS.step = function () {
       console.log(`  step: halving the step, ${pairs.length} seeds paired: change ${mean(ch).toFixed(2)} % (SD ${sd(ch).toFixed(2)} %; 95% CI ${(mean(ch) - half).toFixed(2)} to ${(mean(ch) + half).toFixed(2)} %); largest |change| ${Math.max(...ch.map(Math.abs)).toFixed(2)} %`);
     }
     const all = rows.map(r => r.force), lo = Math.floor(Math.min(...all) / 20) * 20, hi = Math.ceil(Math.max(...all) / 20) * 20;
-    const sx = coarse.map(r => r.seed), b = new Panel({ x: 106, y: 7, w: 65, h: 41 }, [sx[0] - 0.6, sx[sx.length - 1] + 0.6], [lo, hi], { id: 'stb', tag: 'b', xlabel: 'Seed', ylabel: 'Mean soleus force (N)', xticks: sx, yoff: 10.5, ny: 4 });
+    const sx = coarse.map(r => r.seed), b = new Panel({ x: 106, y: 7, w: 65, h: 41 }, [sx[0] - 0.6, sx[sx.length - 1] + 0.6], [lo, hi], { id: 'stb', tag: 'b', xlabel: 'Seed', ylabel: 'Mean soleus force (N)', xticks: sx.length > 12 ? sx.filter(v => v % 5 === 0) : sx, yoff: 10.5, ny: 4 });
+    const rr = sx.length > 12 ? 0.6 : 0.75;
     b.hline(m, { dash: '0', stroke: GREY }).hline(m - s).hline(m + s);
     pairs.forEach(p => b.raw(vbar(b, p.seed, p.coarse, p.fine, { stroke: GREY, width: 0.2 })));
-    fine.forEach(r => b.raw(dot(b, r.seed, r.force, { fill: '#FFFFFF', stroke: BLACK, r: 0.75 })));
-    coarse.forEach(r => b.raw(dot(b, r.seed, r.force, { r: 0.75 })));
+    fine.forEach(r => b.raw(dot(b, r.seed, r.force, { fill: '#FFFFFF', stroke: BLACK, r: rr })));
+    coarse.forEach(r => b.raw(dot(b, r.seed, r.force, { r: rr })));
     o.push(b.render());
     // the legend sits above the panel: inside it, a seed near the top of the range would fall under the text
     o.push(`<circle cx="113" cy="3.6" r="0.75" fill="${BLACK}"/>` + text(115.5, 4.6, 'step of 0.05 ms') + (fine.length ? `<circle cx="143" cy="3.6" r="0.75" fill="#FFFFFF" stroke="${BLACK}" stroke-width="0.2"/>` + text(145.5, 4.6, 'step of 0.025 ms') : ''));

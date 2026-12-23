@@ -83,6 +83,58 @@ at the two steps correlate at 0.96. At half the step the ten forces are 311.2 ±
 What these runs do not say: how much of the change comes from the step and how much from the
 redrawn input. That would take this scenario with a fixed realization, which was not run.
 
+## Twenty more seeds, 34 to 53
+
+With ten seeds the interval of the mean change included zero. To find out whether the fall is
+real, seeds 34 to 53 were run on 2026-12-22 at both steps, in four batches of ten
+(`raw/s24-passo-0.05-s34a43/`, `raw/s24-passo-0.025-s34a43/`, `raw/s24-passo-0.05-s44a53/` and
+`raw/s24-passo-0.025-s44a53/`, with `--seed 34 --seeds 10` and `--seed 44 --seeds 10`), and
+`collect.py` adds them to the first ten in `seeds-and-step.csv`:
+
+| seed | 0.05 ms (N) | 0.025 ms (N) | change |
+|---|---|---|---|
+| 34 | 305.551 | 314.960 | +3.08% |
+| 35 | 320.800 | 319.809 | −0.31% |
+| 36 | 318.550 | 314.910 | −1.14% |
+| 37 | 309.608 | 305.060 | −1.47% |
+| 38 | 304.564 | 293.925 | −3.49% |
+| 39 | 325.398 | 314.151 | −3.46% |
+| 40 | 295.259 | 291.593 | −1.24% |
+| 41 | 309.724 | 305.254 | −1.44% |
+| 42 | 310.925 | 303.546 | −2.37% |
+| 43 | 311.707 | 306.300 | −1.73% |
+| 44 | 300.000 | 300.421 | +0.14% |
+| 45 | 312.380 | 305.813 | −2.10% |
+| 46 | 318.610 | 310.890 | −2.42% |
+| 47 | 306.497 | 305.992 | −0.16% |
+| 48 | 325.877 | 321.883 | −1.23% |
+| 49 | 301.315 | 294.437 | −2.28% |
+| 50 | 323.469 | 320.352 | −0.96% |
+| 51 | 314.154 | 307.867 | −2.00% |
+| 52 | 317.687 | 306.759 | −3.44% |
+| 53 | 317.201 | 306.292 | −3.44% |
+
+With the thirty seeds, 24 to 53:
+
+- **The fall is real.** Paired by seed, the force changes by −1.34 ± 1.49% (mean and standard
+  deviation), from −3.49% to +3.08%, downward in 26 of the 30. The 95% interval of the mean change
+  goes from −1.90 to −0.78% (Student's t, 29 degrees of freedom; p = 3 × 10⁻⁵; sign test,
+  p = 6 × 10⁻⁵).
+- **The three blocks agree:** −0.87% (24 to 33), −1.36% (34 to 43) and −1.79% (44 to 53); they do
+  not differ beyond chance (analysis of variance, p = 0.40).
+- **The dispersion between seeds is 3.5%**, not the 4.8% of the first ten: at the default step,
+  313.0 ± 11.0 N (the 95% interval of the standard deviation itself goes from 2.8 to 4.7%); at half
+  the step, 308.8 ± 10.5 N (3.4%). The two steps correlate at 0.91. With 3.5%, telling apart two
+  conditions that differ by 5% takes 9 seeds each, and 2% takes 50 (two-sided t test at 5%, power
+  of 80%).
+
+What these runs do not say. A pair shares the seed and not the input, because the tracts draw once
+per step. A mean different from zero shows that the step shifts the force of this scenario, but not
+by what route: the integration, or the draws made once per step. With the input fixed, on the other
+scenario and without afferents, the first halving changed the force by −0.075%, eighteen times
+less. Nor do they say whether halving the step again continues the fall: were it of first order,
+the error at the default step would be about twice the change, which was not measured.
+
 ## The four runs of the force variability
 
 Run with `python/examples/force_variability.py` of the ReMoto repository and the command-line runner
